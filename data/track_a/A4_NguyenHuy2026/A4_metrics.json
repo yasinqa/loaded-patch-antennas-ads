@@ -1,0 +1,508 @@
+{
+  "substrate": {
+    "name": "Taconic RF-35",
+    "er": 3.5,
+    "tan_delta": 0.0018,
+    "h_mm_locked": 1.52,
+    "subst_file": "rf35_1p520mm.subst",
+    "ground_mm": [
+      30.0,
+      30.0
+    ],
+    "sheet_cu_sigma": 58000000.0
+  },
+  "h_calibration": {
+    "h1p52": {
+      "f0_ghz": 7.761762,
+      "s11_min_db": -6.158,
+      "f_low_ghz": null,
+      "f_high_ghz": null,
+      "bw_10db_mhz": 0.0,
+      "bw_10db_pct": 0.0,
+      "h_mm": 1.52,
+      "subst_file": "rf35_1p520mm.subst",
+      "zin_f0_ohm_mag": 25.04,
+      "runtime_s": 12.29
+    },
+    "h1p27": {
+      "f0_ghz": 7.831832,
+      "s11_min_db": -5.265,
+      "f_low_ghz": null,
+      "f_high_ghz": null,
+      "bw_10db_mhz": 0.0,
+      "bw_10db_pct": 0.0,
+      "h_mm": 1.27,
+      "subst_file": "rf35_1p270mm.subst",
+      "zin_f0_ohm_mag": 19.27,
+      "runtime_s": 10.78
+    }
+  },
+  "probe_geometry_mm": {
+    "r_probe": 0.3,
+    "r_pad": 0.35,
+    "r_antipad": 0.95
+  },
+  "evolution": {
+    "ant1": {
+      "cell": "A4_ant1_base",
+      "probe_d_mm": 2.0,
+      "s_param_mm": 4.83,
+      "f0": {
+        "f0_ghz": 7.751752,
+        "s11_min_db": -6.181,
+        "f_low_ghz": null,
+        "f_high_ghz": null,
+        "bw_10db_mhz": 0.0,
+        "bw_10db_pct": 0.0,
+        "runtime_s": 15.55,
+        "s_file": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A4_NguyenHuy2026\\A4_ant1_base_sparam.s1p"
+      },
+      "freq_reduction_pct_vs_ant1": 0.0,
+      "area_miniaturization_pct_vs_ant1": 0.0,
+      "paper_f0_ghz": 7.5,
+      "f0_err_vs_paper_pct": 3.36,
+      "ff": {
+        "freq_ghz": 7.7518,
+        "omega_check_sr": 12.5584,
+        "radiated_power_W": 0.0017650992448621258,
+        "net_input_power_W": 0.0018978234550993142,
+        "net_available_power_W": 0.0025,
+        "rad_efficiency_pct": 93.007,
+        "tot_efficiency_pct": 70.604,
+        "api_rad_efficiency_pct": 93.007,
+        "api_sys_efficiency_pct": 70.604,
+        "directivity_max_dBi": 7.8513,
+        "directivity_broadside_dBi": 7.851,
+        "realized_gain_broadside_dBi": 6.3396,
+        "ieee_gain_broadside_dBi": 7.5364,
+        "fb_ratio_dB": 16.151,
+        "E_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A4_NguyenHuy2026\\A4_ant1_base_ff_7752MHz_Eplane.csv",
+        "H_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A4_NguyenHuy2026\\A4_ant1_base_ff_7752MHz_Hplane.csv",
+        "gain_broadside_dBi": 6.34,
+        "gain_peak_E_dBi": 6.34,
+        "gain_peak_H_dBi": 6.34,
+        "xpol_E_rel_dB": -57.927,
+        "xpol_H_rel_dB": -30.419,
+        "xpol_E_abs_dBi": -51.588,
+        "xpol_H_abs_dBi": -24.079,
+        "ff_runtime_s": 4.14
+      }
+    },
+    "ant2": {
+      "cell": "A4_ant2_gaps",
+      "probe_d_mm": 0.8,
+      "s_param_mm": 4.83,
+      "f0": {
+        "f0_ghz": 8.247247,
+        "s11_min_db": -13.732,
+        "f_low_ghz": 8.163342,
+        "f_high_ghz": 8.333922,
+        "bw_10db_mhz": 170.58,
+        "bw_10db_pct": 2.068,
+        "runtime_s": 16.62,
+        "s_file": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A4_NguyenHuy2026\\A4_ant2_gaps_sparam.s1p"
+      },
+      "freq_reduction_pct_vs_ant1": -6.39,
+      "area_miniaturization_pct_vs_ant1": -13.19,
+      "paper_f0_ghz": 7.85,
+      "f0_err_vs_paper_pct": 5.06,
+      "ff": {
+        "freq_ghz": 8.2472,
+        "omega_check_sr": 12.5584,
+        "radiated_power_W": 0.0023115403349077976,
+        "net_input_power_W": 0.0023912761393285998,
+        "net_available_power_W": 0.0025,
+        "rad_efficiency_pct": 96.666,
+        "tot_efficiency_pct": 92.462,
+        "api_rad_efficiency_pct": 96.666,
+        "api_sys_efficiency_pct": 92.462,
+        "directivity_max_dBi": 8.1009,
+        "directivity_broadside_dBi": 8.101,
+        "realized_gain_broadside_dBi": 7.7605,
+        "ieee_gain_broadside_dBi": 7.9536,
+        "fb_ratio_dB": 14.231,
+        "E_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A4_NguyenHuy2026\\A4_ant2_gaps_ff_8247MHz_Eplane.csv",
+        "H_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A4_NguyenHuy2026\\A4_ant2_gaps_ff_8247MHz_Hplane.csv",
+        "gain_broadside_dBi": 7.761,
+        "gain_peak_E_dBi": 7.761,
+        "gain_peak_H_dBi": 7.761,
+        "xpol_E_rel_dB": -48.627,
+        "xpol_H_rel_dB": -31.991,
+        "xpol_E_abs_dBi": -40.867,
+        "xpol_H_abs_dBi": -24.231,
+        "ff_runtime_s": 4.34
+      }
+    },
+    "ant3": {
+      "cell": "A4_ant3_vias",
+      "probe_d_mm": 1.0,
+      "s_param_mm": 4.83,
+      "f0": {
+        "f0_ghz": 5.052252,
+        "s11_min_db": -12.091,
+        "f_low_ghz": 5.03801,
+        "f_high_ghz": 5.066944,
+        "bw_10db_mhz": 28.934,
+        "bw_10db_pct": 0.573,
+        "runtime_s": 8.07,
+        "s_file": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A4_NguyenHuy2026\\A4_ant3_vias_sparam.s1p"
+      },
+      "freq_reduction_pct_vs_ant1": 34.82,
+      "area_miniaturization_pct_vs_ant1": 57.52,
+      "paper_f0_ghz": 5.0,
+      "f0_err_vs_paper_pct": 1.05,
+      "ff": {
+        "freq_ghz": 5.0523,
+        "omega_check_sr": 12.5584,
+        "radiated_power_W": 0.0017112564355995876,
+        "net_input_power_W": 0.0023431019197722278,
+        "net_available_power_W": 0.0025,
+        "rad_efficiency_pct": 73.034,
+        "tot_efficiency_pct": 68.45,
+        "api_rad_efficiency_pct": 73.034,
+        "api_sys_efficiency_pct": 68.45,
+        "directivity_max_dBi": 7.1179,
+        "directivity_broadside_dBi": 7.118,
+        "realized_gain_broadside_dBi": 5.4716,
+        "ieee_gain_broadside_dBi": 5.7531,
+        "fb_ratio_dB": 13.395,
+        "E_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A4_NguyenHuy2026\\A4_ant3_vias_ff_5052MHz_Eplane.csv",
+        "H_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A4_NguyenHuy2026\\A4_ant3_vias_ff_5052MHz_Hplane.csv",
+        "gain_broadside_dBi": 5.472,
+        "gain_peak_E_dBi": 5.472,
+        "gain_peak_H_dBi": 5.472,
+        "xpol_E_rel_dB": -39.986,
+        "xpol_H_rel_dB": -39.967,
+        "xpol_E_abs_dBi": -34.514,
+        "xpol_H_abs_dBi": -34.496,
+        "ff_runtime_s": 2.44
+      }
+    },
+    "ant4": {
+      "cell": "A4_ant4_final",
+      "probe_d_mm": 1.8,
+      "s_param_mm": 4.83,
+      "f0": {
+        "f0_ghz": 4.68008,
+        "s11_min_db": -4.91,
+        "f_low_ghz": null,
+        "f_high_ghz": null,
+        "bw_10db_mhz": 0.0,
+        "bw_10db_pct": 0.0,
+        "runtime_s": 7.93,
+        "s_file": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A4_NguyenHuy2026\\A4_ant4_final_sparam.s1p"
+      },
+      "freq_reduction_pct_vs_ant1": 39.63,
+      "area_miniaturization_pct_vs_ant1": 63.55,
+      "paper_f0_ghz": 4.5,
+      "f0_err_vs_paper_pct": 4.0,
+      "ff": {
+        "freq_ghz": 4.6801,
+        "omega_check_sr": 12.5584,
+        "radiated_power_W": 0.001258349916043947,
+        "net_input_power_W": 0.0016955960798635244,
+        "net_available_power_W": 0.0025,
+        "rad_efficiency_pct": 74.213,
+        "tot_efficiency_pct": 50.334,
+        "api_rad_efficiency_pct": 74.213,
+        "api_sys_efficiency_pct": 50.334,
+        "directivity_max_dBi": 6.9861,
+        "directivity_broadside_dBi": 6.984,
+        "realized_gain_broadside_dBi": 4.0029,
+        "ieee_gain_broadside_dBi": 5.6891,
+        "fb_ratio_dB": 13.429,
+        "E_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A4_NguyenHuy2026\\A4_ant4_final_ff_4680MHz_Eplane.csv",
+        "H_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A4_NguyenHuy2026\\A4_ant4_final_ff_4680MHz_Hplane.csv",
+        "gain_broadside_dBi": 4.003,
+        "gain_peak_E_dBi": 4.005,
+        "gain_peak_H_dBi": 4.003,
+        "xpol_E_rel_dB": -41.004,
+        "xpol_H_rel_dB": -40.721,
+        "xpol_E_abs_dBi": -37.001,
+        "xpol_H_abs_dBi": -36.718,
+        "ff_runtime_s": 2.43
+      }
+    }
+  },
+  "ant4_sensitivity": {
+    "s_4p80_d_1p80": {
+      "f0_ghz": 4.733333,
+      "s11_min_db": -4.93,
+      "f_low_ghz": null,
+      "f_high_ghz": null,
+      "bw_10db_mhz": 0.0,
+      "bw_10db_pct": 0.0,
+      "runtime_s": 6.94,
+      "s_file": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A4_NguyenHuy2026\\A4_ant4_s4p80.s1p"
+    },
+    "d_1.4": {
+      "f0_ghz": 4.688488,
+      "s11_min_db": -8.267,
+      "f_low_ghz": null,
+      "f_high_ghz": null,
+      "bw_10db_mhz": 0.0,
+      "bw_10db_pct": 0.0,
+      "runtime_s": 7.8,
+      "s_file": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A4_NguyenHuy2026\\A4_ant4_d1p4.s1p",
+      "d_mm": 1.4
+    },
+    "d_2.2": {
+      "f0_ghz": 4.667467,
+      "s11_min_db": -3.335,
+      "f_low_ghz": null,
+      "f_high_ghz": null,
+      "bw_10db_mhz": 0.0,
+      "bw_10db_pct": 0.0,
+      "runtime_s": 10.23,
+      "s_file": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A4_NguyenHuy2026\\A4_ant4_d2p2.s1p",
+      "d_mm": 2.2
+    }
+  },
+  "surface_currents": {
+    "ant2": {
+      "n_cells_plotted": 263,
+      "j_max_A_per_m": 583258.3782,
+      "j_p98_A_per_m": 247101.6602,
+      "j_mean_A_per_m": 56608.3033,
+      "clim_vmax_A_per_m": 215260.0335,
+      "png": "g:\\uni\\MicroWave and antena\\project\\figures\\currents\\A4_ant2_gaps_Jsurf.png",
+      "actual_freq_ghz": 8.2472
+    },
+    "ant3": {
+      "n_cells_plotted": 278,
+      "j_max_A_per_m": 382473.6668,
+      "j_p98_A_per_m": 216754.3172,
+      "j_mean_A_per_m": 60599.4167,
+      "clim_vmax_A_per_m": 175717.3795,
+      "png": "g:\\uni\\MicroWave and antena\\project\\figures\\currents\\A4_ant3_vias_Jsurf.png",
+      "actual_freq_ghz": 5.0523
+    },
+    "ant4": {
+      "n_cells_plotted": 291,
+      "j_max_A_per_m": 268701.9892,
+      "j_p98_A_per_m": 178003.7189,
+      "j_mean_A_per_m": 48006.3946,
+      "clim_vmax_A_per_m": 151757.3574,
+      "png": "g:\\uni\\MicroWave and antena\\project\\figures\\currents\\A4_ant4_final_Jsurf.png",
+      "actual_freq_ghz": 4.6801
+    }
+  },
+  "fem_spot_check": {
+    "s_param": {
+      "f0_ghz": 3.8,
+      "s11_min_db": -0.945,
+      "f_low_ghz": null,
+      "f_high_ghz": null,
+      "bw_10db_mhz": 0.0,
+      "bw_10db_pct": 0.0
+    },
+    "ff": {
+      "freq_ghz": 4.6801,
+      "omega_check_sr": 12.5651,
+      "radiated_power_W": 1.5742452499589877e-05,
+      "net_input_power_W": 5.326715378934976e-05,
+      "net_available_power_W": 0.0025,
+      "rad_efficiency_pct": 29.554,
+      "tot_efficiency_pct": 0.63,
+      "api_rad_efficiency_pct": 29.554,
+      "api_sys_efficiency_pct": 0.63,
+      "directivity_max_dBi": 5.9461,
+      "directivity_broadside_dBi": 6.984,
+      "realized_gain_broadside_dBi": -16.0625,
+      "ieee_gain_broadside_dBi": 0.6522,
+      "fb_ratio_dB": 13.429,
+      "E_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A4_NguyenHuy2026\\A4_ant4_final_ff_4680MHz_Eplane.csv",
+      "H_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A4_NguyenHuy2026\\A4_ant4_final_ff_4680MHz_Hplane.csv",
+      "gain_broadside_dBi": 4.003,
+      "gain_peak_E_dBi": 4.005,
+      "gain_peak_H_dBi": 4.003,
+      "xpol_E_rel_dB": -41.004,
+      "xpol_H_rel_dB": -40.721,
+      "xpol_E_abs_dBi": -37.001,
+      "xpol_H_abs_dBi": -36.718
+    },
+    "runtime_s": 18.08
+  },
+  "matched_variants": {
+    "ant1_sweep": {
+      "1.0": {
+        "f0_ghz": 7.621622,
+        "s11_min_db": -20.778,
+        "f_low_ghz": 7.538714,
+        "f_high_ghz": 7.709631,
+        "bw_10db_mhz": 170.917,
+        "bw_10db_pct": 2.243,
+        "d_mm": 1.0,
+        "s_file": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A4_NguyenHuy2026\\A4_ant1_m_d1p.s1p",
+        "runtime_s": 18.44
+      },
+      "1.25": {
+        "f0_ghz": 7.646647,
+        "s11_min_db": -18.561,
+        "f_low_ghz": 7.544671,
+        "f_high_ghz": 7.755094,
+        "bw_10db_mhz": 210.422,
+        "bw_10db_pct": 2.752,
+        "d_mm": 1.25,
+        "s_file": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A4_NguyenHuy2026\\A4_ant1_m_d1p25.s1p",
+        "runtime_s": 28.59
+      },
+      "1.5": {
+        "f0_ghz": 7.676677,
+        "s11_min_db": -11.106,
+        "f_low_ghz": 7.609356,
+        "f_high_ghz": 7.744311,
+        "bw_10db_mhz": 134.956,
+        "bw_10db_pct": 1.758,
+        "d_mm": 1.5,
+        "s_file": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A4_NguyenHuy2026\\A4_ant1_m_d1p5.s1p",
+        "runtime_s": 23.38
+      }
+    },
+    "ant4_sweep": {
+      "0.8": {
+        "f0_ghz": 4.6997,
+        "s11_min_db": -17.301,
+        "f_low_ghz": 4.68508,
+        "f_high_ghz": 4.713148,
+        "bw_10db_mhz": 28.068,
+        "bw_10db_pct": 0.597,
+        "d_mm": 0.8,
+        "s_file": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A4_NguyenHuy2026\\A4_ant4_m_d0p8.s1p",
+        "runtime_s": 7.83
+      },
+      "1.0": {
+        "f0_ghz": 4.698298,
+        "s11_min_db": -22.586,
+        "f_low_ghz": 4.679495,
+        "f_high_ghz": 4.7167,
+        "bw_10db_mhz": 37.204,
+        "bw_10db_pct": 0.792,
+        "d_mm": 1.0,
+        "s_file": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A4_NguyenHuy2026\\A4_ant4_m_d1p0.s1p",
+        "runtime_s": 9.98
+      },
+      "1.2": {
+        "f0_ghz": 4.692693,
+        "s11_min_db": -12.062,
+        "f_low_ghz": 4.678384,
+        "f_high_ghz": 4.707437,
+        "bw_10db_mhz": 29.053,
+        "bw_10db_pct": 0.619,
+        "d_mm": 1.2,
+        "s_file": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A4_NguyenHuy2026\\A4_ant4_m_d1p2.s1p",
+        "runtime_s": 14.81
+      }
+    },
+    "A4_ant1_base_matched": {
+      "d_mm": 1.0,
+      "f0": {
+        "f0_ghz": 7.621622,
+        "s11_min_db": -20.779,
+        "f_low_ghz": 7.538639,
+        "f_high_ghz": 7.709642,
+        "bw_10db_mhz": 171.003,
+        "bw_10db_pct": 2.244,
+        "d_mm": 1.0,
+        "s_file": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A4_NguyenHuy2026\\A4_ant1_base_matched_sparam.s1p"
+      },
+      "ff": {
+        "freq_ghz": 7.6216,
+        "omega_check_sr": 12.5584,
+        "radiated_power_W": 0.002291694587224889,
+        "net_input_power_W": 0.0024725237413581974,
+        "net_available_power_W": 0.0025,
+        "rad_efficiency_pct": 92.686,
+        "tot_efficiency_pct": 91.668,
+        "api_rad_efficiency_pct": 92.686,
+        "api_sys_efficiency_pct": 91.668,
+        "directivity_max_dBi": 7.8382,
+        "directivity_broadside_dBi": 7.838,
+        "realized_gain_broadside_dBi": 7.4603,
+        "ieee_gain_broadside_dBi": 7.5084,
+        "fb_ratio_dB": 15.778,
+        "E_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A4_NguyenHuy2026\\A4_ant1_base_matched_ff_7622MHz_Eplane.csv",
+        "H_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A4_NguyenHuy2026\\A4_ant1_base_matched_ff_7622MHz_Hplane.csv",
+        "gain_broadside_dBi": 7.46,
+        "gain_peak_E_dBi": 7.46,
+        "gain_peak_H_dBi": 7.46,
+        "xpol_E_rel_dB": -49.517,
+        "xpol_H_rel_dB": -27.674,
+        "xpol_E_abs_dBi": -42.057,
+        "xpol_H_abs_dBi": -20.213
+      },
+      "sp_runtime_s": 29.12,
+      "ff_runtime_s": 4.71
+    },
+    "A4_ant4_final_matched": {
+      "d_mm": 1.0,
+      "f0": {
+        "f0_ghz": 4.698298,
+        "s11_min_db": -22.58,
+        "f_low_ghz": 4.6795,
+        "f_high_ghz": 4.716699,
+        "bw_10db_mhz": 37.199,
+        "bw_10db_pct": 0.792,
+        "d_mm": 1.0,
+        "s_file": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A4_NguyenHuy2026\\A4_ant4_final_matched_sparam.s1p"
+      },
+      "freq_reduction_pct_vs_ant1_matched": 38.36,
+      "area_miniaturization_pct_vs_ant1_matched": 62.0,
+      "ff": {
+        "freq_ghz": 4.6983,
+        "omega_check_sr": 12.5584,
+        "radiated_power_W": 0.0018481956710091746,
+        "net_input_power_W": 0.0024662533201946025,
+        "net_available_power_W": 0.0025,
+        "rad_efficiency_pct": 74.939,
+        "tot_efficiency_pct": 73.928,
+        "api_rad_efficiency_pct": 74.939,
+        "api_sys_efficiency_pct": 73.928,
+        "directivity_max_dBi": 6.9974,
+        "directivity_broadside_dBi": 6.997,
+        "realized_gain_broadside_dBi": 5.6855,
+        "ieee_gain_broadside_dBi": 5.7445,
+        "fb_ratio_dB": 13.272,
+        "E_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A4_NguyenHuy2026\\A4_ant4_final_matched_ff_4698MHz_Eplane.csv",
+        "H_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A4_NguyenHuy2026\\A4_ant4_final_matched_ff_4698MHz_Hplane.csv",
+        "gain_broadside_dBi": 5.686,
+        "gain_peak_E_dBi": 5.686,
+        "gain_peak_H_dBi": 5.686,
+        "xpol_E_rel_dB": -40.904,
+        "xpol_H_rel_dB": -41.462,
+        "xpol_E_abs_dBi": -35.219,
+        "xpol_H_abs_dBi": -35.777
+      },
+      "sp_runtime_s": 10.78,
+      "ff_runtime_s": 4.1
+    }
+  },
+  "paper_targets": {
+    "f0_ghz": {
+      "ant1": 7.5,
+      "ant2": 7.85,
+      "ant3": 5.0,
+      "ant4": 4.5
+    },
+    "ant4_bw_sim_mhz": 80.0,
+    "ant4_bw_mea_mhz": 40.0,
+    "ant4_gain_dBi": 5.1,
+    "ant4_fb_dB": 13.0,
+    "ant4_xpol_dB": -40.0
+  },
+  "gate_4": {
+    "ant1_f0_within_5pct_7p5": true,
+    "ant2_stays_near_ant1": true,
+    "ant3_drops_near_5p0": true,
+    "ant4_f0_within_3pct_4p5": false,
+    "ant4_xpol_lt_m35dB": true,
+    "ant4_gain_ge_4p0dBi": true
+  },
+  "gate_4_matched": {
+    "ant1_matched_s11_lt_m15dB": true,
+    "ant4_matched_s11_lt_m12dB": true,
+    "ant4_matched_gain_ge_5p0dBi": true,
+    "ant4_matched_xpol_lt_m38dB": true,
+    "ant4_matched_freq_red_ge_38pct": true
+  }
+}

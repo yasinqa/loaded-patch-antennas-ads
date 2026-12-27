@@ -1,0 +1,19 @@
+{
+  "cell": "B1_slot_bw",
+  "library": "TrackB_lib",
+  "preset": "Momentum Microwave",
+  "feed_type": "TML",
+  "cells_per_wavelength": 20,
+  "edge_mesh": "Automatic",
+  "f_start_ghz": 2.05,
+  "f_stop_ghz": 2.85,
+  "num_freq_pts": 1000,
+  "s_file": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B1_slot_bw\\B1_slot_bw_sparam.s1p",
+  "sim_runtime_s": 47.97,
+  "total_runtime_s": 49.78,
+  "sim_path": "g:/uni/MicroWave and antena/project/ads_workspaces/TrackB_Unified245_wrk/simulation/TrackB_lib/%B1_slot_bw/rfpro/000019/000020",
+  "sim_work_dir": "g:\\uni\\MicroWave and antena\\project\\ads_workspaces\\TrackB_Unified245_wrk\\simulation\\TrackB_lib\\%B1_slot_bw\\rfpro\\000019\\000020\\work",
+  "farfield_results": {},
+  "farfield_excitations": {},
+  "superposition_check": {}
+}

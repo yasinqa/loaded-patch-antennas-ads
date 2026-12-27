@@ -1,0 +1,25 @@
+{
+  "cell": "A1_cal_base_LI10p0",
+  "analysis_name": "Mom_A1_cal_base_LI10p0",
+  "summary_filename": "A1_cal_base_LI10p0_nar_summary.json",
+  "library": "A1_Sung2003_lib",
+  "workspace_dir": "g:\\uni\\MicroWave and antena\\project\\ads_workspaces\\TrackA_Validation_wrk",
+  "output_dir": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A1_Sung2003",
+  "s_filename": "A1_cal_base_LI10p0_narrow.s1p",
+  "ports": [
+    {
+      "name": "P1",
+      "plus": "P1_plus",
+      "minus": "P1_minus",
+      "z0_ohm": 50
+    }
+  ],
+  "feed_type": "TML",
+  "edge_mesh": "Automatic",
+  "cells_per_wavelength": 20,
+  "sweep_mode": "adaptive",
+  "f_start_ghz": 1.85,
+  "f_stop_ghz": 2.02,
+  "max_samples": 25,
+  "farfield_freqs_ghz": []
+}

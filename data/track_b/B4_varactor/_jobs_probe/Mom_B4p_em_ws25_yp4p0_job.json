@@ -1,0 +1,38 @@
+{
+  "cell": "B4p_em_ws25_yp4p0",
+  "analysis_name": "Mom_B4p_em_ws25_yp4p0",
+  "summary_filename": "B4p_em_ws25_yp4p0_summary.json",
+  "library": "TrackB_lib",
+  "workspace_dir": "g:\\uni\\MicroWave and antena\\project\\ads_workspaces\\TrackB_Unified245_wrk",
+  "output_dir": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B4_varactor",
+  "s_filename": "B4p_em_ws25_yp4p0.s2p",
+  "ports": [
+    {
+      "name": "P1",
+      "plus": "P1_plus",
+      "minus": [
+        "P1_minus_W",
+        "P1_minus_E",
+        "P1_minus_S",
+        "P1_minus_N"
+      ],
+      "z0_ohm": 50,
+      "feed_type": "Direct"
+    },
+    {
+      "name": "P2",
+      "plus": "P2_plus",
+      "minus": "P2_minus",
+      "z0_ohm": 50,
+      "feed_type": "Direct"
+    }
+  ],
+  "feed_type": "Direct",
+  "edge_mesh": "Automatic",
+  "cells_per_wavelength": 18,
+  "sweep_mode": "adaptive",
+  "f_start_ghz": 1.2,
+  "f_stop_ghz": 5.0,
+  "max_samples": 60,
+  "farfield_freqs_ghz": []
+}

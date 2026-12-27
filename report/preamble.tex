@@ -1,0 +1,196 @@
+% ======================================================================
+% Preamble — Loaded Microstrip Patch Antennas Persian LaTeX Report
+% Engine: XeLaTeX + xepersian (MUST be loaded ABSOLUTELY LAST)
+% ======================================================================
+
+\usepackage[a4paper, top=2.3cm, bottom=2.3cm, right=2.6cm, left=2.2cm, headheight=18pt, footskip=1.1cm]{geometry}
+\usepackage{amsmath, amssymb, mathtools}
+\usepackage{graphicx}
+\graphicspath{
+  {../figures/circuits/}
+  {../figures/geom_checks/}
+  {../figures/currents/}
+  {../figures/track_a/}
+  {../figures/track_b/}
+}
+
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{float}
+\usepackage{subcaption}
+\usepackage[table]{xcolor}
+
+% Tasteful Academic Color Palette (Amirkabir / IEEE style)
+\definecolor{autnavy}{HTML}{1B365D}
+\definecolor{autteal}{HTML}{0F766E}
+\definecolor{autslate}{HTML}{334155}
+\definecolor{auttint}{HTML}{F1F5F9}
+\definecolor{autwarn}{HTML}{B45309}
+\definecolor{autwarntint}{HTML}{FEF3C7}
+\definecolor{autborder}{HTML}{CBD5E1}
+
+\usepackage[most]{tcolorbox}
+\newtcolorbox{keybox}[1][نکته کلیدی]{
+  enhanced,
+  breakable,
+  colback=auttint,
+  colframe=autnavy,
+  coltitle=white,
+  fonttitle=\bfseries,
+  title={#1},
+  boxrule=0.8pt,
+  arc=3pt,
+  left=10pt,
+  right=10pt,
+  top=8pt,
+  bottom=8pt,
+  before skip=10pt,
+  after skip=10pt,
+  bottomrule=0.8pt,
+  rightrule=3.5pt,
+}
+
+\newtcolorbox{warnbox}[1][توضیح فنی]{
+  enhanced,
+  breakable,
+  colback=autwarntint!45,
+  colframe=autwarn,
+  coltitle=white,
+  fonttitle=\bfseries,
+  title={#1},
+  boxrule=0.7pt,
+  arc=3pt,
+  left=10pt,
+  right=10pt,
+  top=7pt,
+  bottom=7pt,
+  before skip=8pt,
+  after skip=8pt,
+  rightrule=3.2pt,
+}
+
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{caption}
+\usepackage{setspace}
+\setstretch{1.22}
+
+% Clean caption styling
+\captionsetup{
+  labelfont={bf, color=autnavy},
+  textfont={small},
+  skip=6pt,
+  justification=centering,
+}
+\captionsetup[subfigure]{
+  labelfont={bf, small},
+  textfont={footnotesize},
+  skip=4pt,
+}
+
+% List spacing (use Latin bullet so BNazanin never misses U+2022)
+\setlist{itemsep=2pt, topsep=4pt, parsep=1pt}
+\setlist[itemize,1]{label={\textcolor{autteal}{\lr{\textbullet}}}}
+\setlist[itemize,2]{label={\textcolor{autnavy}{\lr{--}}}}
+
+% Column helpers
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+\newcolumntype{L}[1]{>{\raggedleft\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\centering\arraybackslash}X}
+\renewcommand{\arraystretch}{1.28}
+
+% Chapter & section styling
+\titleformat{\chapter}[display]
+  {\normalfont\huge\bfseries}
+  {\hfill\large\textcolor{autteal}{\chaptertitlename~\thechapter}}
+  {4pt}
+  {\textcolor{autnavy}{\titlerule[1.8pt]}\vspace{8pt}\huge\color{autnavy}}
+  [{\vspace{6pt}\textcolor{autnavy}{\titlerule[0.5pt]}}]
+\titlespacing*{\chapter}{0pt}{-14pt}{16pt}
+
+\titleformat{\section}
+  {\normalfont\Large\bfseries\color{autnavy}}
+  {\textcolor{autnavy}{\thesection}}{0.8em}{\color{autnavy}}
+  [{\vspace{-6pt}\textcolor{autborder}{\titlerule[0.6pt]}}]
+\titlespacing*{\section}{0pt}{12pt}{6pt}
+
+\titleformat{\subsection}
+  {\normalfont\large\bfseries\color{autteal}}
+  {\textcolor{autteal}{\thesubsection}}{0.7em}{\color{autteal}}
+\titlespacing*{\subsection}{0pt}{9pt}{4pt}
+
+\titleformat{\subsubsection}
+  {\normalfont\normalsize\bfseries\color{autslate}}
+  {\thesubsubsection}{0.6em}{}
+
+% Running headers / footers (zero collision between R and L)
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[R]{\small\color{autslate}\nouppercase{\leftmark}}
+\fancyhead[L]{\small\color{autteal}ریزموج و آنتن}
+\fancyfoot[C]{\small\color{autnavy}\thepage}
+\renewcommand{\headrulewidth}{0.5pt}
+\renewcommand{\footrulewidth}{0.3pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{autborder}\leaders\hrule height \headrulewidth\hfill}}
+\renewcommand{\footrule}{\hbox to\headwidth{\color{autborder}\leaders\hrule height \footrulewidth\hfill}}
+
+\fancypagestyle{plain}{
+  \fancyhf{}
+  \fancyfoot[C]{\small\color{autnavy}\thepage}
+  \renewcommand{\headrulewidth}{0pt}
+  \renewcommand{\footrulewidth}{0.3pt}
+}
+
+% Hyperref MUST come right before xepersian
+\usepackage[
+  unicode=true,
+  colorlinks=true,
+  linkcolor=autnavy,
+  citecolor=autteal,
+  urlcolor=autnavy,
+  pdftitle={تحلیل، اعتبارسنجی و مقایسه جامع آنتن‌های پچ میکروستریپ بارگذاری‌شده},
+  pdfauthor={یاسین قاسمی}
+]{hyperref}
+
+% ======================================================================
+% xepersian MUST BE LOADED ABSOLUTELY LAST
+% ======================================================================
+\usepackage[extrafootnotefeatures]{xepersian}
+
+\settextfont[
+  Scale=1.16,
+  Path={G:/texLive/texlive/2026/texmf-dist/fonts/truetype/myfonts/},
+  BoldFont={BNaznnBd.ttf},
+  AutoFakeSlant=0.18
+]{BNazanin.ttf}
+
+\setdigitfont[Scale=0.96]{Tahoma}
+
+\setlatintextfont[Scale=0.94]{Times New Roman}
+\setlatinmonofont[Scale=0.84]{Consolas}
+
+% Convenience macros for clean RTL/LTR discipline
+\newcommand{\ADS}{\lr{Keysight ADS 2027}}
+\newcommand{\Mom}{\lr{Momentum Microwave}}
+\newcommand{\TM}[1]{$\mathrm{TM}_{#1}$}
+\newcommand{\dB}{\,\mathrm{dB}}
+\newcommand{\dBi}{\,\mathrm{dBi}}
+\newcommand{\GHz}{\,\mathrm{GHz}}
+\newcommand{\MHz}{\,\mathrm{MHz}}
+\newcommand{\mm}{\,\mathrm{mm}}
+\newcommand{\pF}{\,\mathrm{pF}}
+\newcommand{\nH}{\,\mathrm{nH}}
+\newcommand{\Ohm}{\,\Omega}
+\newcommand{\sr}{\,\mathrm{sr}}
+\newcommand{\md}{\mbox{\lr{--}}}
+
+% Float friendliness
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.75}
+\setlength{\textfloatsep}{12pt plus 2pt minus 2pt}
+\setlength{\intextsep}{10pt plus 2pt minus 2pt}

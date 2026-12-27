@@ -1,0 +1,99 @@
+\chapter{تحلیل مصالحه‌های مهندسی، راهنمای انتخاب کاربردی و نتیجه‌گیری}
+\label{ch:conclusion}
+
+در طراحی آنتن‌های پچ میکروستریپ بارگذاری‌شده، هیچ روش «برتر مطلق» وجود ندارد؛ هر روش یک شاخص کلیدی را به‌طور چشمگیر بهبود می‌دهد و هم‌زمان هزینه مشخصی روی سایر شاخص‌ها تحمیل می‌کند. این فصل، پنج مصالحه اصلی کشف‌شده در طول شبیه‌سازی‌های دو\hspace{1pt}مسیره را جمع‌بندی کرده و یک راهنمای عملی برای انتخاب معماری مناسب در سامانه‌های مخابراتی ارائه می‌دهد.
+
+\section{ماتریس انتخاب کاربردی}
+\label{sec:app_matrix}
+
+جدول~\ref{tab:selection_matrix} انتخاب بهینه هر مکانیزم بارگذاری را متناسب با نیازهای مختلف مهندسی مخابرات خلاصه می‌کند.
+
+\begin{table}[H]
+  \centering
+  \caption{ماتریس راهنمای انتخاب تکنیک بارگذاری آنتن پچ بر اساس کاربرد نهایی}
+  \label{tab:selection_matrix}
+  \small
+  \begin{tabularx}{\textwidth}{@{} >{\bfseries\color{autnavy}}p{3.0cm} >{\centering\arraybackslash}p{2.3cm} Y Y @{}}
+    \toprule
+    \textbf{کاربرد هدف} & \textbf{روش پیشنهادی} & \textbf{مهم‌ترین مزیت} & \textbf{مصالحه / الزام طراحی} \\
+    \midrule
+    سامانه‌های \lr{5G} و مخابرات پهن‌باند کم‌ارتفاع & \lr{A3 / B1} (شیاردار با تغذیه پراب) & افزایش پهنای باند تا $1.51\times\md{}2.13\times$ بدون افزایش ضخامت زیرلایه & حساسیت به پهنای شکاف، تغذیه پراب ضروری است \\
+    گره‌های فشرده \lr{IoT} و پوشیدنی‌ها & \lr{A4 / B2} (موج آهسته + ۴ \lr{Via}) & کاهش مساحت معادل $50\%\md{}64\%$ و \lr{X-pol} کمتر از $-40\dB$ & کاهش پهنای باند و بهره، نیاز به تلرانس حکاکی دقیق ($0.10\md{}0.14\mm$) \\
+    آنتن‌های فعال مجتمع و تقویت‌کننده‌های توان & \lr{A1 / B3} (\lr{H-DGS}) & سرکوب $13.8\md{}19.7\dB$ هارمونیک دوم با افت بهره ناچیز ($<0.04\dB$) & لوب پشتی کوچک روی زیرلایه ضخیم و نیاز به فضای پشت زمین \\
+    رادیو شناختی و فرستنده‌های دو‌باند چابک & \lr{A2 / B4} (شیار + وارکتور) & تنظیم‌پذیری پیوسته نسبت $f_2/f_1 \approx 1.47\md{}1.95\times$ در الگوی \TM{01} & تلفات $I^2 R_s$ وارکتور در باند بالا و نیاز به شبکه بایاس \lr{DC} \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\section{پنج مصالحه کلیدی کشف‌شده در این پژوهش}
+\label{sec:tradeoffs}
+
+\begin{enumerate}
+  \item \textbf{حد \lr{Chu--Harrington} در کوچک‌سازی موج آهسته (\lr{B2 / A4}):} در آنتن \lr{B2\_via\_gap\_mini}، کاهش $-29.50\%$ در فرکانس تشدید (کاهش مساحت معادل $50.3\%$) دقیقاً مطابق پیش‌بینی حد \lr{Chu} منجر به نصف شدن پهنای باند امپدانسی (از $33.98\MHz$ به $13.61\MHz$)، افت بهره واقعی از $7.67\dBi$ به $6.04\dBi$ و کاهش نسبت \lr{F/B} از $22.63\dB$ به $9.50\dB$ گردید.
+  \item \textbf{تلفات اهمی $I^2 R_s$ وارکتور در باند بالا (\lr{A2 / B4}):} چون در فرکانس $f_2$ چگالی جریان بالایی دقیقاً از پل خازنی مرکزی عبور می‌کند، مقاومت سری واقعی وارکتور ($R_s = 1.2\Ohm$) موجب افت راندمان تشعشعی از $83.7\%$ به $63.5\%$ در \lr{A2} (افت بهره $0.94\dB$) و از $91.2\%$ به $50.1\%$ در \lr{B4} (افت بهره $2.09\dB$) می‌شود. در طراحی عملی، انتخاب وارکتور با $Q$ بالا (مقاومت سری پایین) حیاتی است.
+  \item \textbf{اثر ضخامت زیرلایه بر لوب پشتی \lr{H-DGS} (\lr{A1} در برابر \lr{B3}):} یک ساختار \lr{H-DGS} تکی روی زیرلایه نازک \lr{A1} ($h = 0.508\mm$) به تضعیف توان تشعشعی $17.85\dB$ و افت جریان بدنه پچ $24.06\dB$ رسید، اما روی زیرلایه ضخیم‌تر \lr{B3} ($h = 1.575\mm$, بیش از $3.1\times$ ضخیم‌تر)، تابش باقیمانده از خود شکاف در هارمونیک دوم ($\mathrm{F/B} = -4.06\dB$) تضعیف توان کل را در $10.57\dB$ محدود کرد.
+  \item \textbf{اثر راکتانس سری معماری تغذیه (\lr{Inset} در برابر \lr{Probe}):} برش داخلی خط تغذیه \lr{Inset} در آنتن‌های چندمدی، راکتانس سلفی سری ($+60\Ohm$ تا $+88\Ohm$) اضافه می‌کند. جایگزینی آن با تغذیه پراب کواکسیال در \lr{B1} پهنای باند را $+81\%$ افزایش داد ($28.74 \to 52.09\MHz$) و در \lr{B4} نسبت تنظیم‌پذیری را به $1.47\md{}1.89\times$ گسترش داد.
+  \item \textbf{ملاحظات شبیه‌سازی \lr{2.5D MoM} در برابر \lr{3D FEM}:} در زیرلایه‌های نازک تا متوسط، موتور \lr{Momentum} \lr{Microwave} با مش لبه و زمین محدود سرعت بسیار بالاتر (تنها چند ثانیه برای استخراج هر فرکانس) و دقت استثنایی ارائه می‌دهد؛ اما در هندسه‌های فوق‌فشرده با شکاف‌های زیر $0.15\mm$ و زمین‌های کوچک (نظیر \lr{A4}) یا زیرلایه‌های بسیار ضخیم، اثرات لبه دی‌الکتریک سه‌بعدی می‌تواند حدود $2\%$ تا $4\%$ جابه‌جایی فرکانسی نسبت به \lr{HFSS} ایجاد کند.
+\end{enumerate}
+
+\section{جمع‌بندی و پیشنهادها برای کارهای آینده}
+\label{sec:final_remarks}
+
+این گزارش نشان داد که اتوماسیون تمام‌موج در \ADS{} با رعایت دقیق اصول زمین محدود، حفره‌های \lr{Anti-pad}، پدهای پله‌ای ۱۲-راسی و استخراج مستقل میدان دور، امکان اعتبارسنجی کمی و مقایسه کاملاً هم‌سنج مکانیزم‌های بارگذاری آنتن پچ را با خطای بسیار پایین فراهم می‌کند. در ادامه این پژوهش می‌توان موضوعات زیر را بررسی نمود:
+\begin{itemize}
+  \item ترکیب دو روش مکمل روی یک پچ واحد (برای مثال، افزودن \lr{H-DGS} به آنتن پهن‌باند \lr{B1\_slot\_bw\_probe} یا آنتن کوچک‌شده \lr{B2\_via\_gap\_mini}).
+  \item طراحی شبکه بایاس \lr{DC} واقعی با چوک‌های \lr{RF} برای \lr{B4\_varactor\_probe} و اندازه‌گیری اثر آن بر الگو و تلفات.
+  \item ساخت نمونه آزمایشگاهی و اندازه‌گیری \lr{VNA} و اتاق بی‌انعکاس (\lr{Anechoic Chamber}) جهت راستی‌آزمایی عملی نتایج.
+\end{itemize}
+
+% ======================================================================
+% REFERENCES (STRICTLY LTR ENGLISH — IEEE FORMAT)
+% ======================================================================
+\clearpage
+\begin{latin}
+\renewcommand{\bibname}{References}
+\begin{thebibliography}{10}
+\addcontentsline{toc}{chapter}{مراجع}
+
+\bibitem{sung2003}
+Y.~J.~Sung, M.~Kim, and Y.-S.~Kim,
+``Harmonics reduction with defected ground structure for a microstrip patch antenna,''
+\emph{IEEE Antennas and Wireless Propagation Letters}, vol.~2, pp.~111--113, 2003.
+
+\bibitem{khidre2015}
+A.~Khidre, F.~Yang, and A.~Z.~Elsherbeni,
+``A patch antenna with a varactor-loaded slot for reconfigurable dual-band operation,''
+\emph{IEEE Transactions on Antennas and Propagation}, vol.~63, no.~2, pp.~755--760, Feb.~2015.
+
+\bibitem{sze2000}
+J.-Y.~Sze and K.-L.~Wong,
+``Slotted rectangular microstrip antenna for bandwidth enhancement,''
+\emph{IEEE Transactions on Antennas and Propagation}, vol.~48, no.~8, pp.~1149--1152, Aug.~2000.
+
+\bibitem{nguyenhuy2026}
+H.~Nguyen-Huy, H.~Tran, H.~Pham-Duy, T.~Dao-Duc, and N.~Hussain,
+``Compact and low cross-polarization microstrip patch antenna for 5G Internet of Things applications,''
+\emph{PLoS One}, vol.~21, no.~2, p.~e0341549, Feb.~2026.
+
+\bibitem{balanis2016}
+C.~A.~Balanis,
+\emph{Antenna Theory: Analysis and Design}, 4th~ed.
+Hoboken, NJ, USA: Wiley, 2016.
+
+\bibitem{pozar2011}
+D.~M.~Pozar,
+\emph{Microwave Engineering}, 4th~ed.
+Hoboken, NJ, USA: Wiley, 2011.
+
+\bibitem{wheeler1975}
+H.~A.~Wheeler,
+``Transmission-line properties of a strip on a dielectric sheet on a plane,''
+\emph{IEEE Transactions on Microwave Theory and Techniques}, vol.~25, no.~8, pp.~631--647, Aug.~1977.
+
+\bibitem{chu1948}
+L.~J.~Chu,
+``Physical limitations of omni-directional antennas,''
+\emph{Journal of Applied Physics}, vol.~19, no.~12, pp.~1163--1175, Dec.~1948.
+
+\end{thebibliography}
+\end{latin}

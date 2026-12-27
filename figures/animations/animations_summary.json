@@ -1,0 +1,91 @@
+[
+  {
+    "stem": "anim_01_hdgs_2f0_blocking",
+    "gif_path": "g:\\uni\\MicroWave and antena\\project\\figures\\animations\\anim_01_hdgs_2f0_blocking.gif",
+    "gif_mb": 3.86,
+    "mp4_path": null,
+    "mp4_mb": null,
+    "frames": 36,
+    "fps": 15,
+    "figsize_px": [
+      1800,
+      900
+    ],
+    "shared_vmax": 1209.3,
+    "checks": [
+      "g:\\uni\\MicroWave and antena\\project\\figures\\animations\\_checks\\check_anim_01_hdgs_2f0_blocking_deg000.png",
+      "g:\\uni\\MicroWave and antena\\project\\figures\\animations\\_checks\\check_anim_01_hdgs_2f0_blocking_deg090.png"
+    ]
+  },
+  {
+    "stem": "anim_02_varactor_live_sweep",
+    "gif_path": "g:\\uni\\MicroWave and antena\\project\\figures\\animations\\anim_02_varactor_live_sweep.gif",
+    "gif_mb": 2.13,
+    "mp4_path": null,
+    "mp4_mb": null,
+    "frames": 60,
+    "fps": 15,
+    "figsize_px": [
+      1860,
+      810
+    ],
+    "checks": [
+      "g:\\uni\\MicroWave and antena\\project\\figures\\animations\\_checks\\check_anim_02_C0p31.png",
+      "g:\\uni\\MicroWave and antena\\project\\figures\\animations\\_checks\\check_anim_02_C0p74.png"
+    ]
+  },
+  {
+    "stem": "anim_03_varactor_f1_vs_f2_currents",
+    "gif_path": "g:\\uni\\MicroWave and antena\\project\\figures\\animations\\anim_03_varactor_f1_vs_f2_currents.gif",
+    "gif_mb": 5.42,
+    "mp4_path": null,
+    "mp4_mb": null,
+    "frames": 36,
+    "fps": 15,
+    "figsize_px": [
+      1800,
+      900
+    ],
+    "shared_vmax": 1351.2,
+    "checks": [
+      "g:\\uni\\MicroWave and antena\\project\\figures\\animations\\_checks\\check_anim_03_varactor_f1_vs_f2_currents_deg000.png",
+      "g:\\uni\\MicroWave and antena\\project\\figures\\animations\\_checks\\check_anim_03_varactor_f1_vs_f2_currents_deg090.png"
+    ]
+  },
+  {
+    "stem": "anim_04_slowwave_vias_activation",
+    "gif_path": "g:\\uni\\MicroWave and antena\\project\\figures\\animations\\anim_04_slowwave_vias_activation.gif",
+    "gif_mb": 3.75,
+    "mp4_path": null,
+    "mp4_mb": null,
+    "frames": 36,
+    "fps": 15,
+    "figsize_px": [
+      1800,
+      900
+    ],
+    "shared_vmax": 157506.8,
+    "checks": [
+      "g:\\uni\\MicroWave and antena\\project\\figures\\animations\\_checks\\check_anim_04_slowwave_vias_activation_deg000.png",
+      "g:\\uni\\MicroWave and antena\\project\\figures\\animations\\_checks\\check_anim_04_slowwave_vias_activation_deg090.png"
+    ]
+  },
+  {
+    "stem": "anim_05_slot_bw_dual_modes",
+    "gif_path": "g:\\uni\\MicroWave and antena\\project\\figures\\animations\\anim_05_slot_bw_dual_modes.gif",
+    "gif_mb": 5.6,
+    "mp4_path": null,
+    "mp4_mb": null,
+    "frames": 36,
+    "fps": 15,
+    "figsize_px": [
+      1800,
+      900
+    ],
+    "shared_vmax": 17249.7,
+    "checks": [
+      "g:\\uni\\MicroWave and antena\\project\\figures\\animations\\_checks\\check_anim_05_slot_bw_dual_modes_deg000.png",
+      "g:\\uni\\MicroWave and antena\\project\\figures\\animations\\_checks\\check_anim_05_slot_bw_dual_modes_deg090.png"
+    ]
+  }
+]

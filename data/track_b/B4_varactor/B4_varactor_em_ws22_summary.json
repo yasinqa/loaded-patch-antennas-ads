@@ -1,0 +1,19 @@
+{
+  "cell": "B4_varactor_em_ws22",
+  "library": "TrackB_lib",
+  "preset": "Momentum Microwave",
+  "feed_type": "TML",
+  "cells_per_wavelength": 18,
+  "edge_mesh": "Automatic",
+  "f_start_ghz": 1.2,
+  "f_stop_ghz": 5.0,
+  "num_freq_pts": 1000,
+  "s_file": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B4_varactor\\B4_varactor_em_ws22.s2p",
+  "sim_runtime_s": 203.87,
+  "total_runtime_s": 204.91,
+  "sim_path": "g:/uni/MicroWave and antena/project/ads_workspaces/TrackB_Unified245_wrk/simulation/TrackB_lib/%B4_varactor_em_ws22/rfpro/000001/000002",
+  "sim_work_dir": "g:\\uni\\MicroWave and antena\\project\\ads_workspaces\\TrackB_Unified245_wrk\\simulation\\TrackB_lib\\%B4_varactor_em_ws22\\rfpro\\000001\\000002\\work",
+  "farfield_results": {},
+  "farfield_excitations": {},
+  "superposition_check": {}
+}

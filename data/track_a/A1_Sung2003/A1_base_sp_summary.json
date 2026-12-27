@@ -1,0 +1,16 @@
+{
+  "cell": "A1_base",
+  "library": "A1_Sung2003_lib",
+  "preset": "Momentum Microwave",
+  "feed_type": "TML",
+  "cells_per_wavelength": 20,
+  "edge_mesh": "Automatic",
+  "f_start_ghz": 1.5,
+  "f_stop_ghz": 6.5,
+  "num_freq_pts": 1000,
+  "s_file": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A1_Sung2003\\A1_base_sparam.s1p",
+  "sim_runtime_s": 327.24,
+  "total_runtime_s": 328.26,
+  "sim_path": "g:/uni/MicroWave and antena/project/ads_workspaces/TrackA_Validation_wrk/simulation/A1_Sung2003_lib/%A1_base/rfpro/000001/000002",
+  "farfield_results": {}
+}

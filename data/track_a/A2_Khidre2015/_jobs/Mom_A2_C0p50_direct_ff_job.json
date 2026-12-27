@@ -1,0 +1,46 @@
+{
+  "cell": "A2_C0p50_direct",
+  "analysis_name": "Mom_A2_C0p50_direct_ff",
+  "summary_filename": "A2_C0p50_direct_ff_summary.json",
+  "library": "A2_Khidre2015_lib",
+  "workspace_dir": "g:\\uni\\MicroWave and antena\\project\\ads_workspaces\\TrackA_Validation_wrk",
+  "output_dir": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A2_Khidre2015",
+  "s_filename": "A2_C0p50_direct_ffpts.s1p",
+  "ports": [
+    {
+      "name": "P1",
+      "plus": "P1_plus",
+      "minus": [
+        "P1_minus_W",
+        "P1_minus_E",
+        "P1_minus_S",
+        "P1_minus_N"
+      ],
+      "z0_ohm": 50,
+      "feed_type": "Direct"
+    }
+  ],
+  "lumped_components": [
+    {
+      "name": "C_slot",
+      "pins": [
+        "P2_plus",
+        "P2_minus"
+      ],
+      "R": 0.0,
+      "L": 0.0,
+      "C": 5e-13,
+      "arrangement": "Series"
+    }
+  ],
+  "feed_type": "Direct",
+  "edge_mesh": "Automatic",
+  "cells_per_wavelength": 20,
+  "sweep_mode": "single_only",
+  "farfield_freqs_ghz": [
+    2.3205,
+    4.4
+  ],
+  "ff_res_deg": 2,
+  "pol_axis": "x"
+}

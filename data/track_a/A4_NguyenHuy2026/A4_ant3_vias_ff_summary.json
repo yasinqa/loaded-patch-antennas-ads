@@ -1,0 +1,38 @@
+{
+  "cell": "A4_ant3_vias",
+  "library": "A4_NguyenHuy2026_lib",
+  "preset": "Momentum Microwave",
+  "feed_type": "Direct",
+  "cells_per_wavelength": 35,
+  "edge_mesh": "Automatic",
+  "f_start_ghz": 1.5,
+  "f_stop_ghz": 6.5,
+  "num_freq_pts": 1,
+  "s_file": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A4_NguyenHuy2026\\A4_ant3_vias_ffpts.s1p",
+  "sim_runtime_s": 2.44,
+  "total_runtime_s": 3.42,
+  "sim_path": "g:/uni/MicroWave and antena/project/ads_workspaces/TrackA_Validation_wrk/simulation/A4_NguyenHuy2026_lib/%A4_ant3_vias/rfpro/000002/000003",
+  "sim_work_dir": "g:\\uni\\MicroWave and antena\\project\\ads_workspaces\\TrackA_Validation_wrk\\simulation\\A4_NguyenHuy2026_lib\\%A4_ant3_vias\\rfpro\\000002\\000003\\work",
+  "farfield_results": {
+    "5052MHz": {
+      "freq_ghz": 5.0523,
+      "omega_check_sr": 12.5584,
+      "radiated_power_W": 0.0017112564355995876,
+      "net_input_power_W": 0.0023431019197722278,
+      "net_available_power_W": 0.0025,
+      "rad_efficiency_pct": 73.034,
+      "tot_efficiency_pct": 68.45,
+      "api_rad_efficiency_pct": 73.034,
+      "api_sys_efficiency_pct": 68.45,
+      "directivity_max_dBi": 7.1179,
+      "directivity_broadside_dBi": 7.1179,
+      "realized_gain_broadside_dBi": 5.4716,
+      "ieee_gain_broadside_dBi": 5.7531,
+      "fb_ratio_dB": 13.3947,
+      "E_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A4_NguyenHuy2026\\A4_ant3_vias_ff_5052MHz_Eplane.csv",
+      "H_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A4_NguyenHuy2026\\A4_ant3_vias_ff_5052MHz_Hplane.csv"
+    }
+  },
+  "farfield_excitations": {},
+  "superposition_check": {}
+}

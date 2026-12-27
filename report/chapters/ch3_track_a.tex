@@ -1,0 +1,405 @@
+\chapter{مسیر اول (\lr{Track A}): بررسی، تئوری و اعتبارسنجی چهار مقاله مرجع}
+\label{ch:track_a}
+
+در این فصل، چهار مقاله مرجع و شاخص در زمینه بارگذاری آنتن‌های پچ میکروستریپ با جزئیات نظری، هندسی و نتایج تمام‌موج \ADS{} ارائه و اعتبارسنجی می‌شوند. تمامی اعداد و نمودارهای این فصل مستقیماً از خروجی‌های تأییدشده موتور \Mom{} و شبیه‌ساز \lr{hpeesofsim} استخراج شده‌اند.
+
+% ======================================================================
+\section{مقاله اول (\lr{A1}): حذف هارمونیک‌ها با ساختار زمین معیوب \lr{H-DGS} \lr{---} \lr{Sung et al.\ (2003)}}
+\label{sec:a1}
+
+در آنتن‌های فعال مجتمع، حضور هارمونیک‌های مرتبه دوم و سوم ($2f_0$ و $3f_0$) موجب تلف توان و تداخل طیفی می‌شود. مقاله \lr{Sung, Kim, \& Kim} در نشریه \lr{IEEE AWPL (2003)} یک شکاف \lr{H}-شکل در صفحه زمین زیر خط تغذیه میکروستریپ پیشنهاد می‌کند که بدون افزودن فیلتر مجزا و بدون افزایش ابعاد آنتن، ویژگی میان‌نگذر (\lr{Bandstop}) ایجاد می‌کند~\cite{sung2003}.
+
+\subsection{تئوری فیلتر میان‌نگذر \lr{LC} موازی}
+
+حکاکی دو بازوی عمودی به طول $L_d$ و عرض $W_d$ متصل به یک شکاف میانی باریک به عرض $g$ در صفحه زمین محدود \lr{cond2}، مسیر جریان برگشتی زمین زیر خط تغذیه را مسدود و طولانی می‌سازد. این اختلال الکترومغناطیسی با یک مدار تشدید موازی $L_{\mathrm{dgs}}\|C_{\mathrm{dgs}}$ به‌صورت \textbf{سری} با خط انتقال $50\Ohm$ مدل می‌شود که فرکانس قطب توقف آن برابر است با:
+\begin{equation}
+  f_{\mathrm{stop}} = \frac{1}{2\pi\sqrt{L_{\mathrm{dgs}}\,C_{\mathrm{dgs}}}}
+  \label{eq:hdgs_fstop}
+\end{equation}
+در فرکانس پایه $f_0 \ll f_{\mathrm{stop}}$، راکتانس مدار موازی کوچک و خط تغذیه تقریباً شفاف است؛ اما با تنظیم ابعاد \lr{H-DGS} روی $f_{\mathrm{stop}} \approx 2f_0$، امپدانس سری بسیار بزرگ شده و انرژی هارمونیک دوم پیش از رسیدن به پچ بازتاب می‌یابد.
+
+\subsection{ابعاد مرجع، رفع ابهام متنی و تحلیل فرکانس حفره‌ای}
+
+جدول~\ref{tab:a1_dims} ابعاد هندسی مقاله \lr{A1} و زیرلایه \lr{Rogers RT/duroid 5880} ($\varepsilon_r = 2.2$, $h = 0.508\mm$, $\tan\delta = 0.0009$) را نشان می‌دهد. در بررسی دقیق مقاله اصلی، دو نکته مهم کشف و تحلیل گردید:
+\begin{enumerate}
+  \item \textbf{تناقض جزئی بین متن و شکل ۱ مقاله:} متن مقاله مقدار $W_I = W_d = 2.0\mm$ را ذکر کرده در حالی‌که برچسب شکل ۱ عدد $1.8\mm$ را نشان می‌دهد. هر دو حالت در کالیبراسیون دوپورتی و خط باریک بررسی شدند و در نهایت پیکربندی متنی ($W_f = 1.565\mm$ برای $50\Ohm$ دقیق، $W_I = W_d = 2.0\mm$، $g = 0.2\mm$ و $d = 0.1\mm$) قفل شد.
+  \item \textbf{اختلاف فرکانس پایه ($1.94\GHz$ در برابر $1.82\GHz$):} تحلیل حفره‌ای نشان می‌دهد که یک پچ مربعی $52 \times 52\mm^2$ روی زیرلایه $\varepsilon_r = 2.2$ و $h = 0.508\mm$ به‌طور نظری در فرکانس $f_0 \approx 1.939\GHz$ تشدید می‌کند که با خروجی \Mom{} ($1.9404\GHz$) دقیقاً همخوان است. برای رسیدن به $1.82\GHz$ با همین ابعاد فیزیکی، ثابت دی‌الکتریک زیرلایه باید نزدیک به $\varepsilon_r \approx 2.50$ باشد.
+\end{enumerate}
+
+\begin{table}[H]
+  \centering
+  \caption{ابعاد هندسی و پارامترهای زیرلایه آنتن \lr{A1} (\lr{Sung et al., 2003})}
+  \label{tab:a1_dims}
+  \small
+  \begin{tabularx}{0.92\textwidth}{@{} >{\bfseries\color{autnavy}}c Y c >{\bfseries\color{autnavy}}c Y c @{}}
+    \toprule
+    \textbf{پارامتر} & \textbf{شرح} & \textbf{مقدار} & \textbf{پارامتر} & \textbf{شرح} & \textbf{مقدار} \\
+    \midrule
+    $W = L$ & ابعاد پچ مربعی & $52.0\mm$ & $L_d$ & طول بازوی \lr{H-DGS} & $20.0\mm$ \\
+    $W_f$ & عرض خط $50\Ohm$ & $1.565\mm$ & $W_d$ & عرض بازوی \lr{H-DGS} & $2.0\mm$ \\
+    $W_I$ & عرض برش تغذیه & $2.0\mm$ & $g$ & شکاف مرکزی \lr{DGS} & $0.2\mm$ \\
+    $L_I$ & عمق برش (خام / تطبیقی) & $18.0 / 15.0\mm$ & $d$ & فاصله از لبه پچ & $0.1\mm$ \\
+    $\varepsilon_r / h$ & \lr{RT/duroid 5880} & $2.2 / 0.508\mm$ & $\mathrm{GND}$ & صفحه زمین \lr{cond2} & $80 \times 80\mm^2$ \\
+    \bottomrule
+  \end{tabularx}
+\end{table}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.88\textwidth]{geom_check_A1_dgs.png}
+  \caption{بازرسی هندسی سلول \lr{A1\_dgs}: پچ $52 \times 52\mm^2$ روی \lr{cond}، شکاف \lr{H-DGS} روی زمین محدود \lr{cond2} و پین‌های پورت \lr{TML}.}
+  \label{fig:a1_geom}
+\end{figure}
+
+\subsection{نتایج شبیه‌سازی نسخه‌های خام و تطبیق‌شده و جریان سطحی}
+
+در نسخه دقیق مقاله ($L_I = 18.0\mm$)، عمق برش داخلی بیش‌ازحد بود و موجب عدم‌تطبیق امپدانسی ($|S_{11}| = -6.99\dB$ برای پایه و $-4.62\dB$ برای \lr{DGS}) شد، هرچند تضعیف توان تشعشعی هارمونیک دوم به $16.92\dB$ رسید. با انجام جاروب تک‌متغیره $L_I \in \{10.0, 12.0, 13.5, 15.0\}\mm$ و قفل کردن $L_I = 15.0\mm$ (بدون تغییر هیچ بُعد دیگری از پچ یا \lr{H-DGS})، نسخه تطبیق‌شده (\lr{A1\_base\_matched} و \lr{A1\_dgs\_matched}) تمامی معیارهای اعتبارسنجی را با موفقیت کامل پشت سر گذاشت (جدول~\ref{tab:a1_results}).
+
+\begin{table}[H]
+  \centering
+  \caption{مقایسه کامل نتایج شبیه‌سازی \lr{A1} در دو نسخه دقیق مقاله ($L_I = 18.0\mm$) و تطبیق‌شده ($L_I = 15.0\mm$)}
+  \label{tab:a1_results}
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{@{} l c c c c c c c c @{}}
+    \toprule
+    \textbf{مدل شبیه‌سازی‌شده} & \textbf{$f_0$ ($\mathrm{GHz}$)} & \textbf{$|S_{11}(f_0)|$ ($\mathrm{dB}$)} & \textbf{$-10\dB$ \lr{BW} ($\mathrm{MHz}$)} & \textbf{$G_{\mathrm{real}}(f_0)$ ($\mathrm{dBi}$)} & \textbf{$\eta_{\mathrm{rad}}$ ($\%$)} & \textbf{\lr{F/B} ($\mathrm{dB}$)} & \textbf{تضعیف $P_{\mathrm{rad}}(2f_0)$ ($\mathrm{dB}$)} & \textbf{تضعیف پیک \lr{E} ($\mathrm{dB}$)} \\
+    \midrule
+    \lr{A1\_base} ($L_I=18.0$) & $1.9404$ & $-6.99$ & $0.0$ & $5.02$ & $99.3$ & $11.18$ & مرجع & مرجع \\
+    \lr{A1\_dgs} ($L_I=18.0$) & $1.9404$ & $-4.62$ & $0.0$ & $3.86$ & $99.3$ & $10.34$ & $16.92$ & $18.68$ \\
+    \midrule
+    \lr{A1\_base\_matched} ($L_I=15.0$) & $1.9632$ & $-26.94$ & $10.59$ & $5.92$ & $98.3$ & $11.39$ & مرجع & مرجع \\
+    \rowcolor{auttint}
+    \lr{A1\_dgs\_matched} ($L_I=15.0$) & $1.9618$ & $-11.37$ & $4.38$ & $5.92$ & $98.3$ & $10.76$ & \textbf{$17.85$} & \textbf{$19.70$} \\
+    \bottomrule
+  \end{tabular}}
+\end{table}
+
+در نسخه تطبیق‌شده، افت بهره واقعی در فرکانس پایه تنها $0.003\dB$ ($5.924\dBi$ در برابر $5.921\dBi$) و جابه‌جایی فرکانس دوخته‌شده تنها $-0.069\%$ بوده است، در حالی‌که ضریب انعکاس در هارمونیک دوم ($2f_0 = 3.7973\GHz$) از $-23.01\dB$ به $-0.16\dB$ جهش کرده است (شکل~\ref{fig:a1_s11_pat}). مقایسه توزیع جریان سطحی در هارمونیک دوم روی مقیاس رنگی مشترک (شکل~\ref{fig:a1_jsurf}) کاهش $24.06\dB$ در صدک $98\%$ و $25.38\dB$ در میانگین جریان بدنه پچ را تأیید می‌کند.
+
+\begin{figure}[H]
+  \centering
+  \begin{subfigure}[b]{0.49\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{A1_matched_s11_comparison.png}
+    \caption{پارامتر $|S_{11}|$ در بازه $1.5$ تا $6.5\GHz$}
+  \end{subfigure}
+  \hfill
+  \begin{subfigure}[b]{0.49\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{A1_matched_patterns_f0_2f0.png}
+    \caption{الگوهای تشعشعی در $f_0$ و $2f_0$}
+  \end{subfigure}
+  \caption{اعتبارسنجی \lr{A1\_matched} ($L_I = 15.0\mm$): حفظ کامل الگوی پایه و سرکوب $19.70\dB$ پیک هارمونیک دوم در صفحه \lr{E}.}
+  \label{fig:a1_s11_pat}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \begin{subfigure}[b]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{A1_base_matched_Jsurf_2f0.png}
+    \caption{\lr{A1\_base\_matched} در $2f_0 = 3.797\GHz$}
+  \end{subfigure}
+  \hfill
+  \begin{subfigure}[b]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{A1_dgs_matched_Jsurf_2f0.png}
+    \caption{\lr{A1\_dgs\_matched} در $2f_0 = 3.797\GHz$}
+  \end{subfigure}
+  \caption{مقایسه توزیع جریان سطحی $|J_{\mathrm{surf}}|$ روی مقیاس رنگی کاملاً یکسان در هارمونیک دوم ($24.06\dB$ افت جریان روی بدنه پچ پس از شکاف \lr{H-DGS}).}
+  \label{fig:a1_jsurf}
+\end{figure}
+
+% ======================================================================
+\section{مقاله دوم (\lr{A2}): آنتن دو‌باند تنظیم‌پذیر با شیار و وارکتور \lr{---} \lr{Khidre et al.\ (2015)}}
+\label{sec:a2}
+
+در مقاله \lr{Khidre, Yang, \& Elsherbeni} (\lr{IEEE TAP 2015})، یک خازن یا دیود وارکتور در مرکز یک شیار عرضی ($l_s = 0.50\mm, w_s = 20.0\mm$) روی پچ مربعی $38 \times 38\mm^2$ قرار می‌گیرد تا عملکرد دو‌باند با نسبت فرکانسی $f_2/f_1$ قابل تنظیم به‌صورت الکترونیکی ایجاد شود~\cite{khidre2015}.
+
+\subsection{تئوری مدل خط انتقال و روابط حجم افزایشی \lr{Wheeler}}
+
+مطابق روابط (۱) تا (۴) مقاله مرجع، ناپیوستگی ایجادشده توسط شیار عرضی در میانه پچ توسط یک اندوکتانس سری $L_s$ ناشی از انحراف جریان به اطراف شیار و اندوکتانس بسته‌بندی خازن $L_c$ مدل می‌شود. با استفاده از قاعده حجم افزایشی \lr{Wheeler}~\cite{wheeler1975}:
+\begin{equation}
+  L_s = \frac{h\pi\mu_0}{4}\left(\frac{w' - \delta'}{w'}\right)^2, \qquad
+  w' = \frac{h}{Z_W}\sqrt{\frac{\mu_0}{\varepsilon_0}}, \qquad
+  \delta' = \frac{h}{Z_{W - W_s}}\sqrt{\frac{\mu_0}{\varepsilon_0}}
+  \label{eq:wheeler_ls}
+\end{equation}
+\begin{equation}
+  L_c = \frac{h\pi\mu_0}{4}, \qquad
+  Z_s(f, C) = \left[\frac{1}{j\omega L_s} + \frac{1}{j\omega L_c + R_s + j\omega L_p + \dfrac{1}{j\omega C}}\right]^{-1}
+  \label{eq:a2_zs}
+\end{equation}
+فرکانس‌های تشدید دوگانه $(f_1, f_2)$ ریشه‌های معادله ادمیتانس ورودی زیر هستند:
+\begin{equation}
+  \operatorname{Im}\left\{Y_{\mathrm{in}}(f_r, C)\right\} = 0
+  \label{eq:a2_res}
+\end{equation}
+تغییر ظرفیت $C$ سه ناحیه عملکردی را ایجاد می‌کند: در \textbf{ناحیه ۱} ($0.31 \le C \le 0.74\pF$)، دو باند واضح در دو طرف $f_0 = 2.45\GHz$ ظاهر می‌شوند؛ در \textbf{ناحیه ۲} ($C$ متوسط تا بزرگ)، فرکانس $f_2$ به سمت $f_0$ پایین می‌آید؛ و در \textbf{ناحیه ۳} ($C \to \infty$ اتصال کوتاه)، آنتن به رفتار تک‌باند شبیه پچ ساده باز می‌گردد. فیزیک اساسی دو باند عبارت است از:
+\begin{itemize}
+  \item در \textbf{باند پایین ($f_1 < f_0$):} امپدانس خازن زیاد است ($|1/j\omega C| \gg \omega L_s$)، بنابراین جریان سطحی ناچار به \textbf{دور زدن نوک‌های شیار} بوده و مسیر الکتریکی طولانی‌تر باعث کاهش فرکانس به زیر $f_0$ می‌شود.
+  \item در \textbf{باند بالا ($f_2 > f_0$):} امپدانس خازن کاهش می‌یابد و بخش بزرگی از جریان مستقیماً از \textbf{پل خازنی مرکزی} عبور می‌کند که ضمن افزایش فرکانس به بالای $f_0$، تلفات اهمی $I^2 R_s$ در مقاومت سری وارکتور واقعی را تشدید می‌نماید.
+\end{itemize}
+
+\subsection{اعتبارسنجی مدل دو-لایه (\lr{Tier 1} ایده‌آل و \lr{Tier 2} پارازیتی)}
+
+برای این ساختار روی زیرلایه \lr{Rogers RT/duroid 5880} ($\varepsilon_r = 2.2$, $h = 3.175\mm$, $\tan\delta = 0.0009$, زمین محدود $100 \times 100\mm^2$) و پراب کواکسیال با \lr{Anti-pad} در $x_p = -3.0\mm$ (شکل~\ref{fig:a2_geom})، خط پایه بدون شیار \lr{A2\_base} در فرکانس $2.470\GHz$ تشدید کرد. سپس ماتریس دوپورتی \lr{A2\_slot\_em} با پد پله‌ای ۱۲-راسی استخراج شد (پاسیتی $\max\sigma = 0.99857$، خطای تقارن $0.000$). نتایج شبیه‌سازی مشترک \lr{hpeesofsim} در جدول~\ref{tab:a2_results} آمده است.
+
+\begin{table}[H]
+  \centering
+  \caption{اعتبارسنجی آنتن \lr{A2} در $C = 0.50\pF$ در برابر نتایج \lr{HFSS} مقاله \lr{Khidre et al.\ (2015)}}
+  \label{tab:a2_results}
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{@{} l c c c c c c c @{}}
+    \toprule
+    \textbf{حالت مدل} & \textbf{$f_1 / f_2$ ($\mathrm{GHz}$)} & \textbf{خطای $f_1 / f_2$ ($\%$)} & \textbf{$|S_{11}|$ ($\mathrm{dB}$)} & \textbf{\lr{BW$_2$} ($\mathrm{MHz}$)} & \textbf{$G_{\mathrm{real}}$ ($\mathrm{dBi}$)} & \textbf{$\eta_{\mathrm{rad}}$ ($\%$)} & \textbf{بازه $f_2/f_1$} \\
+    \midrule
+    مقاله مرجع (\lr{HFSS}) & $2.275 / 3.950$ & مرجع & $< -10$ & $\sim 100$ & $\sim 7 / \sim 5$ & \lr{---} & $1.45\md{}1.93$ \\
+    \lr{Tier 1} ایده‌آل ($R_s=0, L_p=0$) & $2.276 / 3.926$ & $+0.04 / -0.61$ & $-9.45 / -17.07$ & $97.6$ & $7.07 / 6.10$ & $89.6 / 83.7$ & $1.535\md{}1.950$ \\
+    \rowcolor{auttint}
+    \lr{Tier 2} واقعی ($R_s=1.2\Ohm, L_p=0.45\nH$) & $2.274 / 3.758$ & $-0.04 / -4.86$ & $-9.41 / -31.21$ & $104.5$ & \textbf{$6.96 / 5.16$} & $87.6 / 63.5$ & $1.46\md{}1.85$ \\
+    \bottomrule
+  \end{tabular}}
+\end{table}
+
+همان‌طور که شکل~\ref{fig:a2_plots} و شکل~\ref{fig:a2_jsurf} نشان می‌دهند، تطابق فرکانسی مدل ایده‌آل با \lr{HFSS} مقاله استثنایی است (خطای کمتر از $0.61\%$) و وارد کردن پارازیتی‌های واقعی وارکتور \lr{Skyworks SMV1430} ($R_s = 1.2\Ohm, L_p = 0.45\nH$) افت راندمان تشعشعی باند بالا از $83.7\%$ به $63.5\%$ و افت بهره واقعی از $6.10\dBi$ به $5.16\dBi$ را دقیقاً منطبق بر مقدار گزارش‌شده مقاله ($\sim 7\dBi$ در $f_1$ و $\sim 5\dBi$ در $f_2$) بازتولید می‌کند.
+
+\begin{figure}[H]
+  \centering
+  \begin{subfigure}[b]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{geom_check_A2_slot_em.png}
+    \caption{هندسه \lr{A2\_slot\_em} با پورت تفاضلی داخلی}
+    \label{fig:a2_geom}
+  \end{subfigure}
+  \hfill
+  \begin{subfigure}[b]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{A2_cosim_s11_C0p50pF.png}
+    \caption{پاسخ $|S_{11}|$ در $C = 0.50\pF$ (\lr{Tier 1} و \lr{Tier 2})}
+  \end{subfigure}
+  \caption{ساختار و پاسخ فرکانسی دو‌باند آنتن \lr{A2} در مقایسه با خط پایه $2.470\GHz$.}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \begin{subfigure}[b]{0.49\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{A2_tuning_curve_f1_f2_vs_C.png}
+    \caption{منحنی تنظیم‌پذیری $f_1, f_2$ و نسبت $f_2/f_1$}
+  \end{subfigure}
+  \hfill
+  \begin{subfigure}[b]{0.49\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{A2_patterns_C0p50pF_f1_f2.png}
+    \caption{الگوهای تشعشعی صفحه \lr{E} و \lr{H} در $C=0.50\pF$}
+  \end{subfigure}
+  \caption{منحنی تنظیم‌پذیری دو‌باند (مشابه شکل ۵ مقاله) و حفظ الگوی تشعشعی \TM{01} در هر دو باند.}
+  \label{fig:a2_plots}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \begin{subfigure}[b]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{A2_C0p50pF_Jsurf_f1.png}
+    \caption{باند پایین $f_1 = 2.276\GHz$ (دور زدن نوک شیار)}
+  \end{subfigure}
+  \hfill
+  \begin{subfigure}[b]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{A2_C0p50pF_Jsurf_f2.png}
+    \caption{باند بالا $f_2 = 3.926\GHz$ (تجمع جریان روی خازن)}
+  \end{subfigure}
+  \caption{جریان سطحی بازسازی‌شده با سوپرپوزیشن دقیق پورت‌ها ($a_1=1, a_2(C,f)$) برای \lr{A2} در $C=0.50\pF$.}
+  \label{fig:a2_jsurf}
+\end{figure}
+
+% ======================================================================
+\section{مقاله سوم (\lr{A3}): افزایش پهنای باند با شیارهای قائمه و شیار \lr{U} اصلاح‌شده \lr{---} \lr{Sze \& Wong (2000)}}
+\label{sec:a3}
+
+در مقاله کلاسیک \lr{Sze \& Wong} (\lr{IEEE TAP, Aug.\ 2000})، با تعبیه یک جفت شیار قائمه (\lr{Right-Angle Slots}) نزدیک لبه‌های غیرتشعشعی و یک شیار \lr{U} اصلاح‌شده روی محور مرکزی، بدون افزایش ضخامت زیرلایه، پهنای باند آنتن پچ بیش از دو برابر می‌شود~\cite{sze2000}.
+
+\subsection{تئوری فشرده‌سازی نسبت فرکانسی مدهای \TM{10} و \TM{\delta 0}}
+
+ایجاد شکاف‌های خمیده یا قائمه در اطراف پچ، یک مد جدید شبیه \TM{10} را با اندیس کسری \TM{\delta 0} ($1 < \delta < 2$) در بالای فرکانس پایه تحریک می‌کند که همان صفحه پلاریزاسیون مد اصلی را دارد. در شیارهای خمیده اولیه، نسبت فرکانسی این دو مد حدود $f_{\delta 0}/f_{10} \approx 1.29$ است که برای ادغام در یک باند پیوسته بیش‌ازحد بزرگ است. جایگزینی آن‌ها با شیارهای قائمه این نسبت را به حدود $1.07$ کاهش می‌دهد و افزودن \textbf{شیار \lr{U} اصلاح‌شده} (باز در سمت مرکز و پراب تغذیه، و بسته با نوار عمودی در لبه تشعشعی بیرونی) با طولانی کردن انتخابی مسیر جریان مد \TM{\delta 0}، نسبت را تا $1.012$ پایین آورده و دو مد را در یک باند پیوسته ادغام می‌نماید.
+
+\subsection{ابعاد \lr{Rogers RO3003}، تحلیل حساسیت و ادغام پیوسته}
+
+نسخه \lr{Rogers RO3003} (شکل ۵ مقاله: $\varepsilon_r = 3.0$, $h = 1.524\mm$, $\tan\delta = 0.0013$) به‌عنوان مرجع اصلی انتخاب شد. ابعاد پچ $L = 37.30\mm$ (در راستای $x$)، $W = 24.87\mm$ (در راستای $y$) و صفحه زمین محدود $60 \times 50\mm^2$ است. برای آنتن پایه \lr{A3\_base}، موقعیت پراب $x_p = -4.5\mm$ تطبیق عالی $|S_{11}| = -15.93\dB$ در فرکانس $2.318\GHz$ با پهنای باند $-10\dB$ برابر $21.93\MHz$ ($0.95\%$) و بهره واقعی $5.94\dBi$ ایجاد کرد.
+
+برای نسخه شیاردار \lr{A3\_slotted}، پس از اجرای تحلیل حساسیت عرض شیارهای قائمه ($w_{\mathrm{RA}} \in \{0.5, 1.0\}\mm$) و موقعیت لبه بسته شیار \lr{U}، پیکربندی بهینه (\lr{Stage G}: $w_{\mathrm{RA}} = 1.0\mm$, $l_1 = 10.4\mm$, $l_2 = 33.9\mm$, $l_3 = l_4 = 9.0\mm$, $l_5 = 8.0\mm$, $w_u = 0.5\mm$, $x_R = 16.50\mm$, $x_p = -2.30\mm$, $r_{\mathrm{antipad}} = 1.10\mm$) به یک ادغام کاملاً پیوسته زیر $-10\dB$ دست یافت (جدول~\ref{tab:a3_results}).
+
+\begin{table}[H]
+  \centering
+  \caption{مقایسه کمی آنتن پایه و شیاردار \lr{A3} (\lr{RO3003}) در برابر مقاله \lr{Sze \& Wong (2000)}}
+  \label{tab:a3_results}
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{@{} l c c c c c c c @{}}
+    \toprule
+    \textbf{شاخص} & \textbf{فرکانس‌های مد ($\mathrm{GHz}$)} & \textbf{زین میانی ($\mathrm{dB}$)} & \textbf{$-10\dB$ \lr{BW} ($\mathrm{MHz}$)} & \textbf{\lr{BW} نسبی ($\%$)} & \textbf{ضریب افزایش} & \textbf{پیک بهره ($\mathrm{dBi}$)} & \textbf{\lr{X-pol E / H} ($\mathrm{dB}$)} \\
+    \midrule
+    مقاله (پایه / شیاردار) & $2.260$ / $2.197\md{}2.250$ & $< -10$ & $25.0$ / $53.0$ & $1.10 / 2.40$ & $2.2\times$ & $\sim 5.3$ & \lr{---} \\
+    \lr{A3\_base} ($x_p=-4.5$) & $2.3180$ & \lr{---} & $21.93$ & $0.95$ & $1.00\times$ & $5.94$ & $-47.7 / -42.9$ \\
+    \rowcolor{auttint}
+    \lr{A3\_slotted} (\lr{Stage G}) & $2.2784 / 2.3059$ & \textbf{$-12.16$} & \textbf{$46.73$} & \textbf{$2.04$} & \textbf{$2.13\times$} & \textbf{$5.61$} & $-51.0 / -40.3$ \\
+    \bottomrule
+  \end{tabular}}
+\end{table}
+
+شکل~\ref{fig:a3_all} جهت‌گیری صحیح شیار \lr{U} اصلاح‌شده، منحنی $|S_{11}|$ دو مد ادغام‌شده، تغییرات بهره درون باند عملیاتی و جریان سطحی هر دو مد \TM{10} و \TM{\delta 0} را نشان می‌دهد که همگی یک‌نواختی پلاریزاسیون خطی در راستای $x$ را اثبات می‌کنند.
+
+\begin{figure}[H]
+  \centering
+  \begin{subfigure}[b]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{geom_check_A3_slotted.png}
+    \caption{بازرسی هندسه \lr{A3\_slotted} (شیار \lr{U} باز در چپ)}
+  \end{subfigure}
+  \hfill
+  \begin{subfigure}[b]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{A3_s11_comparison.png}
+    \caption{مقایسه $|S_{11}|$ و ادغام پیوسته $46.73\MHz$ ($2.13\times$)}
+  \end{subfigure}
+  \caption{ساختار هندسی و منحنی بازتاب آنتن شیاردار \lr{A3} در مقایسه با آنتن پایه.}
+  \label{fig:a3_all}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.92\textwidth]{A3_gain_and_patterns.png}
+  \caption{منحنی بهره در طول پهنای باند $-10\dB$ و الگوهای تشعشعی صفحه \lr{E} و \lr{H} آنتن \lr{A3\_slotted} در دو مد \TM{10} و \TM{\delta 0}.}
+  \label{fig:a3_pat}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \begin{subfigure}[b]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{A3_slotted_Jsurf_TM10.png}
+    \caption{مد \TM{10} در $2.278\GHz$}
+  \end{subfigure}
+  \hfill
+  \begin{subfigure}[b]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{A3_slotted_Jsurf_TMdelta0.png}
+    \caption{مد \TM{\delta 0} در $2.306\GHz$}
+  \end{subfigure}
+  \caption{جریان سطحی دو مد ادغام‌شده در \lr{A3\_slotted}: حفظ پلاریزاسیون هم‌راستا و تمرکز تعامل مد \TM{\delta 0} با پله شیار \lr{U}.}
+  \label{fig:a3_jsurf}
+\end{figure}
+
+% ======================================================================
+\section{مقاله چهارم (\lr{A4}): کوچک‌سازی موج آهسته با \lr{Via} و شکاف‌های کوپل‌شده \lr{---} \lr{Nguyen-Huy et al.\ (2026)}}
+\label{sec:a4}
+
+در مقاله \lr{Nguyen-Huy et al.} (\lr{PLOS One, Feb.\ 2026})، یک آنتن پچ فوق‌فشرده با پلاریزاسیون متقاطع بسیار پایین برای کاربردهای اینترنت اشیا نسل پنجم (\lr{5G IoT}) در باند $4.5\GHz$ معرفی شده است~\cite{nguyenhuy2026}.
+
+\subsection{تئوری موج آهسته و نقش پین‌های اتصال کوتاه در هم‌فازی شکاف‌ها}
+
+در این ساختار، طول فیزیکی تشدید در تمام چهار مرحله تکاملی ثابت ($L = 9.80\mm$ در راستای $y$) باقی می‌ماند. ایجاد شکاف‌های باریک به عرض $g = 0.14\mm$ به‌تنهایی (بدون \lr{Via}) باعث تزویج ناکافی و ناهم‌فاز نوارهای کناری می‌شود، بنابراین فرکانس تشدید کاهش نمی‌یابد. اما با افزودن تنها \textbf{چهار \lr{Via} اتصال کوتاه} ($r_v = 0.20\mm$, $d_v = 0.50\mm$) در انتهای نوارهای میانی ($w_2$)، اندوکتانس شنت $L_{\mathrm{via}}$ فاز جریان روی نوارهای کناری را معکوس و با نوار مرکزی هم‌فاز می‌کند. در نتیجه، جریان‌های مغناطیسی معادل $\vec{M}$ در لبه‌ها تقویت شده و ظرفیت خازنی بین‌نواری ($C_2, C_3$) به‌صورت مؤثر به مدار تشدید افزوده می‌شود:
+\begin{equation}
+  v_p = \frac{1}{\sqrt{L' C'}}, \qquad
+  f_0 \approx \frac{1}{2\pi\sqrt{L_{\mathrm{eff}}\,(C_1 + C_{2,\mathrm{eq}} + C_{3,\mathrm{eq}})}}
+  \label{eq:slow_wave_f0}
+\end{equation}
+از آن‌جا که آرایش پنج نوار کاملاً متقارن نسبت به محور مرکزی است، مؤلفه‌های جریان عمود بر راستای تشدید (\lr{$x$-directed}) به‌طور دوطرفه یکدیگر را خنثی کرده و پلاریزاسیون متقاطع را به زیر $-40\dB$ می‌رسانند.
+
+\subsection{کالیبراسیون ضخامت زیرلایه و تکامل ۴ مرحله‌ای}
+
+به‌دلیل آن‌که مقاله ضخامت زیرلایه \lr{Taconic RF-35} (با $\varepsilon_r = 3.5$، $\tan\delta = 0.0018$ و زمین $30 \times 30\mm^2$) را تنها به‌صورت نسبت $0.02\lambda_0$ در $4.5\GHz$ (حدود $1.33\mm$) گزارش کرده، دو ضخامت استاندارد تجاری $1.52\mm$ ($60\,\mathrm{mil}$) و $1.27\mm$ ($50\,\mathrm{mil}$) روی \lr{Ant \#1} آزمایش شدند و ضخامت $h = 1.52\mm$ (با $f_0 = 7.76\GHz$ در برابر $7.83\GHz$) قفل گردید. جدول~\ref{tab:a4_evo} کل روند تکاملی ۴ مرحله‌ای را هم برای ابعاد دقیق مقاله و هم برای نسخه تطبیق‌شده ($d = 1.00\mm$) نمایش می‌دهد.
+
+\begin{table}[H]
+  \centering
+  \caption{نتایج تکامل ۴ مرحله‌ای آنتن \lr{A4} (\lr{Nguyen-Huy et al., 2026}, زیرلایه \lr{RF-35}, $h = 1.52\mm$)}
+  \label{tab:a4_evo}
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{@{} l c c c c c c c c @{}}
+    \toprule
+    \textbf{مرحله / مدل} & \textbf{$d$ ($\mathrm{mm}$)} & \textbf{$f_0$ ($\mathrm{GHz}$)} & \textbf{کاهش $f_0$ ($\%$)} & \textbf{مساحت معادل ($\%$)} & \textbf{$|S_{11}|$ ($\mathrm{dB}$)} & \textbf{\lr{BW} ($\mathrm{MHz}$)} & \textbf{$G_{\mathrm{real}}$ ($\mathrm{dBi}$)} & \textbf{\lr{X-pol E / H} ($\mathrm{dB}$)} \\
+    \midrule
+    \lr{Ant \#1} (پایه، دقیق) & $2.0$ & $7.7518$ & $0.00$ & $0.0$ & $-6.18$ & $0.0$ & $6.34$ & $-57.9 / -30.4$ \\
+    \lr{Ant \#2} (فقط شکاف) & $0.8$ & $8.2472$ & $+6.39$ & $+13.2$ & $-13.73$ & $170.6$ & $7.76$ & $-48.6 / -32.0$ \\
+    \lr{Ant \#3} (شکاف + ۴ \lr{Via}) & $1.0$ & $5.0523$ & $-34.82$ & $-57.5$ & $-12.09$ & $28.9$ & $5.47$ & $-40.0 / -40.0$ \\
+    \lr{Ant \#4} (۵ نوار + ۴ \lr{Via}، دقیق) & $1.8$ & $4.6801$ & \textbf{$-39.63$} & \textbf{$-63.6$} & $-4.91$ & $0.0$ & $4.00$ & \textbf{$-41.0 / -40.7$} \\
+    \midrule
+    \lr{Ant \#1} (تطبیق‌شده) & $1.0$ & $7.6216$ & $0.00$ & $0.0$ & $-20.78$ & $171.0$ & $7.46$ & $-49.5 / -27.7$ \\
+    \rowcolor{auttint}
+    \lr{Ant \#4} (تطبیق‌شده) & $1.0$ & $4.6983$ & \textbf{$-38.36$} & \textbf{$-62.0$} & \textbf{$-22.58$} & \textbf{$37.2$} & \textbf{$5.69$} & \textbf{$-40.9 / -41.5$} \\
+    \bottomrule
+  \end{tabular}}
+\end{table}
+
+\begin{figure}[H]
+  \centering
+  \begin{subfigure}[b]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{geom_check_A4_ant4_final_matched.png}
+    \caption{هندسه ۵ نوار و ۴ \lr{Via} آنتن \lr{A4\_ant4\_final\_matched}}
+  \end{subfigure}
+  \hfill
+  \begin{subfigure}[b]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{A4_matched_evolution_s11.png}
+    \caption{منحنی $|S_{11}|$ تکاملی هر ۴ مرحله (مشابه شکل ۲\lr{a})}
+  \end{subfigure}
+  \caption{هندسه نهایی و انتقال چشمگیر فرکانس تشدید از $7.62\GHz$ به $4.70\GHz$ پس از افزودن چهار \lr{Via} اتصال کوتاه.}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \begin{subfigure}[b]{0.32\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{A4_ant2_gaps_Jsurf.png}
+    \caption{\lr{Ant \#2}: بدون \lr{Via} (نوارهای کنار خاموش)}
+  \end{subfigure}
+  \hfill
+  \begin{subfigure}[b]{0.32\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{A4_ant3_vias_Jsurf.png}
+    \caption{\lr{Ant \#3}: فعال‌سازی با ۴ \lr{Via}}
+  \end{subfigure}
+  \hfill
+  \begin{subfigure}[b]{0.32\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{A4_ant4_final_Jsurf.png}
+    \caption{\lr{Ant \#4}: ۵ نوار هم‌فاز متقارن}
+  \end{subfigure}
+  \caption{تحول توزیع جریان سطحی در ساختار موج آهسته \lr{A4}: روشن شدن کامل شکاف‌های کوپل‌شده پس از اضافه شدن پین‌های اتصال کوتاه.}
+  \label{fig:a4_jsurf}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.80\textwidth]{A4_matched_ant4_patterns_copol_xpol.png}
+  \caption{الگوهای تشعشعی هم‌پولاریزه و متقاطع آنتن \lr{A4\_ant4\_final\_matched} در فرکانس $4.698\GHz$ با \lr{X-pol} کمتر از $-40.9\dB$ در هر دو صفحه.}
+  \label{fig:a4_pat}
+\end{figure}
+
+% ======================================================================
+\section{جدول جمع‌بندی اعتبارسنجی مسیر اول (\lr{Track A})}
+\label{sec:track_a_summary}
+
+جدول~\ref{tab:track_a_master} مقایسه یکپارچه تمام چهار مقاله مرجع را در برابر خروجی‌های تأییدشده \ADS{} خلاصه می‌کند.
+
+\begin{table}[H]
+  \centering
+  \caption{جدول جامع اعتبارسنجی مسیر اول (\lr{Track A}) در برابر اهداف منتشرشده مقالات}
+  \label{tab:track_a_master}
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{@{} l l c c c c c c l @{}}
+    \toprule
+    \textbf{شناسه} & \textbf{مقاله مرجع} & \textbf{$f_0$ مقاله ($\mathrm{GHz}$)} & \textbf{$f_0$ بارگذاری ($\mathrm{GHz}$)} & \textbf{$|S_{11}|$ ($\mathrm{dB}$)} & \textbf{\lr{BW} ($\mathrm{MHz}$)} & \textbf{$G_{\mathrm{real}}$ ($\mathrm{dBi}$)} & \textbf{\lr{X-pol E/H} ($\mathrm{dB}$)} & \textbf{شاخص کلیدی محقق‌شده} \\
+    \midrule
+    \lr{A1} & \lr{Sung (2003)} \lr{---} خام & $1.820$ & $1.9404$ & $-4.62$ & $0.0$ & $3.86$ & $-64.9 / -37.0$ & سرکوب $2f_0$: $16.92\dB$ \\
+    \lr{A1\_matched} & \lr{Sung (2003)} \lr{---} تطبیقی & $1.820$ & $1.9618$ & $-11.37$ & $4.38$ & $5.92$ & $-64.1 / -37.4$ & $P_{\mathrm{rad}}$: $17.85$، پیک \lr{E}: $19.70$، $J$: $24.06\dB$ \\
+    \lr{A2\_T1} & \lr{Khidre (2015)} \lr{---} ایده‌آل & $2.275 / 3.950$ & $2.276 / 3.926$ & $-9.45 / -17.07$ & $0.0 / 97.6$ & $7.07 / 6.10$ & $-60.1 / -28.7$ & $f_2/f_1 = 1.535\md{}1.950$ (خطا $<0.61\%$) \\
+    \lr{A2\_T2} & \lr{Khidre (2015)} \lr{---} واقعی & $2.275 / 3.950$ & $2.274 / 3.758$ & $-9.41 / -31.21$ & $0.0 / 104.5$ & $6.96 / 5.16$ & $-59.7 / -28.4$ & بازتولید دقیق افت بهره $I^2 R_s$ \\
+    \lr{A3} & \lr{Sze \& Wong (2000)} & $2.224$ ($53\MHz$) & $2.278 / 2.306$ & $-14.50$ (زین $-12.16$) & $46.73$ & پیک $5.61$ & $-51.0 / -40.3$ & پهنای باند $2.04\%$ ($2.13\times$ پایه) \\
+    \lr{A4\_exact} & \lr{Nguyen-Huy (2026)} & $4.500$ & $4.6801$ & $-4.91$ & $0.0$ & $4.00$ & $-41.0 / -40.7$ & $\Delta f = -39.63\%$، مساحت $-63.6\%$ \\
+    \lr{A4\_matched} & \lr{Nguyen-Huy (2026)} & $4.500$ & $4.6983$ & $-22.58$ & $37.20$ & $5.69$ & $-40.9 / -41.5$ & $\Delta f = -38.36\%$، مساحت $-62.0\%$ \\
+    \bottomrule
+  \end{tabular}}
+\end{table}

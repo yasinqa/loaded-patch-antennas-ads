@@ -1,0 +1,33 @@
+
+hpeesofsim (*) 650.shp Jul 29 2026, MINT version 5
+    (64-bit windows built: Wed Jul 29, 2026 11:10:28 +0000)
+
+***** Simulation started at Sun Dec 27 00:20:15 2026
+      Running on host: "yasin"
+      In Directory: "g:\uni\MicroWave and antena\project\data\track_b\B4_varactor\_hpeesofsim\tier1_ideal_4p00pF"
+      Process ID: 52916
+
+Parsing the netlist ...
+Flattening the netlist ...
+
+Warning detected by hpeesofsim during netlist flattening.
+    Instance `SP1':
+        `DoNoise' is not a valid parameter for an instance of `S_Param'.  Ignoring it.
+
+
+SP SP1[1] <circl1x_0apu.ckt>   freq=(1.2 GHz->5 GHz)
+Checking for unresolved variables ...
+Flushing data (please wait) ...
+     ... data flush done.
+
+Resource usage:
+    Total CPU time            =     0.55 seconds.
+    Simulation stopwatch time =     0.22 seconds.
+    Total stopwatch time      =     0.61 seconds.
+
+    Memory used:  105 MBytes
+
+    Max threads used:  8
+        (NOTE: max threads includes very-low-CPU-usage support threads,
+         as well as high-CPU-usage computational threads.)
+

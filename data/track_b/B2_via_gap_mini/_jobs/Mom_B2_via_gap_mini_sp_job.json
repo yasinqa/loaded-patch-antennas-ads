@@ -1,0 +1,26 @@
+{
+  "cell": "B2_via_gap_mini",
+  "analysis_name": "Mom_B2_via_gap_mini_sp",
+  "summary_filename": "B2_via_gap_mini_summary.json",
+  "library": "TrackB_lib",
+  "workspace_dir": "g:\\uni\\MicroWave and antena\\project\\ads_workspaces\\TrackB_Unified245_wrk",
+  "output_dir": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B2_via_gap_mini",
+  "s_filename": "B2_via_gap_mini_sparam.s1p",
+  "ports": [
+    {
+      "name": "P1",
+      "plus": "P1_plus",
+      "minus": "P1_minus",
+      "z0_ohm": 50,
+      "feed_type": "TML"
+    }
+  ],
+  "feed_type": "TML",
+  "edge_mesh": "Automatic",
+  "cells_per_wavelength": 30,
+  "sweep_mode": "adaptive",
+  "f_start_ghz": 1.1,
+  "f_stop_ghz": 2.65,
+  "max_samples": 60,
+  "farfield_freqs_ghz": []
+}

@@ -1,0 +1,96 @@
+{
+  "cell": "B4_varactor_em",
+  "library": "TrackB_lib",
+  "preset": "Momentum Microwave",
+  "feed_type": "TML",
+  "cells_per_wavelength": 20,
+  "edge_mesh": "Automatic",
+  "f_start_ghz": 1.5,
+  "f_stop_ghz": 6.5,
+  "num_freq_pts": 2,
+  "s_file": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B4_varactor\\B4_varactor_em_ff_f1.s2p",
+  "sim_runtime_s": 3.07,
+  "total_runtime_s": 4.1,
+  "sim_path": "g:/uni/MicroWave and antena/project/ads_workspaces/TrackB_Unified245_wrk/simulation/TrackB_lib/%B4_varactor_em/rfpro/000004/000005",
+  "sim_work_dir": "g:\\uni\\MicroWave and antena\\project\\ads_workspaces\\TrackB_Unified245_wrk\\simulation\\TrackB_lib\\%B4_varactor_em\\rfpro\\000004\\000005\\work",
+  "farfield_results": {
+    "2240MHz": {
+      "freq_ghz": 2.24,
+      "omega_check_sr": 12.5584,
+      "radiated_power_W": 0.0015026629866312009,
+      "net_input_power_W": 0.0016610307940683041,
+      "net_available_power_W": 0.0025,
+      "rad_efficiency_pct": 90.466,
+      "tot_efficiency_pct": 60.107,
+      "api_rad_efficiency_pct": 90.466,
+      "api_sys_efficiency_pct": 60.107,
+      "directivity_max_dBi": 7.7859,
+      "directivity_broadside_dBi": 7.7859,
+      "realized_gain_broadside_dBi": 5.5751,
+      "ieee_gain_broadside_dBi": 7.3507,
+      "fb_ratio_dB": 22.9555,
+      "E_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B4_varactor\\B4_varactor_em_C0p60pF_T1_ff_2240MHz_Eplane.csv",
+      "H_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B4_varactor\\B4_varactor_em_C0p60pF_T1_ff_2240MHz_Hplane.csv"
+    }
+  },
+  "farfield_excitations": {
+    "C0p60pF_T1": {
+      "2240MHz": {
+        "freq_ghz": 2.24,
+        "omega_check_sr": 12.5584,
+        "radiated_power_W": 0.0015026629866312009,
+        "net_input_power_W": 0.0016610307940683041,
+        "net_available_power_W": 0.0025,
+        "rad_efficiency_pct": 90.466,
+        "tot_efficiency_pct": 60.107,
+        "api_rad_efficiency_pct": 90.466,
+        "api_sys_efficiency_pct": 60.107,
+        "directivity_max_dBi": 7.7859,
+        "directivity_broadside_dBi": 7.7859,
+        "realized_gain_broadside_dBi": 5.5751,
+        "ieee_gain_broadside_dBi": 7.3507,
+        "fb_ratio_dB": 22.9555,
+        "E_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B4_varactor\\B4_varactor_em_C0p60pF_T1_ff_2240MHz_Eplane.csv",
+        "H_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B4_varactor\\B4_varactor_em_C0p60pF_T1_ff_2240MHz_Hplane.csv"
+      }
+    },
+    "C0p60pF_T2": {
+      "2236MHz": {
+        "freq_ghz": 2.236,
+        "omega_check_sr": 12.5584,
+        "radiated_power_W": 0.0014402611351381177,
+        "net_input_power_W": 0.0016850447698539292,
+        "net_available_power_W": 0.0025,
+        "rad_efficiency_pct": 85.473,
+        "tot_efficiency_pct": 57.61,
+        "api_rad_efficiency_pct": 85.473,
+        "api_sys_efficiency_pct": 57.61,
+        "directivity_max_dBi": 7.7812,
+        "directivity_broadside_dBi": 7.7812,
+        "realized_gain_broadside_dBi": 5.3862,
+        "ieee_gain_broadside_dBi": 7.0995,
+        "fb_ratio_dB": 22.9452,
+        "E_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B4_varactor\\B4_varactor_em_C0p60pF_T2_ff_2236MHz_Eplane.csv",
+        "H_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B4_varactor\\B4_varactor_em_C0p60pF_T2_ff_2236MHz_Hplane.csv"
+      }
+    }
+  },
+  "superposition_check": {
+    "C0p60pF_T1": {
+      "2240MHz": {
+        "a2_over_a1_real": 1.393023,
+        "a2_over_a1_imag": 0.561048,
+        "a2_over_a1_mag": 1.501762,
+        "max_field_diff_dB": 0.0
+      }
+    },
+    "C0p60pF_T2": {
+      "2236MHz": {
+        "a2_over_a1_real": 1.416118,
+        "a2_over_a1_imag": 0.545029,
+        "a2_over_a1_mag": 1.517381,
+        "max_field_diff_dB": 0.0
+      }
+    }
+  }
+}

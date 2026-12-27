@@ -1,0 +1,79 @@
+{
+  "y_p_mm": -6.7,
+  "r_probe_mm": 0.635,
+  "r_antipad_mm": 1.15,
+  "f0": {
+    "f0_ghz": 2.397297,
+    "s11_min_db": -50.65,
+    "f_low_ghz": 2.380156,
+    "f_high_ghz": 2.414702,
+    "bw_10db_mhz": 34.545,
+    "bw_10db_pct": 1.441
+  },
+  "ff_f0": {
+    "freq_ghz": 2.3973,
+    "omega_check_sr": 12.5584,
+    "radiated_power_W": 0.0022383854654094613,
+    "net_input_power_W": 0.0024769093757594576,
+    "net_available_power_W": 0.0025,
+    "rad_efficiency_pct": 90.37,
+    "tot_efficiency_pct": 89.535,
+    "api_rad_efficiency_pct": 90.37,
+    "api_sys_efficiency_pct": 89.535,
+    "directivity_max_dBi": 8.1019,
+    "directivity_broadside_dBi": 8.102,
+    "realized_gain_broadside_dBi": 7.6218,
+    "ieee_gain_broadside_dBi": 7.6621,
+    "fb_ratio_dB": 22.759,
+    "E_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B0_base\\B0_base_probe_ff_2397MHz_Eplane.csv",
+    "H_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B0_base\\B0_base_probe_ff_2397MHz_Hplane.csv",
+    "gain_broadside_dBi": 7.622,
+    "gain_peak_E_dBi": 7.622,
+    "gain_peak_H_dBi": 7.622,
+    "xpol_E_rel_dB": -52.481,
+    "xpol_H_rel_dB": -33.636,
+    "xpol_E_abs_dBi": -44.86,
+    "xpol_H_abs_dBi": -26.014
+  },
+  "cal_trials": [
+    {
+      "y_p": -6.0,
+      "f0_ghz": 2.396096,
+      "s11_min_db": -20.673,
+      "f_low_ghz": 2.381195,
+      "f_high_ghz": 2.410958,
+      "bw_10db_mhz": 29.763,
+      "bw_10db_pct": 1.242,
+      "zin_ohm": [
+        42.4,
+        3.9
+      ]
+    },
+    {
+      "y_p": -6.7,
+      "f0_ghz": 2.397297,
+      "s11_min_db": -50.853,
+      "f_low_ghz": 2.380183,
+      "f_high_ghz": 2.414699,
+      "bw_10db_mhz": 34.516,
+      "bw_10db_pct": 1.44,
+      "zin_ohm": [
+        50.3,
+        -0.1
+      ]
+    },
+    {
+      "y_p": -7.5,
+      "f0_ghz": 2.396096,
+      "s11_min_db": -19.423,
+      "f_low_ghz": 2.378978,
+      "f_high_ghz": 2.4151,
+      "bw_10db_mhz": 36.122,
+      "bw_10db_pct": 1.508,
+      "zin_ohm": [
+        60.9,
+        -4.7
+      ]
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "substrate": {
+    "name": "Rogers RT/duroid 5880",
+    "er": 2.2,
+    "h_mm": 1.575,
+    "tan_delta": 0.0009,
+    "sheet_cu_sigma": 58000000.0,
+    "ground_mm": [
+      90.0,
+      90.0
+    ]
+  },
+  "line50_cal": {
+    "4.85": {
+      "W_f_mm": 4.85,
+      "max_s11_db": -6.016,
+      "min_s21_db": -1.208,
+      "runtime_s": 294.6
+    },
+    "4.8": {
+      "W_f_mm": 4.8,
+      "max_s11_db": -18.323,
+      "min_s21_db": -0.172,
+      "runtime_s": 241.87
+    },
+    "4.9": {
+      "W_f_mm": 4.9,
+      "max_s11_db": -10.922,
+      "min_s21_db": -1.66,
+      "runtime_s": 248.04
+    }
+  },
+  "locked_geom_mm": {
+    "W": 48.4,
+    "L": 40.97,
+    "W_f": 4.8,
+    "g_i": 1.0,
+    "L_I": 13.44,
+    "feed_cut_total_width": 6.8,
+    "inset_clearance_to_center_y0": 7.045,
+    "fits_B2_center_strip_9p2mm": true
+  },
+  "calibration_history": [
+    {
+      "iter": 1,
+      "L_mm": 40.5,
+      "L_I_mm": 13.0,
+      "clearance_to_center_mm": 7.25,
+      "f0_ghz": 2.478278,
+      "s11_min_db": -26.064,
+      "bw_10db_mhz": 35.368,
+      "zin_real_ohm": 53.76,
+      "zin_imag_ohm": 3.54,
+      "runtime_s": 11.35
+    },
+    {
+      "iter": 2,
+      "L_mm": 40.97,
+      "L_I_mm": 13.44,
+      "clearance_to_center_mm": 7.045,
+      "f0_ghz": 2.449249,
+      "s11_min_db": -32.681,
+      "bw_10db_mhz": 33.967,
+      "zin_real_ohm": 51.75,
+      "zin_imag_ohm": 1.59,
+      "runtime_s": 7.74
+    }
+  ],
+  "resonances": {
+    "f0": {
+      "f0_ghz": 2.453754,
+      "s11_min_db": -32.241,
+      "f_low_ghz": 2.436887,
+      "f_high_ghz": 2.470872,
+      "bw_10db_mhz": 33.984,
+      "bw_10db_pct": 1.385
+    },
+    "2f0": {
+      "f0_ghz": 4.657858,
+      "s11_min_db": -18.536,
+      "f_low_ghz": 4.6173,
+      "f_high_ghz": 4.698903,
+      "bw_10db_mhz": 81.604,
+      "bw_10db_pct": 1.752
+    },
+    "3f0": {
+      "f0_ghz": 7.094695,
+      "s11_min_db": -11.068,
+      "f_low_ghz": 7.059897,
+      "f_high_ghz": 7.106507,
+      "bw_10db_mhz": 46.61,
+      "bw_10db_pct": 0.657
+    }
+  },
+  "ff_f0": {
+    "freq_ghz": 2.4538,
+    "omega_check_sr": 12.5584,
+    "radiated_power_W": 0.0018151590467802257,
+    "net_input_power_W": 0.002012775226644921,
+    "net_available_power_W": 0.0025,
+    "rad_efficiency_pct": 90.182,
+    "tot_efficiency_pct": 72.606,
+    "api_rad_efficiency_pct": 90.182,
+    "api_sys_efficiency_pct": 72.606,
+    "directivity_max_dBi": 8.0767,
+    "directivity_broadside_dBi": 8.077,
+    "realized_gain_broadside_dBi": 6.6864,
+    "ieee_gain_broadside_dBi": 7.6279,
+    "fb_ratio_dB": 21.725,
+    "E_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B0_base\\B0_base_ff_2454MHz_Eplane.csv",
+    "H_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B0_base\\B0_base_ff_2454MHz_Hplane.csv",
+    "gain_broadside_dBi": 6.686,
+    "gain_peak_E_dBi": 6.686,
+    "gain_peak_H_dBi": 6.686,
+    "xpol_E_rel_dB": -70.529,
+    "xpol_H_rel_dB": -30.811,
+    "xpol_E_abs_dBi": -63.842,
+    "xpol_H_abs_dBi": -24.124
+  },
+  "ff_2f0": {
+    "freq_ghz": 4.6579,
+    "omega_check_sr": 12.5584,
+    "radiated_power_W": 0.00237406228432497,
+    "net_input_power_W": 0.00242975433196434,
+    "net_available_power_W": 0.0025,
+    "rad_efficiency_pct": 97.708,
+    "tot_efficiency_pct": 94.962,
+    "api_rad_efficiency_pct": 97.708,
+    "api_sys_efficiency_pct": 94.962,
+    "directivity_max_dBi": 8.6079,
+    "directivity_broadside_dBi": -5.12,
+    "realized_gain_broadside_dBi": -5.344,
+    "ieee_gain_broadside_dBi": -5.2202,
+    "fb_ratio_dB": -0.04,
+    "E_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B0_base\\B0_base_ff_4658MHz_Eplane.csv",
+    "H_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B0_base\\B0_base_ff_4658MHz_Hplane.csv",
+    "gain_broadside_dBi": -5.344,
+    "gain_peak_E_dBi": 8.383,
+    "gain_peak_H_dBi": -5.304,
+    "xpol_E_rel_dB": -41.132,
+    "xpol_H_rel_dB": -4.883,
+    "xpol_E_abs_dBi": -46.476,
+    "xpol_H_abs_dBi": -10.227
+  },
+  "surface_currents": {
+    "f0": {
+      "n_cells_plotted": 374,
+      "j_max_A_per_m": 20950.3948,
+      "j_p98_A_per_m": 17161.5952,
+      "j_mean_A_per_m": 2648.0004,
+      "clim_vmax_A_per_m": 15686.8229,
+      "png": "g:\\uni\\MicroWave and antena\\project\\figures\\currents\\B0_base_Jsurf_f0.png",
+      "actual_freq_ghz": 2.4538
+    },
+    "2f0": {
+      "n_cells_plotted": 374,
+      "j_max_A_per_m": 12322.2926,
+      "j_p98_A_per_m": 9608.198,
+      "j_mean_A_per_m": 1739.6553,
+      "clim_vmax_A_per_m": 7834.7957,
+      "png": "g:\\uni\\MicroWave and antena\\project\\figures\\currents\\B0_base_Jsurf_2f0.png",
+      "actual_freq_ghz": 4.6579
+    }
+  },
+  "runtimes_s": {
+    "broadband": 615.03,
+    "narrowband": 9.66,
+    "ff": 7.52
+  },
+  "gate_5": {
+    "line50_max_s11_lt_m25dB": false,
+    "f0_in_2p445_2p455": true,
+    "s11_f0_lt_m20dB": true,
+    "clearance_ge_6mm": true,
+    "omega_check_ok": true
+  },
+  "ff_f0_exact": {
+    "freq_ghz": 2.4538,
+    "omega_check_sr": 12.5584,
+    "radiated_power_W": 0.0023145809856843706,
+    "net_input_power_W": 0.002488203088358916,
+    "net_available_power_W": 0.0025,
+    "rad_efficiency_pct": 93.022,
+    "tot_efficiency_pct": 92.583,
+    "api_rad_efficiency_pct": 93.022,
+    "api_sys_efficiency_pct": 92.583,
+    "directivity_max_dBi": 8.0066,
+    "directivity_broadside_dBi": 8.007,
+    "realized_gain_broadside_dBi": 7.6719,
+    "ieee_gain_broadside_dBi": 7.6925,
+    "fb_ratio_dB": 22.626,
+    "E_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B0_base\\B0_base_ff_2454MHz_Eplane.csv",
+    "H_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B0_base\\B0_base_ff_2454MHz_Hplane.csv",
+    "gain_broadside_dBi": 7.672,
+    "gain_peak_E_dBi": 7.672,
+    "gain_peak_H_dBi": 7.672,
+    "xpol_E_rel_dB": -47.979,
+    "xpol_H_rel_dB": -36.837,
+    "xpol_E_abs_dBi": -40.307,
+    "xpol_H_abs_dBi": -29.166,
+    "s11_at_ff_db": -23.262,
+    "ff_runtime_s": 2.5
+  }
+}

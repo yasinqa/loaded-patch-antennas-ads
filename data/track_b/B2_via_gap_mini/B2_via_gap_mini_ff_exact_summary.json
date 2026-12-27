@@ -1,0 +1,38 @@
+{
+  "cell": "B2_via_gap_mini",
+  "library": "TrackB_lib",
+  "preset": "Momentum Microwave",
+  "feed_type": "TML",
+  "cells_per_wavelength": 32,
+  "edge_mesh": "Automatic",
+  "f_start_ghz": 1.5,
+  "f_stop_ghz": 6.5,
+  "num_freq_pts": 1,
+  "s_file": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B2_via_gap_mini\\B2_via_gap_mini_ff_exact.s1p",
+  "sim_runtime_s": 4.61,
+  "total_runtime_s": 6.25,
+  "sim_path": "g:/uni/MicroWave and antena/project/ads_workspaces/TrackB_Unified245_wrk/simulation/TrackB_lib/%B2_via_gap_mini/rfpro/000006/000007",
+  "sim_work_dir": "g:\\uni\\MicroWave and antena\\project\\ads_workspaces\\TrackB_Unified245_wrk\\simulation\\TrackB_lib\\%B2_via_gap_mini\\rfpro\\000006\\000007\\work",
+  "farfield_results": {
+    "1753MHz": {
+      "freq_ghz": 1.753,
+      "omega_check_sr": 12.5584,
+      "radiated_power_W": 0.0020835622841205636,
+      "net_input_power_W": 0.0024988198132683344,
+      "net_available_power_W": 0.0025,
+      "rad_efficiency_pct": 83.382,
+      "tot_efficiency_pct": 83.342,
+      "api_rad_efficiency_pct": 83.382,
+      "api_sys_efficiency_pct": 83.342,
+      "directivity_max_dBi": 6.8318,
+      "directivity_broadside_dBi": 6.8318,
+      "realized_gain_broadside_dBi": 6.0405,
+      "ieee_gain_broadside_dBi": 6.0425,
+      "fb_ratio_dB": 9.5027,
+      "E_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B2_via_gap_mini\\B2_via_gap_mini_ff_1753MHz_Eplane.csv",
+      "H_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B2_via_gap_mini\\B2_via_gap_mini_ff_1753MHz_Hplane.csv"
+    }
+  },
+  "farfield_excitations": {},
+  "superposition_check": {}
+}

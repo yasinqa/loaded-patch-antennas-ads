@@ -1,0 +1,37 @@
+{
+  "cell": "A2_slot_em",
+  "preset": "FEM",
+  "analysis_name": "FEM_A2_slot_em_check",
+  "summary_filename": "A2_slot_em_fem_summary.json",
+  "library": "A2_Khidre2015_lib",
+  "workspace_dir": "g:\\uni\\MicroWave and antena\\project\\ads_workspaces\\TrackA_Validation_wrk",
+  "output_dir": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A2_Khidre2015",
+  "s_filename": "A2_slot_em_fem.s2p",
+  "ports": [
+    {
+      "name": "P1",
+      "plus": "P1_plus",
+      "minus": [
+        "P1_minus_W",
+        "P1_minus_E",
+        "P1_minus_S",
+        "P1_minus_N"
+      ],
+      "z0_ohm": 50,
+      "feed_type": "Direct"
+    },
+    {
+      "name": "P2",
+      "plus": "P2_plus",
+      "minus": "P2_minus",
+      "z0_ohm": 50,
+      "feed_type": "Direct"
+    }
+  ],
+  "feed_type": "Direct",
+  "sweep_mode": "adaptive",
+  "f_start_ghz": 1.8,
+  "f_stop_ghz": 4.4,
+  "max_samples": 45,
+  "farfield_freqs_ghz": []
+}

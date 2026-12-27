@@ -1,0 +1,73 @@
+{
+  "cell": "A2_slot_em",
+  "analysis_name": "Mom_A2_slot_em_ff",
+  "summary_filename": "A2_slot_em_ff_summary.json",
+  "library": "A2_Khidre2015_lib",
+  "workspace_dir": "g:\\uni\\MicroWave and antena\\project\\ads_workspaces\\TrackA_Validation_wrk",
+  "output_dir": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A2_Khidre2015",
+  "s_filename": "A2_slot_em_ffpts.s2p",
+  "ports": [
+    {
+      "name": "P1",
+      "plus": "P1_plus",
+      "minus": [
+        "P1_minus_W",
+        "P1_minus_E",
+        "P1_minus_S",
+        "P1_minus_N"
+      ],
+      "z0_ohm": 50,
+      "feed_type": "Direct"
+    },
+    {
+      "name": "P2",
+      "plus": "P2_plus",
+      "minus": "P2_minus",
+      "z0_ohm": 50,
+      "feed_type": "Direct"
+    }
+  ],
+  "feed_type": "Direct",
+  "edge_mesh": "Automatic",
+  "cells_per_wavelength": 20,
+  "sweep_mode": "single_only",
+  "farfield_freqs_ghz": [
+    2.274,
+    2.276,
+    3.758,
+    3.926
+  ],
+  "ff_res_deg": 2,
+  "pol_axis": "x",
+  "verify_superposition": true,
+  "ff_excitations": [
+    {
+      "tag": "C0p50pF_T1",
+      "freqs_ghz": [
+        2.276,
+        3.926
+      ],
+      "loads": {
+        "P2": {
+          "R": 0.0,
+          "L": 0.0,
+          "C": 5e-13
+        }
+      }
+    },
+    {
+      "tag": "C0p50pF_T2",
+      "freqs_ghz": [
+        2.274,
+        3.758
+      ],
+      "loads": {
+        "P2": {
+          "R": 1.2,
+          "L": 4.5000000000000005e-10,
+          "C": 5e-13
+        }
+      }
+    }
+  ]
+}

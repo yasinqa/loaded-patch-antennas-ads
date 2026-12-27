@@ -1,0 +1,26 @@
+{
+  "cell": "B1_try_s6_wra0p55_l1_8p8_li13p5",
+  "analysis_name": "Mom_B1_try_s6_wra0p55_l1_8p8_li13p5",
+  "summary_filename": "B1_try_s6_wra0p55_l1_8p8_li13p5_summary.json",
+  "library": "TrackB_lib",
+  "workspace_dir": "g:\\uni\\MicroWave and antena\\project\\ads_workspaces\\TrackB_Unified245_wrk",
+  "output_dir": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B1_slot_bw",
+  "s_filename": "B1_try_s6_wra0p55_l1_8p8_li13p5.s1p",
+  "ports": [
+    {
+      "name": "P1",
+      "plus": "P1_plus",
+      "minus": "P1_minus",
+      "z0_ohm": 50,
+      "feed_type": "TML"
+    }
+  ],
+  "feed_type": "TML",
+  "edge_mesh": "Automatic",
+  "cells_per_wavelength": 20,
+  "sweep_mode": "adaptive",
+  "f_start_ghz": 2.15,
+  "f_stop_ghz": 2.8,
+  "max_samples": 55,
+  "farfield_freqs_ghz": []
+}

@@ -1,0 +1,28 @@
+{
+  "cell": "B0_base",
+  "analysis_name": "Mom_B0_base_ff",
+  "summary_filename": "B0_base_ff_summary.json",
+  "library": "TrackB_lib",
+  "workspace_dir": "g:\\uni\\MicroWave and antena\\project\\ads_workspaces\\TrackB_Unified245_wrk",
+  "output_dir": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B0_base",
+  "s_filename": "B0_base_ffpts.s1p",
+  "ports": [
+    {
+      "name": "P1",
+      "plus": "P1_plus",
+      "minus": "P1_minus",
+      "z0_ohm": 50,
+      "feed_type": "TML"
+    }
+  ],
+  "feed_type": "TML",
+  "edge_mesh": "Automatic",
+  "cells_per_wavelength": 20,
+  "sweep_mode": "single_only",
+  "farfield_freqs_ghz": [
+    2.4538,
+    4.6579
+  ],
+  "ff_res_deg": 2,
+  "pol_axis": "y"
+}

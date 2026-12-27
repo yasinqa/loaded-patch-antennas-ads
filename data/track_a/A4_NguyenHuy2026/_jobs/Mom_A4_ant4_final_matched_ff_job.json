@@ -1,0 +1,32 @@
+{
+  "cell": "A4_ant4_final_matched",
+  "analysis_name": "Mom_A4_ant4_final_matched_ff",
+  "summary_filename": "A4_ant4_final_matched_ff_summary.json",
+  "library": "A4_NguyenHuy2026_lib",
+  "workspace_dir": "g:\\uni\\MicroWave and antena\\project\\ads_workspaces\\TrackA_Validation_wrk",
+  "output_dir": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A4_NguyenHuy2026",
+  "s_filename": "A4_ant4_final_matched_ffpts.s1p",
+  "ports": [
+    {
+      "name": "P1",
+      "plus": "P1_plus",
+      "minus": [
+        "P1_minus_W",
+        "P1_minus_E",
+        "P1_minus_S",
+        "P1_minus_N"
+      ],
+      "z0_ohm": 50,
+      "feed_type": "Direct"
+    }
+  ],
+  "feed_type": "Direct",
+  "edge_mesh": "Automatic",
+  "cells_per_wavelength": 35,
+  "sweep_mode": "single_only",
+  "farfield_freqs_ghz": [
+    4.6983
+  ],
+  "ff_res_deg": 2,
+  "pol_axis": "y"
+}

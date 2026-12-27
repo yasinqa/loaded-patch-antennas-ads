@@ -1,0 +1,32 @@
+{
+  "cell": "B1_slot_bw_probe",
+  "analysis_name": "Mom_B1p_ff_f_low",
+  "summary_filename": "B1_slot_bw_probe_ff_f_low_summary.json",
+  "library": "TrackB_lib",
+  "workspace_dir": "g:\\uni\\MicroWave and antena\\project\\ads_workspaces\\TrackB_Unified245_wrk",
+  "output_dir": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B1_slot_bw",
+  "s_filename": "B1_slot_bw_probe_ff_f_low.s1p",
+  "ports": [
+    {
+      "name": "P1",
+      "plus": "P1_plus",
+      "minus": [
+        "P1_minus_W",
+        "P1_minus_E",
+        "P1_minus_S",
+        "P1_minus_N"
+      ],
+      "z0_ohm": 50,
+      "feed_type": "Direct"
+    }
+  ],
+  "feed_type": "Direct",
+  "edge_mesh": "Automatic",
+  "cells_per_wavelength": 20,
+  "sweep_mode": "single_only",
+  "farfield_freqs_ghz": [
+    2.3539
+  ],
+  "ff_res_deg": 2,
+  "pol_axis": "y"
+}

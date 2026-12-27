@@ -1,0 +1,19 @@
+{
+  "cell": "A3_slotted",
+  "library": "A3_Sze2000_lib",
+  "preset": "FEM",
+  "feed_type": "Direct",
+  "cells_per_wavelength": 10,
+  "edge_mesh": "FEM_auto",
+  "f_start_ghz": 2.2,
+  "f_stop_ghz": 2.38,
+  "num_freq_pts": 1000,
+  "s_file": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A3_Sze2000\\A3_slotted_fem_check.s1p",
+  "sim_runtime_s": 20.74,
+  "total_runtime_s": 21.68,
+  "sim_path": "g:/uni/MicroWave and antena/project/ads_workspaces/TrackA_Validation_wrk/simulation/A3_Sze2000_lib/%A3_slotted/rfpro/000008/000009",
+  "sim_work_dir": "g:\\uni\\MicroWave and antena\\project\\ads_workspaces\\TrackA_Validation_wrk\\simulation\\A3_Sze2000_lib\\%A3_slotted\\rfpro\\000008\\000009\\work",
+  "farfield_results": {},
+  "farfield_excitations": {},
+  "superposition_check": {}
+}

@@ -1,0 +1,32 @@
+{
+  "cell": "A2_base",
+  "analysis_name": "Mom_A2_base_ff",
+  "summary_filename": "A2_base_ff_summary.json",
+  "library": "A2_Khidre2015_lib",
+  "workspace_dir": "g:\\uni\\MicroWave and antena\\project\\ads_workspaces\\TrackA_Validation_wrk",
+  "output_dir": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A2_Khidre2015",
+  "s_filename": "A2_base_ffpts.s1p",
+  "ports": [
+    {
+      "name": "P1",
+      "plus": "P1_plus",
+      "minus": [
+        "P1_minus_W",
+        "P1_minus_E",
+        "P1_minus_S",
+        "P1_minus_N"
+      ],
+      "z0_ohm": 50,
+      "feed_type": "Direct"
+    }
+  ],
+  "feed_type": "Direct",
+  "edge_mesh": "Automatic",
+  "cells_per_wavelength": 20,
+  "sweep_mode": "single_only",
+  "farfield_freqs_ghz": [
+    2.47
+  ],
+  "ff_res_deg": 2,
+  "pol_axis": "x"
+}

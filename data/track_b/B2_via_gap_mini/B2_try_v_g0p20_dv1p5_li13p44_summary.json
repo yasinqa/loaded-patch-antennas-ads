@@ -1,0 +1,19 @@
+{
+  "cell": "B2_try_v_g0p20_dv1p5_li13p44",
+  "library": "TrackB_lib",
+  "preset": "Momentum Microwave",
+  "feed_type": "TML",
+  "cells_per_wavelength": 28,
+  "edge_mesh": "Automatic",
+  "f_start_ghz": 1.1,
+  "f_stop_ghz": 2.4,
+  "num_freq_pts": 1000,
+  "s_file": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B2_via_gap_mini\\B2_try_v_g0p20_dv1p5_li13p44.s1p",
+  "sim_runtime_s": 34.36,
+  "total_runtime_s": 35.39,
+  "sim_path": "g:/uni/MicroWave and antena/project/ads_workspaces/TrackB_Unified245_wrk/simulation/TrackB_lib/%B2_try_v_g0p20_dv1p5_li13p44/rfpro/000001/000002",
+  "sim_work_dir": "g:\\uni\\MicroWave and antena\\project\\ads_workspaces\\TrackB_Unified245_wrk\\simulation\\TrackB_lib\\%B2_try_v_g0p20_dv1p5_li13p44\\rfpro\\000001\\000002\\work",
+  "farfield_results": {},
+  "farfield_excitations": {},
+  "superposition_check": {}
+}

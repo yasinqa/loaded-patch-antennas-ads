@@ -1,0 +1,19 @@
+{
+  "cell": "A4_ant1_m_d1p",
+  "library": "A4_NguyenHuy2026_lib",
+  "preset": "Momentum Microwave",
+  "feed_type": "Direct",
+  "cells_per_wavelength": 35,
+  "edge_mesh": "Automatic",
+  "f_start_ghz": 6.0,
+  "f_stop_ghz": 8.5,
+  "num_freq_pts": 1000,
+  "s_file": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A4_NguyenHuy2026\\A4_ant1_m_d1p.s1p",
+  "sim_runtime_s": 18.44,
+  "total_runtime_s": 19.42,
+  "sim_path": "g:/uni/MicroWave and antena/project/ads_workspaces/TrackA_Validation_wrk/simulation/A4_NguyenHuy2026_lib/%A4_ant1_m_d1p/rfpro/000001/000002",
+  "sim_work_dir": "g:\\uni\\MicroWave and antena\\project\\ads_workspaces\\TrackA_Validation_wrk\\simulation\\A4_NguyenHuy2026_lib\\%A4_ant1_m_d1p\\rfpro\\000001\\000002\\work",
+  "farfield_results": {},
+  "farfield_excitations": {},
+  "superposition_check": {}
+}

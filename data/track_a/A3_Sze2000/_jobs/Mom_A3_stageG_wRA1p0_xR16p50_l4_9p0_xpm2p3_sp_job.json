@@ -1,0 +1,31 @@
+{
+  "cell": "A3_stageG_wRA1p0_xR16p50_l4_9p0_xpm2p3",
+  "analysis_name": "Mom_A3_stageG_wRA1p0_xR16p50_l4_9p0_xpm2p3_sp",
+  "summary_filename": "A3_stageG_wRA1p0_xR16p50_l4_9p0_xpm2p3_summary.json",
+  "library": "A3_Sze2000_lib",
+  "workspace_dir": "g:\\uni\\MicroWave and antena\\project\\ads_workspaces\\TrackA_Validation_wrk",
+  "output_dir": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A3_Sze2000",
+  "s_filename": "A3_stageG_wRA1p0_xR16p50_l4_9p0_xpm2p3.s1p",
+  "ports": [
+    {
+      "name": "P1",
+      "plus": "P1_plus",
+      "minus": [
+        "P1_minus_W",
+        "P1_minus_E",
+        "P1_minus_S",
+        "P1_minus_N"
+      ],
+      "z0_ohm": 50,
+      "feed_type": "Direct"
+    }
+  ],
+  "feed_type": "Direct",
+  "edge_mesh": "Automatic",
+  "cells_per_wavelength": 25,
+  "sweep_mode": "adaptive",
+  "f_start_ghz": 2.15,
+  "f_stop_ghz": 2.42,
+  "max_samples": 55,
+  "farfield_freqs_ghz": []
+}

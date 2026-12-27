@@ -1,0 +1,27 @@
+{
+  "cell": "A1_dgs",
+  "analysis_name": "Mom_A1_dgs_ff",
+  "summary_filename": "A1_dgs_ff_summary.json",
+  "library": "A1_Sung2003_lib",
+  "workspace_dir": "g:\\uni\\MicroWave and antena\\project\\ads_workspaces\\TrackA_Validation_wrk",
+  "output_dir": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A1_Sung2003",
+  "s_filename": "A1_dgs_ffpts.s1p",
+  "ports": [
+    {
+      "name": "P1",
+      "plus": "P1_plus",
+      "minus": "P1_minus",
+      "z0_ohm": 50
+    }
+  ],
+  "feed_type": "TML",
+  "edge_mesh": "Automatic",
+  "cells_per_wavelength": 20,
+  "sweep_mode": "single_only",
+  "farfield_freqs_ghz": [
+    1.9404,
+    3.7973
+  ],
+  "ff_res_deg": 2,
+  "pol_axis": "y"
+}

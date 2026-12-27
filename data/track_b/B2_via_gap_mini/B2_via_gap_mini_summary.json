@@ -1,0 +1,19 @@
+{
+  "cell": "B2_via_gap_mini",
+  "library": "TrackB_lib",
+  "preset": "Momentum Microwave",
+  "feed_type": "TML",
+  "cells_per_wavelength": 30,
+  "edge_mesh": "Automatic",
+  "f_start_ghz": 1.1,
+  "f_stop_ghz": 2.65,
+  "num_freq_pts": 1000,
+  "s_file": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B2_via_gap_mini\\B2_via_gap_mini_sparam.s1p",
+  "sim_runtime_s": 149.16,
+  "total_runtime_s": 150.82,
+  "sim_path": "g:/uni/MicroWave and antena/project/ads_workspaces/TrackB_Unified245_wrk/simulation/TrackB_lib/%B2_via_gap_mini/rfpro/000003/000004",
+  "sim_work_dir": "g:\\uni\\MicroWave and antena\\project\\ads_workspaces\\TrackB_Unified245_wrk\\simulation\\TrackB_lib\\%B2_via_gap_mini\\rfpro\\000003\\000004\\work",
+  "farfield_results": {},
+  "farfield_excitations": {},
+  "superposition_check": {}
+}

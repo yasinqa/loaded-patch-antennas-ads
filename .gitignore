@@ -1,0 +1,71 @@
+# ==============================================================================
+# Keysight ADS / RFPro / Momentum / hpeesofsim Heavy Binary & Scratch Artifacts
+# ==============================================================================
+# Full ADS workspaces (~336 MB incl. ~61 MB non-sim RFPro XML & OA databases)
+# are excluded; reproduce deterministically using scripts/track_a and scripts/track_b.
+ads_workspaces/
+
+# EM / Circuit solver scratch & binary outputs anywhere in the tree
+*.msf
+*.msh
+*.msb
+*.ffio
+*.cti
+*.sti
+*.vpl
+*.ds
+*.dds
+*.raw
+*.log
+*.out
+*.bak
+*.cdslck
+*.lck
+*.opt
+*.prt
+*.ltd
+*.fem
+*.sim
+*.odb
+*.tmp
+*.ckt
+
+# ==============================================================================
+# Copyrighted Reference Papers (fetch legally via DOIs listed in README.md)
+# ==============================================================================
+papers/*.pdf
+
+# ==============================================================================
+# LaTeX Build Artifacts (keep report/main.tex, preamble.tex, chapters/, final PDF)
+# ==============================================================================
+report/*.aux
+report/*.log
+report/*.toc
+report/*.lof
+report/*.lot
+report/*.out
+report/*.fls
+report/*.fdb_latexmk
+report/*.synctex.gz
+report/*.bbl
+report/*.blg
+report/*.xdv
+report/_qa_png/
+
+# ==============================================================================
+# Temporary Previews, Office Locks, Python & OS Files
+# ==============================================================================
+figures/animations/_checks/
+presentation/_qa_png/
+presentation/_qa_tmp.pdf
+~$*.pptx
+~$*.docx
+~$*.xlsx
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+desktop.ini

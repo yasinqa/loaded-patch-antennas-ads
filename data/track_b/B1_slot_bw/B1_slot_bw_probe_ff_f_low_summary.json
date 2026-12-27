@@ -1,0 +1,38 @@
+{
+  "cell": "B1_slot_bw_probe",
+  "library": "TrackB_lib",
+  "preset": "Momentum Microwave",
+  "feed_type": "Direct",
+  "cells_per_wavelength": 20,
+  "edge_mesh": "Automatic",
+  "f_start_ghz": 1.5,
+  "f_stop_ghz": 6.5,
+  "num_freq_pts": 1,
+  "s_file": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B1_slot_bw\\B1_slot_bw_probe_ff_f_low.s1p",
+  "sim_runtime_s": 3.09,
+  "total_runtime_s": 4.26,
+  "sim_path": "g:/uni/MicroWave and antena/project/ads_workspaces/TrackB_Unified245_wrk/simulation/TrackB_lib/%B1_slot_bw_probe/rfpro/000014/000015",
+  "sim_work_dir": "g:\\uni\\MicroWave and antena\\project\\ads_workspaces\\TrackB_Unified245_wrk\\simulation\\TrackB_lib\\%B1_slot_bw_probe\\rfpro\\000014\\000015\\work",
+  "farfield_results": {
+    "2354MHz": {
+      "freq_ghz": 2.3539,
+      "omega_check_sr": 12.5584,
+      "radiated_power_W": 0.0017925764973384796,
+      "net_input_power_W": 0.0020567976393446926,
+      "net_available_power_W": 0.0025,
+      "rad_efficiency_pct": 87.154,
+      "tot_efficiency_pct": 71.703,
+      "api_rad_efficiency_pct": 87.154,
+      "api_sys_efficiency_pct": 71.703,
+      "directivity_max_dBi": 8.0698,
+      "directivity_broadside_dBi": 8.0698,
+      "realized_gain_broadside_dBi": 6.6252,
+      "ieee_gain_broadside_dBi": 7.4727,
+      "fb_ratio_dB": 23.6824,
+      "E_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B1_slot_bw\\B1_slot_bw_probe_ff_2354MHz_Eplane.csv",
+      "H_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B1_slot_bw\\B1_slot_bw_probe_ff_2354MHz_Hplane.csv"
+    }
+  },
+  "farfield_excitations": {},
+  "superposition_check": {}
+}

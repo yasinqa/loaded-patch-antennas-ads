@@ -1,0 +1,53 @@
+{
+  "cell": "A1_dgs",
+  "library": "A1_Sung2003_lib",
+  "preset": "Momentum Microwave",
+  "feed_type": "TML",
+  "cells_per_wavelength": 20,
+  "edge_mesh": "Automatic",
+  "f_start_ghz": 1.5,
+  "f_stop_ghz": 6.5,
+  "num_freq_pts": 2,
+  "s_file": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A1_Sung2003\\A1_dgs_ffpts.s1p",
+  "sim_runtime_s": 4.36,
+  "total_runtime_s": 5.36,
+  "sim_path": "g:/uni/MicroWave and antena/project/ads_workspaces/TrackA_Validation_wrk/simulation/A1_Sung2003_lib/%A1_dgs/rfpro/000002/000003",
+  "farfield_results": {
+    "1940MHz": {
+      "freq_ghz": 1.9404,
+      "omega_check_sr": 12.5584,
+      "radiated_power_W": 0.0012106994887761888,
+      "net_input_power_W": 0.0012197914556858304,
+      "net_available_power_W": 0.0025,
+      "rad_efficiency_pct": 99.255,
+      "tot_efficiency_pct": 48.428,
+      "api_rad_efficiency_pct": 99.255,
+      "api_sys_efficiency_pct": 48.428,
+      "directivity_max_dBi": 7.041,
+      "directivity_broadside_dBi": 7.0135,
+      "realized_gain_broadside_dBi": 3.8645,
+      "ieee_gain_broadside_dBi": 6.981,
+      "fb_ratio_dB": 10.3412,
+      "E_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A1_Sung2003\\A1_dgs_ff_1940MHz_Eplane.csv",
+      "H_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A1_Sung2003\\A1_dgs_ff_1940MHz_Hplane.csv"
+    },
+    "3797MHz": {
+      "freq_ghz": 3.7973,
+      "omega_check_sr": 12.5584,
+      "radiated_power_W": 4.2341167195695934e-05,
+      "net_input_power_W": 7.651757924025636e-05,
+      "net_available_power_W": 0.0025,
+      "rad_efficiency_pct": 55.335,
+      "tot_efficiency_pct": 1.694,
+      "api_rad_efficiency_pct": 55.335,
+      "api_sys_efficiency_pct": 1.694,
+      "directivity_max_dBi": 7.1611,
+      "directivity_broadside_dBi": -19.6485,
+      "realized_gain_broadside_dBi": -37.3602,
+      "ieee_gain_broadside_dBi": -22.2185,
+      "fb_ratio_dB": -21.1429,
+      "E_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A1_Sung2003\\A1_dgs_ff_3797MHz_Eplane.csv",
+      "H_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A1_Sung2003\\A1_dgs_ff_3797MHz_Hplane.csv"
+    }
+  }
+}

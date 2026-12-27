@@ -1,0 +1,23 @@
+tier,C_pF,R_s_ohm,L_p_nH,f1_ghz,s11_f1_db,bw1_mhz,f2_ghz,s11_f2_db,bw2_mhz,ratio_f2_f1,schur_err_db,s1p
+tier1_ideal,1e-06,0.0,0.0,2.278,-8.765,0.0,,,0.0,,0.0,g:\uni\MicroWave and antena\project\data\track_b\B4_varactor\B4_cosim_tier1_ideal_open.s1p
+tier1_ideal,0.15,0.0,0.0,2.27,-8.146,0.0,,,0.0,,0.0,g:\uni\MicroWave and antena\project\data\track_b\B4_varactor\B4_cosim_tier1_ideal_0p15pF.s1p
+tier1_ideal,0.25,0.0,0.0,2.264,-7.727,0.0,,,0.0,,0.0,g:\uni\MicroWave and antena\project\data\track_b\B4_varactor\B4_cosim_tier1_ideal_0p25pF.s1p
+tier1_ideal,0.31,0.0,0.0,2.26,-7.475,0.0,,,0.0,,0.0,g:\uni\MicroWave and antena\project\data\track_b\B4_varactor\B4_cosim_tier1_ideal_0p31pF.s1p
+tier1_ideal,0.35,0.0,0.0,2.258,-7.301,0.0,,,0.0,,0.0,g:\uni\MicroWave and antena\project\data\track_b\B4_varactor\B4_cosim_tier1_ideal_0p35pF.s1p
+tier1_ideal,0.4,0.0,0.0,2.254,-7.085,0.0,,,0.0,,0.0,g:\uni\MicroWave and antena\project\data\track_b\B4_varactor\B4_cosim_tier1_ideal_0p40pF.s1p
+tier1_ideal,0.5,0.0,0.0,2.248,-6.669,0.0,4.024,-18.35,122.982,1.79,0.0,g:\uni\MicroWave and antena\project\data\track_b\B4_varactor\B4_cosim_tier1_ideal_0p50pF.s1p
+tier1_ideal,0.55,0.0,0.0,2.244,-6.456,0.0,3.92,-8.728,0.0,1.7469,0.0,g:\uni\MicroWave and antena\project\data\track_b\B4_varactor\B4_cosim_tier1_ideal_0p55pF.s1p
+tier1_ideal,0.6,0.0,0.0,2.24,-6.242,0.0,3.816,-7.918,0.0,1.7036,0.0,g:\uni\MicroWave and antena\project\data\track_b\B4_varactor\B4_cosim_tier1_ideal_0p60pF.s1p
+tier1_ideal,0.74,0.0,0.0,2.226,-5.646,0.0,3.576,-8.81,0.0,1.6065,0.0,g:\uni\MicroWave and antena\project\data\track_b\B4_varactor\B4_cosim_tier1_ideal_0p74pF.s1p
+tier1_ideal,1.0,0.0,0.0,2.198,-4.567,0.0,3.242,-16.523,37.44,1.475,0.0,g:\uni\MicroWave and antena\project\data\track_b\B4_varactor\B4_cosim_tier1_ideal_1p00pF.s1p
+tier1_ideal,1.5,0.0,0.0,2.118,-2.751,0.0,2.848,-6.827,0.0,1.3447,0.0,g:\uni\MicroWave and antena\project\data\track_b\B4_varactor\B4_cosim_tier1_ideal_1p50pF.s1p
+tier1_ideal,2.0,0.0,0.0,2.004,-1.564,0.0,,,0.0,,0.0,g:\uni\MicroWave and antena\project\data\track_b\B4_varactor\B4_cosim_tier1_ideal_2p00pF.s1p
+tier1_ideal,4.0,0.0,0.0,2.454,-5.343,0.0,,,0.0,,0.0,g:\uni\MicroWave and antena\project\data\track_b\B4_varactor\B4_cosim_tier1_ideal_4p00pF.s1p
+tier1_ideal,1000000.0,0.0,0.0,2.376,-20.533,26.282,,,0.0,,0.0,g:\uni\MicroWave and antena\project\data\track_b\B4_varactor\B4_cosim_tier1_ideal_short.s1p
+tier2_parasitic,0.35,1.2,0.45,2.256,-7.331,0.0,,,0.0,,0.0,g:\uni\MicroWave and antena\project\data\track_b\B4_varactor\B4_cosim_tier2_parasitic_0p35pF.s1p
+tier2_parasitic,0.4,1.2,0.45,2.252,-7.128,0.0,,,0.0,,0.0,g:\uni\MicroWave and antena\project\data\track_b\B4_varactor\B4_cosim_tier2_parasitic_0p40pF.s1p
+tier2_parasitic,0.5,1.2,0.45,2.244,-6.741,0.0,3.862,-14.811,65.057,1.721,0.0,g:\uni\MicroWave and antena\project\data\track_b\B4_varactor\B4_cosim_tier2_parasitic_0p50pF.s1p
+tier2_parasitic,0.55,1.2,0.45,2.24,-6.558,0.0,3.748,-15.785,63.922,1.6732,0.0,g:\uni\MicroWave and antena\project\data\track_b\B4_varactor\B4_cosim_tier2_parasitic_0p55pF.s1p
+tier2_parasitic,0.6,1.2,0.45,2.236,-6.378,0.0,3.644,-18.553,65.039,1.6297,0.0,g:\uni\MicroWave and antena\project\data\track_b\B4_varactor\B4_cosim_tier2_parasitic_0p60pF.s1p
+tier2_parasitic,0.74,1.2,0.45,2.222,-5.903,0.0,3.394,-26.214,58.767,1.5275,0.0,g:\uni\MicroWave and antena\project\data\track_b\B4_varactor\B4_cosim_tier2_parasitic_0p74pF.s1p
+tier2_parasitic,1.0,1.2,0.45,2.184,-5.28,0.0,3.056,-7.988,0.0,1.3993,0.0,g:\uni\MicroWave and antena\project\data\track_b\B4_varactor\B4_cosim_tier2_parasitic_1p00pF.s1p

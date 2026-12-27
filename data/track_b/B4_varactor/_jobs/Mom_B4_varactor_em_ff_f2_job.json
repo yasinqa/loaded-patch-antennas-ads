@@ -1,0 +1,64 @@
+{
+  "cell": "B4_varactor_em",
+  "analysis_name": "Mom_B4_varactor_em_ff_f2",
+  "summary_filename": "B4_varactor_em_ff_f2_summary.json",
+  "library": "TrackB_lib",
+  "workspace_dir": "g:\\uni\\MicroWave and antena\\project\\ads_workspaces\\TrackB_Unified245_wrk",
+  "output_dir": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B4_varactor",
+  "s_filename": "B4_varactor_em_ff_f2.s2p",
+  "ports": [
+    {
+      "name": "P1",
+      "plus": "P1_plus",
+      "minus": "P1_minus",
+      "z0_ohm": 50,
+      "feed_type": "TML"
+    },
+    {
+      "name": "P2",
+      "plus": "P2_plus",
+      "minus": "P2_minus",
+      "z0_ohm": 50,
+      "feed_type": "Direct"
+    }
+  ],
+  "feed_type": "TML",
+  "edge_mesh": "Automatic",
+  "cells_per_wavelength": 20,
+  "sweep_mode": "single_only",
+  "farfield_freqs_ghz": [
+    3.644,
+    3.816
+  ],
+  "ff_res_deg": 2,
+  "pol_axis": "y",
+  "verify_superposition": true,
+  "ff_excitations": [
+    {
+      "tag": "C0p60pF_T1",
+      "freqs_ghz": [
+        3.816
+      ],
+      "loads": {
+        "P2": {
+          "R": 0.0,
+          "L": 0.0,
+          "C": 6e-13
+        }
+      }
+    },
+    {
+      "tag": "C0p60pF_T2",
+      "freqs_ghz": [
+        3.644
+      ],
+      "loads": {
+        "P2": {
+          "R": 1.2,
+          "L": 4.5000000000000005e-10,
+          "C": 6e-13
+        }
+      }
+    }
+  ]
+}

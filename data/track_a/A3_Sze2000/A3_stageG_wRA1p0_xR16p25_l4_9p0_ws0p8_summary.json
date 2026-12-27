@@ -1,0 +1,19 @@
+{
+  "cell": "A3_stageG_wRA1p0_xR16p25_l4_9p0_ws0p8",
+  "library": "A3_Sze2000_lib",
+  "preset": "Momentum Microwave",
+  "feed_type": "Direct",
+  "cells_per_wavelength": 25,
+  "edge_mesh": "Automatic",
+  "f_start_ghz": 2.15,
+  "f_stop_ghz": 2.42,
+  "num_freq_pts": 1000,
+  "s_file": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A3_Sze2000\\A3_stageG_wRA1p0_xR16p25_l4_9p0_ws0p8.s1p",
+  "sim_runtime_s": 5.62,
+  "total_runtime_s": 6.55,
+  "sim_path": "g:/uni/MicroWave and antena/project/ads_workspaces/TrackA_Validation_wrk/simulation/A3_Sze2000_lib/%A3_stage%G_w%R%A1p0_x%R16p25_l4_9p0_ws0p8/rfpro/000001/000002",
+  "sim_work_dir": "g:\\uni\\MicroWave and antena\\project\\ads_workspaces\\TrackA_Validation_wrk\\simulation\\A3_Sze2000_lib\\%A3_stage%G_w%R%A1p0_x%R16p25_l4_9p0_ws0p8\\rfpro\\000001\\000002\\work",
+  "farfield_results": {},
+  "farfield_excitations": {},
+  "superposition_check": {}
+}

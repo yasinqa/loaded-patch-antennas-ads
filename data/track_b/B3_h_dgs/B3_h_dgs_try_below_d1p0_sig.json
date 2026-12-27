@@ -1,0 +1,10 @@
+{
+  "dgs": {
+    "L_d": 14.5,
+    "W_d": 1.8,
+    "W_inner": 4.8,
+    "g": 0.2
+  },
+  "placement_mode": "below",
+  "d_offset": 1.0
+}

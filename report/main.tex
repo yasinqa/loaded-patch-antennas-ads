@@ -1,0 +1,143 @@
+% ======================================================================
+% Main Document — Comprehensive Persian Technical Report
+% Compile with: xelatex -jobname=Loaded_Patch_Antennas_Report_FA main.tex (3 passes)
+% ======================================================================
+
+\documentclass[12pt,a4paper,oneside]{report}
+\input{preamble}
+
+\begin{document}
+
+% ======================================================================
+% OFFICIAL AMIRKABIR UNIVERSITY COVER PAGE
+% ======================================================================
+\newgeometry{top=1.5cm, bottom=1.5cm, left=1.8cm, right=1.8cm}
+\begin{titlepage}
+  \thispagestyle{empty}
+  \vspace*{\fill}
+  \noindent\begin{tcolorbox}[
+    enhanced,
+    colback=white,
+    colframe=autnavy,
+    boxrule=2.0pt,
+    arc=4pt,
+    width=\textwidth,
+    height=25.0cm,
+    valign=center,
+    top=10pt, bottom=10pt, left=14pt, right=14pt,
+    before skip=0pt, after skip=0pt,
+    borderline={0.6pt}{4pt}{autteal}
+  ]
+    % Top institutional banner
+    \begin{tcolorbox}[
+      enhanced,
+      colback=autnavy,
+      colframe=autnavy,
+      colupper=white,
+      arc=2pt,
+      left=8pt, right=8pt, top=11pt, bottom=11pt,
+      before skip=0pt, after skip=0pt,
+      width=\linewidth
+    ]
+      \begin{center}
+        {\color{white}\LARGE\bfseries دانشگاه صنعتی امیرکبیر (پلی‌تکنیک تهران)}\\[5pt]
+        {\color{white}\large\bfseries دانشکده مهندسی برق}\\[3pt]
+        {\color{auttint}\normalsize گزارش پروژه پایانی درس ریزموج و آنتن}
+      \end{center}
+    \end{tcolorbox}
+
+    \begin{center}
+      \vspace{0.45cm}
+
+      {\color{autteal}\large\bfseries گزارش فنی و پژوهشی}\\[6pt]
+      \textcolor{autnavy}{\rule{0.78\linewidth}{1.6pt}}\\[10pt]
+
+      {\color{autnavy}\huge\bfseries
+        تحلیل، اعتبارسنجی و مقایسه جامع\\[4pt]
+        آنتن‌های پچ میکروستریپ بارگذاری‌شده\\[4pt]
+        با استفاده از شبیه‌سازی تمام‌موج {\color{autnavy}\lr{Momentum 2.5D}}\\[4pt]
+        و شبیه‌سازی مشترک مدار\lr{--}میدان در {\color{autnavy}\lr{Keysight ADS 2027}}
+      }\\[10pt]
+
+      \textcolor{autnavy}{\rule{0.78\linewidth}{1.6pt}}\\[10pt]
+
+      {\color{autslate}\normalsize
+        مبتنی بر چهار روش مرجع بارگذاری: ساختار زمین معیوب (\lr{H-DGS})، شیار بارگذاری‌شده با وارکتور،\\
+        شیارهای قائمه و شیار \lr{U} اصلاح‌شده، و کوچک‌سازی موج آهسته با \lr{Via} و شکاف‌های کوپل‌شده
+      }
+
+      \vspace{0.75cm}
+
+      \begin{tcolorbox}[
+        enhanced,
+        colback=auttint,
+        colframe=autborder,
+        boxrule=0.8pt,
+        arc=4pt,
+        width=0.92\linewidth,
+        left=12pt, right=12pt, top=8pt, bottom=8pt,
+        before skip=0pt, after skip=0pt
+      ]
+        \large
+        \begin{tabularx}{\linewidth}{@{} >{\bfseries\color{autnavy}}r X @{}}
+          استاد درس: & جناب آقای دکتر ایاز قربانی \\[6pt]
+          نام و نام خانوادگی دانشجو: & یاسین قاسمی \\[6pt]
+          شماره دانشجویی: & $40223423$ \\[6pt]
+          نرم‌افزار شبیه‌سازی: & \lr{Keysight ADS 2027} \\
+                                & {\small\lr{(RFPro Momentum \& hpeesofsim)}} \\[6pt]
+          تاریخ ارائه: & دی ۱۴۰۵
+        \end{tabularx}
+      \end{tcolorbox}
+
+      \vspace{0.65cm}
+      {\small\color{autslate} تهران \lr{--} سال تحصیلی \lr{1404--1405}}
+    \end{center}
+  \end{tcolorbox}
+  \vspace*{\fill}
+\end{titlepage}
+\restoregeometry
+
+% ======================================================================
+% FRONT MATTER
+% ======================================================================
+\pagenumbering{harfi}
+\setcounter{page}{1}
+
+\chapter*{چکیده}
+\addcontentsline{toc}{chapter}{چکیده}
+
+\begingroup
+\setstretch{1.12}
+\vspace{-0.4cm}
+آنتن‌های پچ میکروستریپ با وجود مزایای فراوان همچون ساختار مسطح، وزن اندک، هزینه ساخت پایین و قابلیت یکپارچه‌سازی آسان با مدارهای فعال ریزموج، با چهار محدودیت بنیادین شامل پهنای باند امپدانسی باریک (معمولاً $1\%$ تا $2\%$)، ابعاد فیزیکی نزدیک به نصف طول موج هدایت‌شده ($\lambda_g/2$)، عملکرد تک‌بانده و تشعشع هارمونیک‌های مزاحم مرتبه بالاتر ($\mathrm{TM}_{02}$ و $\mathrm{TM}_{03}$) روبه‌رو هستند. در این گزارش، یک مطالعه جامع دو\hspace{1pt}مسیره در محیط خودکارسازی‌شده نرم‌افزار \ADS{} با موتور تمام‌موج \Mom{} ($2.5\mathrm{D}$) و شبیه‌سازی مشترک مدار\lr{--}میدان (\lr{EM--Circuit Co-Simulation}) در \lr{hpeesofsim} ارائه شده است که چهار مکانیزم اصلی بارگذاری آنتن پچ را هم از حیث بازتولید دقیق مقالات مرجع و هم از حیث مقایسه منصفانه روی یک بستر واحد بررسی می‌کند.
+
+در \textbf{مسیر اول (\lr{Track A})}، چهار مقاله معتبر بین‌المللی با ابعاد و زیرلایه‌های اصلی خود بازتولید و اعتبارسنجی شدند: (۱) در ساختار زمین معیوب \lr{H-DGS} مرجع \lr{Sung et al.\ (2003)}، با تطبیق برش تغذیه ($L_I = 15.0\mm$)، تضعیف توان تشعشعی هارمونیک دوم به $17.85\dB$، تضعیف پیک میدان صفحه \lr{E} به $19.70\dB$ و افت جریان سطحی روی بدنه پچ به $24.06\dB$ با تغییر بهره ناچیز $0.003\dB$ در فرکانس پایه رسید؛ (۲) در آنتن دو‌باند تنظیم‌پذیر با خازن/وارکتور مرجع \lr{Khidre et al.\ (2015)}، شبیه‌سازی مشترک \lr{hpeesofsim} در $C = 0.50\pF$ فرکانس‌های $f_1 = 2.276\GHz$ و $f_2 = 3.926\GHz$ (خطای $+0.04\%$ و $-0.61\%$ نسبت به \lr{HFSS}) با نسبت تنظیم‌پذیری $f_2/f_1 \in [1.535, 1.950]$ را به‌دست داد و مدل پارازیتی ($R_s = 1.2\Ohm, L_p = 0.45\nH$) افت بهره واقعی ناشی از تلفات $I^2 R_s$ در باند دوم را از $6.96\dBi$ به $5.16\dBi$ بازتولید کرد؛ (۳) در آنتن شیاردار مرجع \lr{Sze \& Wong (2000)} روی زیرلایه \lr{Rogers RO3003}، ادغام کامل دو مد $\mathrm{TM}_{10}$ و $\mathrm{TM}_{\delta 0}$ با سطح زین $-12.16\dB$ پهنای باند پیوسته $46.73\MHz$ ($2.04\%$) را محقق ساخت که معادل $2.13\times$ آنتن پایه با پیک بهره $5.61\dBi$ است؛ و (۴) در آنتن کوچک‌شده موج آهسته مرجع \lr{Nguyen-Huy et al.\ (2026)}، چهار مرحله تکاملی ساختار نشان داد که افزودن چهار پین اتصال کوتاه (\lr{Via}) و شکاف‌های کوپل‌شده موجب کاهش فرکانس به میزان $-39.63\%$ در نسخه دقیق ($-38.36\%$ و مساحت معادل $-62.0\%$ در نسخه تطبیق‌شده با بهره $5.69\dBi$) همراه با پلاریزاسیون متقاطع کمتر از $-40.9\dB$ می‌شود.
+
+در \textbf{مسیر دوم (\lr{Track B})}، به‌منظور انجام یک مقایسه کاملاً علمی و هم‌سنج، هر چهار روش روی یک آنتن پایه واحد در فرکانس $f_0 = 2.4538\GHz$ (\lr{B0\_base}: ابعاد $48.40 \times 40.97\mm^2$، زیرلایه \lr{Rogers RT/duroid 5880} به ضخامت $h = 1.575\mm$ و زمین محدود $90 \times 90\mm^2$) پیاده‌سازی شدند. در تغذیه برش داخلی (\lr{Inset})، کوچک‌سازی \lr{B2\_via\_gap\_mini} کاهش فرکانس $-29.50\%$ (کاهش مساحت معادل $50.3\%$) با بهره واقعی اصلاح‌شده $6.04\dBi$ و راندمان $83.4\%$، و ساختار \lr{B3\_h\_dgs} تضعیف پیک صفحه \lr{E} هارمونیک دوم به میزان $13.76\dB$ (توان تشعشعی $10.57\dB$) با افت بهره تنها $0.04\dB$ را ایجاد کردند. افزون بر این، مطالعه کنترل‌شده اثر معماری تغذیه (\lr{Inset TML} در برابر \lr{Coaxial Probe}) نشان داد که حذف راکتانس سلفی سری برش داخلی ($+60\Ohm$ تا $+88\Ohm$) باعث ادغام واقعی دو مد در \lr{B1\_slot\_bw\_probe} (سطح زین $-10.65\dB$ و جهش $+81\%$ پهنای باند به $52.09\MHz$ معادل $1.51\times$) و گسترش نسبت تنظیم‌پذیری \lr{B4\_varactor\_probe} به بازه $1.47\md{}1.89\times$ می‌شود.
+
+\vspace{0.35cm}
+\noindent\textbf{\color{autnavy}کلیدواژه‌ها:}
+آنتن پچ میکروستریپ، بارگذاری مسطح، ساختار زمین معیوب (\lr{H-DGS})، آنتن تنظیم‌پذیر با وارکتور، افزایش پهنای باند با شیار \lr{U} اصلاح‌شده، کوچک‌سازی موج آهسته، \lr{Keysight ADS 2027}، شبیه‌سازی مشترک مدار\lr{--}میدان، \lr{Momentum 2.5D}.\par
+\endgroup
+
+\clearpage
+\tableofcontents
+\clearpage
+\listoffigures
+\clearpage
+\listoftables
+\clearpage
+
+% ======================================================================
+% MAIN MATTER
+% ======================================================================
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+\input{chapters/ch1_intro}
+\input{chapters/ch2_methodology}
+\input{chapters/ch3_track_a}
+\input{chapters/ch4_track_b}
+\input{chapters/ch5_conclusion}
+
+\end{document}

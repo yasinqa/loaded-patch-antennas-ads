@@ -1,0 +1,272 @@
+\chapter{مسیر دوم (\lr{Track B}): طراحی بستر پایه مشترک و مقایسه جامع}
+\label{ch:track_b}
+
+پس از اعتبارسنجی موفقیت‌آمیز جریان کاری \ADS{} در برابر هر چهار مقاله مرجع در فصل~\ref{ch:track_a}، هدف مسیر دوم پاسخ به این پرسش بنیادین مهندسی است: \textbf{اگر تمام چهار روش بارگذاری روی یک آنتن پچ واحد با زیرلایه، ضخامت، صفحه زمین و فرکانس طراحی دقیقاً یکسان اعمال شوند، عملکرد نسبی و مصالحه‌های واقعی هرکدام چگونه خواهد بود؟}
+
+% ======================================================================
+\section{فلسفه مقایسه منصفانه و طراحی آنتن پایه مشترک (\lr{B0\_base})}
+\label{sec:track_b_b0}
+
+برای حذف کامل متغیرهای مزاحم (تفاوت $\varepsilon_r$، $h$، اندازه زمین و فرکانس کار)، تمام طراحی‌های مسیر دوم در فضای کاری \lr{TrackB\_Unified245\_wrk} روی یک بستر ثابت قفل شدند:
+\begin{itemize}
+  \item \textbf{زیرلایه مشترک:} \lr{Rogers RT/duroid 5880} با $\varepsilon_r = 2.2$، ضخامت $h = 1.575\mm$ ($62\,\mathrm{mil}$)، $\tan\delta = 0.0009$ و مدل مس صفحه‌ای با $\sigma = 5.8 \times 10^7\,\mathrm{S/m}$.
+  \item \textbf{صفحه زمین محدود مشترک:} \lr{cond2} به ابعاد $90.0 \times 90.0\mm^2$ بدون هیچ پوشش نامحدود.
+  \item \textbf{خط تغذیه $50\Ohm$ کالیبره‌شده:} آزمایش خط گذر دوپورتی نشان داد عرض $W_f = 4.80\mm$ بهترین تطبیق را روی زمین محدود فراهم می‌کند ($|S_{11}|_{\max} = -18.32\dB$، تلفات عبوری حداقل $-0.17\dB$).
+  \item \textbf{هندسه قفل‌شده \lr{B0\_base}:} عرض $W = 48.40\mm$ (در راستای $x$)، طول تشدید $L = 40.97\mm$ (در راستای $y$)، شکاف برش داخلی $g_i = 1.00\mm$ و عمق برش $L_I = 13.44\mm$. این انتخاب هم فاصله امن $7.045\mm$ تا مرکز پچ ($y = 0$) برای جای‌گیری شیارهای \lr{B1} و \lr{B4} فراهم می‌آورد و هم عرض کل برش ($6.80\mm$) به‌راحتی درون نوار مرکزی \lr{B2} ($9.40\mm$) جای می‌گیرد.
+\end{itemize}
+
+آنتن \lr{B0\_base} در جاروب پهن‌باند $1.2$ تا $8.0\GHz$ دقیقاً در فرکانس پایه $f_0 = 2.4538\GHz$ با $|S_{11}| = -32.24\dB$ و پهنای باند $33.98\MHz$ (معادل $1.39\%$) تشدید کرد. هارمونیک دوم واقعی آن (\TM{02}) در فرکانس $2f_0 = 4.6579\GHz$ با $|S_{11}| = -18.54\dB$، $P_{\mathrm{rad}} = 2.374\,\mathrm{mW}$ و پیک صفحه \lr{E} برابر $8.38\dBi$ و هارمونیک سوم در $7.0947\GHz$ با $|S_{11}| = -11.07\dB$ ثبت شدند. در استخراج دقیق میدان دور (\lr{ff\_f0\_exact})، بهره واقعی $G_{\mathrm{real}} = 7.67\dBi$، راندمان تشعشعی $93.0\%$، راندمان کل $92.6\%$، نسبت \lr{F/B} برابر $22.63\dB$ و \lr{X-pol} برابر $-48.0 / -36.8\dB$ به‌دست آمد (شکل~\ref{fig:b0_all}).
+
+\begin{figure}[H]
+  \centering
+  \begin{subfigure}[b]{0.47\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{geom_check_B0_base.png}
+    \caption{هندسه قفل‌شده \lr{B0\_base}}
+  \end{subfigure}
+  \hfill
+  \begin{subfigure}[b]{0.51\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{B0_base_s11_broadband.png}
+    \caption{پاسخ $|S_{11}|$ پهن‌باند با نمایش $f_0, 2f_0, 3f_0$}
+  \end{subfigure}
+  \caption{آنتن پایه مشترک \lr{B0\_base} در $2.4538\GHz$ روی \lr{RT/duroid 5880} ($h = 1.575\mm$).}
+  \label{fig:b0_all}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \begin{subfigure}[b]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{B0_base_Jsurf_f0.png}
+    \caption{جریان مد پایه در $f_0 = 2.454\GHz$}
+  \end{subfigure}
+  \hfill
+  \begin{subfigure}[b]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{B0_base_Jsurf_2f0.png}
+    \caption{جریان مد \TM{02} در $2f_0 = 4.658\GHz$}
+  \end{subfigure}
+  \caption{مقایسه توزیع جریان سطحی پایه \lr{B0\_base} در فرکانس اصلی و هارمونیک دوم (مرجع برای \lr{B3\_h\_dgs}).}
+  \label{fig:b0_jsurf}
+\end{figure}
+
+% ======================================================================
+\section{پیاده‌سازی چهار روش بارگذاری روی بستر واحد (\lr{B1} تا \lr{B4})}
+\label{sec:track_b_variants}
+
+\subsection{بارگذاری شیاردار افزایش پهنای باند (\lr{B1\_slot\_bw} \lr{---} ایده \lr{Sze 2000})}
+\label{sec:track_b_b1}
+
+هندسه \lr{A3} با چرخش $90^\circ$ (تا راستای تشدید منطبق بر محور $y$ شود) روی ابعاد ثابت $48.40 \times 40.97\mm^2$ پیاده‌سازی شد: دو شیار قائمه در گوشه‌های پایین ($l_1 = 8.4\mm$, $l_2 = 36.5\mm$, $w_{\mathrm{RA}} = 0.55\mm$) و شیار \lr{U} اصلاح‌شده باز در پایین / بسته در بالا ($y_{\mathrm{top}} = 18.5\mm$, $l_3 = 8.0\mm$, $l_4 = 11.0\mm$, $l_5 = 18.0\mm$, $w_u = 1.0\mm$). اگرچه مد \TM{0\delta} به‌درستی در فاصله $84.1\MHz$ بالای مد اصلی تشکیل شد ($2.3887\GHz$ و $2.4728\GHz$)، اما وجود \textbf{شکاف برش داخلی} تغذیه \lr{Inset} در زیرلایه $1.575\mm$ یک راکتانس سلفی سری حدود $+60\Ohm$ تا $+88\Ohm$ به مد دوم تزریق کرد. در نتیجه، سطح زین بین دو مد در $-2.06\dB$ متوقف شد و پهنای باند پیوسته $-10\dB$ برابر با $28.74\MHz$ ($1.20\%$، معادل $0.85\times$ پایه) با پیک بهره $7.55\dBi$ و \lr{X-pol} فوق‌العاده $-52.1 / -45.2\dB$ ثبت گردید (شکل~\ref{fig:b1_b2_s11}\lr{a}).
+
+\subsection{کوچک‌سازی موج آهسته با شکاف و چهار \lr{Via} (\lr{B2\_via\_gap\_mini} \lr{---} ایده \lr{Nguyen-Huy 2026})}
+\label{sec:track_b_b2}
+
+پچ واحد \lr{B0\_base} به پنج نوار عمودی ($w_1 = 9.40\mm$, $w_2 = w_3 = 9.65\mm$, چهار شکاف به عرض $g = 0.10\mm$ تا دقیقاً $w_1 + 2w_2 + 2w_3 + 4g = 48.40\mm$ برقرار باشد) تقسیم شد و چهار \lr{Via} اتصال کوتاه ($r_v = 0.25\mm$, $d_v = 1.10\mm$) در انتهای نوارهای میانی تعبیه گردید ($L_I = 18.50\mm$). در آزمایش کنترل بدون \lr{Via} (\lr{gaps\_only})، فرکانس در $2.5045\GHz$ باقی ماند؛ اما پس از افزودن چهار \lr{Via}، فرکانس تشدید به \textbf{$1.7299\GHz$} سقوط کرد ($-29.50\%$ کاهش فرکانس و \textbf{$50.3\%$} کاهش مساحت معادل: $1 - (f_{B2}/f_{B0})^2$) با تطبیق عالی $|S_{11}| = -32.04\dB$ و پهنای باند $13.61\MHz$ ($0.79\%$).
+
+\begin{warnbox}[اصلاح هم‌ترازی فرکانسی میدان دور \lr{B2\_via\_gap\_mini}]
+در اجرای نخستین میدان دور ایستا، مش مستقل \lr{single\_only} ($cpw = 32$) نسبت به جاروب پهن‌باند حدود $4\md{}5\MHz$ جابه‌جا شده بود و به‌دلیل عرض بسیار باریک شکاف تشدید ($13.6\MHz$)، بهره واقعی به‌طور ظاهری برابر $3.63\dBi$ ($\eta_{\mathrm{tot}} = 47.5\%$) گزارش شد. با انجام استخراج دقیق \lr{ff\_f0\_exact} در کمینه واقعی همان مش ($1.7530\GHz$, $|S_{11}| = -33.26\dB$)، بهره واقعی حقیقی آنتن برابر با \textbf{$6.04\dBi$} ($G_{\mathrm{ieee}} = 6.04\dBi$, $\eta_{\mathrm{rad}} = 83.4\%$, $\eta_{\mathrm{tot}} = 83.3\%$, $\mathrm{F/B} = 9.50\dB$, $\mathrm{X-pol} = -48.0 / -34.0\dB$, $\Omega_{\mathrm{check}} = 12.5584\sr$) به‌دست آمد.
+\end{warnbox}
+
+\begin{figure}[H]
+  \centering
+  \begin{subfigure}[b]{0.49\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{B1_s11_vs_B0.png}
+    \caption{\lr{B1\_slot\_bw} (تغذیه \lr{Inset}) در برابر \lr{B0\_base}}
+  \end{subfigure}
+  \hfill
+  \begin{subfigure}[b]{0.49\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{B2_s11_vs_B0.png}
+    \caption{\lr{B2\_via\_gap\_mini} ($-29.5\%$ کاهش فرکانس)}
+  \end{subfigure}
+  \caption{مقایسه پاسخ $|S_{11}|$ روش‌های افزایش پهنای باند (\lr{B1}) و کوچک‌سازی موج آهسته (\lr{B2}) با پایه مشترک \lr{B0\_base}.}
+  \label{fig:b1_b2_s11}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \begin{subfigure}[b]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{B2_via_gap_mini_Jsurf_f0.png}
+    \caption{جریان سطحی \lr{B2} در $1.730\GHz$ (۵ نوار هم‌فاز)}
+  \end{subfigure}
+  \hfill
+  \begin{subfigure}[b]{0.48\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{B2_patterns_vs_B0.png}
+    \caption{الگوهای تشعشعی اصلاح‌شده \lr{B2} ($6.04\dBi$)}
+  \end{subfigure}
+  \caption{تأیید فعال‌سازی جریان‌های هم‌فاز و الگوی تشعشعی \TM{01} متقارن در آنتن کوچک‌شده \lr{B2\_via\_gap\_mini}.}
+\end{figure}
+
+\subsection{حذف هارمونیک با ساختار \lr{H-DGS} (\lr{B3\_h\_dgs} \lr{---} ایده \lr{Sung 2003})}
+\label{sec:track_b_b3}
+
+با حفظ $100\%$ لایه مس بالای \lr{B0\_base}، یک شکاف \lr{H-DGS} تنظیم‌شده روی هارمونیک دوم واقعی ($4.6579\GHz$، با ابعاد $L_d = 14.50\mm$, $W_d = 1.80\mm$, $W_{\mathrm{inner}} = 4.80\mm$, $g = 0.20\mm$ و $d = 0.10\mm$ زیر برش داخلی) در صفحه زمین \lr{cond2} حکاکی شد. کالیبراسیون دوپورتی ناچ میان‌نگذر $-28.87\dB$ را دقیقاً در $4.6582\GHz$ ثبت کرد. روی آنتن کامل، فرکانس پایه تنها $+0.27\%$ جابه‌جا شد ($2.4604\GHz$, $|S_{11}| = -28.41\dB$, پهنای باند $31.98\MHz$) و افت بهره واقعی فقط \textbf{$0.04\dB$} ($7.63\dBi$ در برابر $7.67\dBi$, $\mathrm{F/B} = 21.20\dB$) بود. در هارمونیک دوم، انعکاس به $-0.74\dB$ رسید و \textbf{تضعیف پیک صفحه \lr{E} برابر $13.76\dB$} و \textbf{تضعیف توان تشعشعی برابر $10.57\dB$} حاصل شد.
+
+علت کمتر بودن تضعیف توان کل در \lr{B3} ($10.57\dB$) نسبت به \lr{A1\_matched} ($17.85\dB$) کاملاً فیزیکی است: ضخامت زیرلایه \lr{B0} ($h = 1.575\mm$) بیش از $3.1\times$ ضخیم‌تر از \lr{A1} ($0.508\mm$) است؛ از این‌رو خود شکاف \lr{H-DGS} در $4.658\GHz$ یک لوب پشتی باقیمانده ($\mathrm{F/B} = -4.06\dB$) تشعشع می‌کند و همچنین یک مد پارازیتی جابه‌جاشده نزدیک $5.35\GHz$ ایجاد می‌نماید (شکل~\ref{fig:b3_all}).
+
+\begin{figure}[H]
+  \centering
+  \begin{subfigure}[b]{0.52\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{B3_s11_vs_B0.png}
+    \caption{مقایسه $|S_{11}|$ در بازه $1.2\md{}8.0\GHz$}
+  \end{subfigure}
+  \hfill
+  \begin{subfigure}[b]{0.44\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{B3_h_dgs_Jsurf_2f0.png}
+    \caption{جریان سطحی در $4.658\GHz$ ($-8.9\dB$ میانگین)}
+  \end{subfigure}
+  \caption{عملکرد \lr{B3\_h\_dgs}: حفظ کامل فرکانس پایه ($+0.27\%$) و مسطح‌سازی گسترده هارمونیک دوم.}
+  \label{fig:b3_all}
+\end{figure}
+
+\subsection{شیار عرضی بارگذاری‌شده با وارکتور (\lr{B4\_varactor} \lr{---} ایده \lr{Khidre 2015})}
+\label{sec:track_b_b4}
+
+روی پچ \lr{B0\_base}، یک شکاف عرضی مرکزی ($w_s = 19.0\mm$) با پد پله‌ای ۱۲-راسی در $y = 0$ (فاصله ایمن از نوک برش داخلی $L_I = 15.50\mm$) تعبیه شد. در نقطه میانی $C = 0.60\pF$، شبیه‌سازی مشترک \lr{hpeesofsim} (خطای $0.00000\dB$ نسبت به مکمل \lr{Schur}) یک منحنی تنظیم‌پذیری کاملاً یکنوا ($f_2/f_1 \in [1.34, 1.79]$) ارائه داد. در مدل ایده‌آل (\lr{Tier 1})، فرکانس‌های $2.240 / 3.816\GHz$ با بهره‌های $5.58 / 7.71\dBi$ و راندمان‌های $90.5\% / 91.2\%$ ثبت شدند؛ اما در مدل پارازیتی \lr{Tier 2} با $R_s = 1.2\Ohm$ و $L_p = 0.45\nH$، مقاومت سری وارکتور به‌دلیل تجمع شدید جریان در مرکز پچ، راندمان تشعشعی باند بالا را از \textbf{$91.2\%$ به $50.1\%$} و بهره واقعی را از \textbf{$7.71\dBi$ به $5.62\dBi$} (افت به میزان $2.09\dB$) کاهش داد (شکل~\ref{fig:b4_all}).
+
+\begin{figure}[H]
+  \centering
+  \begin{subfigure}[b]{0.49\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{B4_tuning_curve_f1_f2_vs_C.png}
+    \caption{منحنی تنظیم‌پذیری یکنوای \lr{B4\_varactor}}
+  \end{subfigure}
+  \hfill
+  \begin{subfigure}[b]{0.49\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{B4_cosim_s11_vs_B0.png}
+    \caption{پاسخ دو‌باند در $C = 0.60\pF$ (\lr{T1} و \lr{T2})}
+  \end{subfigure}
+  \caption{عملکرد دو‌باند تنظیم‌پذیر \lr{B4\_varactor} (تغذیه \lr{Inset}) روی بستر مشترک $2.45\GHz$.}
+  \label{fig:b4_all}
+\end{figure}
+
+% ======================================================================
+\section{مطالعه کنترل‌شده اثر معماری تغذیه: \lr{Inset Microstrip} در برابر \lr{Coaxial Probe}}
+\label{sec:inset_vs_probe}
+
+یکی از مهم‌ترین یافته‌های پژوهشی این پروژه آن است که در آنتن‌های \textbf{چندمدی بارگذاری‌شده} (\lr{B1} و \lr{B4})، تغذیه برش داخلی (\lr{Inset}) صرفاً یک مبدل مقاومتی نیست و خود شکاف برش یک \textbf{راکتانس سلفی سری قابل‌توجه} ($+60\Ohm$ تا $+88\Ohm$) وارد مدار می‌کند که می‌تواند ادغام مدها یا تطبیق باند پایین را مختل نماید. برای اثبات کاملاً کنترل‌شده این فرضیه، سه سلول جدید با تغذیه پراب کواکسیال (\lr{Anti-pad} دوازده‌ضلعی) دقیقاً روی همان ابعاد $48.40 \times 40.97\mm^2$، همان زیرلایه و همان زمین $90 \times 90\mm^2$ ساخته و تحلیل شدند (جدول~\ref{tab:feed_study} و شکل~\ref{fig:feed_comp}).
+
+\begin{table}[H]
+  \centering
+  \caption{مقایسه کنترل‌شده اثر نوع تغذیه (\lr{Inset TML} در برابر \lr{Coaxial Probe}) روی بستر ثابت \lr{B0}}
+  \label{tab:feed_study}
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{@{} l l c c c c c c c @{}}
+    \toprule
+    \textbf{طراحی} & \textbf{نوع تغذیه} & \textbf{$f_0$ یا $f_1/f_2$ ($\mathrm{GHz}$)} & \textbf{$|S_{11}|$ ($\mathrm{dB}$)} & \textbf{$-10\dB$ \lr{BW} ($\mathrm{MHz}\,/\,\%$)} & \textbf{ضریب \lr{BW}} & \textbf{نسبت $f_2/f_1$} & \textbf{$G_{\mathrm{real}}$ ($\mathrm{dBi}$)} & \textbf{$\eta_{\mathrm{rad}}$ ($\%$)} \\
+    \midrule
+    \lr{B0\_base} & \lr{Inset TML} & $2.4538$ & $-32.24$ & $33.98 / 1.39\%$ & $1.00\times$ & \lr{---} & $7.67$ & $93.0$ \\
+    \lr{B0\_base\_probe} & \lr{Coax Probe} & $2.3973$ & $-50.65$ & $34.55 / 1.44\%$ & $1.00\times$ & \lr{---} & $7.62$ & $90.4$ \\
+    \midrule
+    \lr{B1\_slot\_bw} & \lr{Inset TML} & $2.3885$ (زین $-2.06$) & $-21.63$ & $28.74 / 1.20\%$ & $0.85\times$ & \lr{---} & $7.54$ & $92.7$ \\
+    \rowcolor{auttint}
+    \lr{B1\_slot\_bw\_probe} & \lr{Coax Probe} & $2.3710 / 2.4017$ (زین $-10.65$) & $-12.59 / -10.84$ & \textbf{$52.09 / 2.19\%$} & \textbf{$1.51\times$} & \lr{---} & \textbf{$7.31$} & $79.4\md{}88.3$ \\
+    \midrule
+    \lr{B4\_varactor (T1)} & \lr{Inset TML} & $2.240 / 3.816$ & $-6.2 / -7.9$ & $0.0 / 0.0$ & \lr{---} & $1.70$ ($1.34\md{}1.79$) & $5.58 / 7.71$ & $90.5 / 91.2$ \\
+    \lr{B4\_varactor\_probe (T1)} & \lr{Coax Probe} & $2.088 / 3.840$ & $-5.3 / -10.0$ & $0.0 / 0.0$ & \lr{---} & \textbf{$1.84$ ($1.47\md{}1.89$)} & $5.01 / 5.98$ & $86.8 / 84.6$ \\
+    \rowcolor{auttint}
+    \lr{B4\_varactor\_probe (T2)} & \lr{Coax Probe} & $2.086 / 3.654$ & $-5.4 / -11.6$ & $0.0 / 58.8$ & $1.70\times$ ($f_2$) & $1.75$ & $4.82 / 5.74$ & $80.2 / 56.9$ \\
+    \bottomrule
+  \end{tabular}}
+\end{table}
+
+\begin{itemize}
+  \item \textbf{تأیید کنترل پایه (\lr{B0}):} آنتن \lr{B0\_base\_probe} ($y_p = -6.70\mm$) دقیقاً همان پهنای باند ($34.55$ در برابر $33.98\MHz$) و بهره ($7.62$ در برابر $7.67\dBi$) را ارائه می‌دهد و تنها به عمق تطبیق $-50.65\dB$ دست می‌یابد.
+  \item \textbf{جهش $+81\%$ پهنای باند در \lr{B1}:} با حذف برش داخلی و استفاده از تغذیه پراب در $y_p = -8.0\mm$ (با $l_1 = 8.95\mm$ و $w_{\mathrm{RA}} = 0.8\mm$)، راکتانس سلفی مزاحم مد دوم حذف شد و سطح زین بین دو مد از $-2.06\dB$ به \textbf{$-10.65\dB$} فرو افتاد. در نتیجه، پهنای باند پیوسته $-10\dB$ از $28.74\MHz$ (معادل $0.85\times$) به \textbf{$52.09\MHz$ یا $2.19\%$ (معادل $1.51\times$)} جهش یافت و نوسان بهره در کل باند تنها $0.69\dB$ بود. تفاوت باقی‌مانده نسبت به \lr{A3} (برابر $2.13\times$) ناشی از نازک‌تر بودن الکتریکی زیرلایه \lr{RT/duroid 5880} (معادل $0.0129\lambda_0$) و نسبت ابعادی پهن‌تر ($W/L = 1.18$ در برابر $0.67$) است.
+  \item \textbf{گسترش نسبت تنظیم‌پذیری و اثر \TM{20} در \lr{B4}:} جایگزینی برش داخلی با پراب کواکسیال (با $w_s = 22.0\mm$ و $y_p = -2.50\mm$) علامت راکتانس $f_1$ را از $+60j\Ohm$ به $-76j\Ohm$ (با $R_{\mathrm{in}} = 75.9\Ohm$) تغییر داد و بازه نسبت تنظیم‌پذیری را به \textbf{$1.47\md{}1.89\times$} افزایش داد. در مدل ایده‌آل (\lr{T1})، نزدیک شدن $f_2 = 3.840\GHz$ به مد متقاطع \TM{20} پچ پهن (حدود $4.1\GHz$) باعث افت \lr{X-pol} صفحه \lr{H} به $-5.5\dB$ شد؛ اما در مدل واقعی (\lr{T2})، اندوکتانس پکیج وارکتور ($L_p = 0.45\nH$) فرکانس $f_2$ را به $3.654\GHz$ منتقل کرده و \lr{X-pol} صفحه \lr{H} را تا \textbf{$-13.0\dB$} بهبود بخشید.
+\end{itemize}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\textwidth]{B_inset_vs_probe_comparison.png}
+  \caption{مقایسه مستقیم اثر معماری تغذیه (\lr{Inset TML} در برابر \lr{Coaxial Probe}) روی $|S_{11}|$ آنتن‌های چندمدی \lr{B1} (چپ) و \lr{B4} (راست).}
+  \label{fig:feed_comp}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \begin{subfigure}[b]{0.49\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{B1_probe_s11_and_patterns.png}
+    \caption{\lr{B1\_slot\_bw\_probe}: ادغام دو مد ($1.51\times$)}
+  \end{subfigure}
+  \hfill
+  \begin{subfigure}[b]{0.49\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{B4_probe_tuning_curve.png}
+    \caption{\lr{B4\_varactor\_probe}: بازه $f_2/f_1 = 1.47\md{}1.89\times$}
+  \end{subfigure}
+  \caption{عملکرد نهایی نسخه‌های تغذیه‌پراب \lr{B1} و \lr{B4} روی بستر واحد \lr{Track B}.}
+\end{figure}
+
+% ======================================================================
+\section{مقایسه کلان و یکپارچه (\lr{B0} تا \lr{B4})}
+\label{sec:track_b_master}
+
+جدول~\ref{tab:track_b_master} و شکل‌های~\ref{fig:master_s11} و~\ref{fig:master_kpi} جمع‌بندی نهایی کل مسیر دوم (هم نسخه‌های \lr{Inset TML} و هم \lr{Coax Probe}) را ارائه می‌دهند.
+
+\begin{table}[H]
+  \centering
+  \caption{جدول جامع مقایسه کلان مسیر دوم (\lr{Track B} \lr{---} برگرفته از \lr{master\_comparison\_summary.csv})}
+  \label{tab:track_b_master}
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{@{} l l c c c c c c c c c @{}}
+    \toprule
+    \textbf{شناسه} & \textbf{تغذیه} & \textbf{$f$ ($\mathrm{GHz}$)} & \textbf{$|S_{11}|$ ($\mathrm{dB}$)} & \textbf{\lr{BW} ($\mathrm{MHz}$)} & \textbf{ضریب \lr{BW}} & \textbf{$\Delta f$ / مساحت ($\%$)} & \textbf{سرکوب $2f_0$ ($\mathrm{dB}$)} & \textbf{$G_{\mathrm{real}}$ ($\mathrm{dBi}$)} & \textbf{$\eta_{\mathrm{rad}}$ ($\%$)} & \textbf{\lr{F/B} ($\mathrm{dB}$)} \\
+    \midrule
+    \lr{B0\_base} & \lr{Inset} & $2.4538$ & $-32.24$ & $33.98$ & $1.00\times$ & $0.0 / 0.0$ & $0.0 / 0.0$ & $7.67$ & $93.0$ & $22.63$ \\
+    \lr{B1\_slot\_bw} & \lr{Inset} & $2.3885$ & $-21.63$ & $28.74$ & $0.85\times$ & $-2.66 / 5.2$ & \lr{---} & $7.54$ & $92.7$ & $24.41$ \\
+    \lr{B2\_via\_gap\_mini} & \lr{Inset} & $1.7299$ & $-32.04$ & $13.61$ & $0.40\times$ & $-29.50 / 50.3$ & \lr{---} & $6.04$ & $83.4$ & $9.50$ \\
+    \lr{B3\_h\_dgs} & \lr{Inset} & $2.4604$ & $-28.41$ & $31.98$ & $0.94\times$ & $+0.27 / -0.5$ & $10.6 / 13.8$ & $7.63$ & $91.5$ & $21.20$ \\
+    \lr{B4\_T1} ($0.60\pF$) & \lr{Inset} & $2.240 / 3.816$ & $-6.2 / -7.9$ & $0.0 / 0.0$ & \lr{---} & $-8.71 / 16.7$ & \lr{---} & $5.58 / 7.71$ & $90.5 / 91.2$ & $23.0 / 17.9$ \\
+    \lr{B4\_T2} ($0.60\pF$) & \lr{Inset} & $2.236 / 3.644$ & $-6.4 / -18.6$ & $0.0 / 65.0$ & $1.91\times$ ($f_2$) & $-8.87 / 17.0$ & \lr{---} & $5.39 / 5.62$ & $85.5 / 50.1$ & $22.9 / 18.4$ \\
+    \midrule
+    \lr{B0\_base\_probe} & \lr{Probe} & $2.3973$ & $-50.65$ & $34.55$ & $1.00\times$ & $-2.30 / 0.0$ & \lr{---} & $7.62$ & $90.4$ & $22.76$ \\
+    \lr{B1\_slot\_bw\_probe} & \lr{Probe} & $2.3799$ & $-12.59$ & $52.09$ & $1.51\times$ & $-0.73 / 1.4$ & \lr{---} & $7.31$ & $88.3$ & $24.02$ \\
+    \lr{B4\_probe\_T1} & \lr{Probe} & $2.088 / 3.840$ & $-5.3 / -10.0$ & $0.0 / 0.0$ & \lr{---} & $-12.90 / 24.1$ & \lr{---} & $5.01 / 5.98$ & $86.8 / 84.6$ & $21.1 / 19.6$ \\
+    \lr{B4\_probe\_T2} & \lr{Probe} & $2.086 / 3.654$ & $-5.4 / -11.6$ & $0.0 / 58.8$ & $1.70\times$ ($f_2$) & $-12.99 / 24.3$ & \lr{---} & $4.82 / 5.74$ & $80.2 / 56.9$ & $21.1 / 20.3$ \\
+    \bottomrule
+  \end{tabular}}
+\end{table}
+
+\begin{figure}[H]
+  \centering
+  \begin{subfigure}[b]{0.49\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{master_B0_to_B4_s11_comparison.png}
+    \caption{مقایسه ۲×۲ پیش‌رونده $|S_{11}|$}
+  \end{subfigure}
+  \hfill
+  \begin{subfigure}[b]{0.49\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{master_B0_to_B4_s11_overlay.png}
+    \caption{هم‌پوشانی یکپارچه $|S_{11}|$ ($1.2\md{}6.0\GHz$)}
+  \end{subfigure}
+  \caption{مقایسه جامع بازتاب ورودی کل خانواده آنتن‌های \lr{B0} تا \lr{B4}.}
+  \label{fig:master_s11}
+\end{figure}
+
+\begin{figure}[H]
+  \centering
+  \begin{subfigure}[b]{0.49\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{master_B0_to_B4_patterns_overlay.png}
+    \caption{هم‌پوشانی الگوهای نرمال‌شده \lr{E/H}}
+  \end{subfigure}
+  \hfill
+  \begin{subfigure}[b]{0.49\textwidth}
+    \centering
+    \includegraphics[width=\textwidth]{master_B0_to_B4_kpi_summary.png}
+    \caption{مقایسه چندمعیاره \lr{KPI} و مصالحه‌ها}
+  \end{subfigure}
+  \caption{حفظ تشعشع \lr{Broadside} در همه روش‌ها و نمایش هم‌زمان مزیت اصلی و مصالحه مهندسی هرکدام.}
+  \label{fig:master_kpi}
+\end{figure}

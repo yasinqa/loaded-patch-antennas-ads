@@ -1,0 +1,33 @@
+{
+  "cell": "B4_varactor_em_ws22_li9p5",
+  "analysis_name": "Mom_B4_varactor_em_ws22_li9p5",
+  "summary_filename": "B4_varactor_em_ws22_li9p5_summary.json",
+  "library": "TrackB_lib",
+  "workspace_dir": "g:\\uni\\MicroWave and antena\\project\\ads_workspaces\\TrackB_Unified245_wrk",
+  "output_dir": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B4_varactor",
+  "s_filename": "B4_varactor_em_ws22_li9p5.s2p",
+  "ports": [
+    {
+      "name": "P1",
+      "plus": "P1_plus",
+      "minus": "P1_minus",
+      "z0_ohm": 50,
+      "feed_type": "TML"
+    },
+    {
+      "name": "P2",
+      "plus": "P2_plus",
+      "minus": "P2_minus",
+      "z0_ohm": 50,
+      "feed_type": "Direct"
+    }
+  ],
+  "feed_type": "TML",
+  "edge_mesh": "Automatic",
+  "cells_per_wavelength": 18,
+  "sweep_mode": "adaptive",
+  "f_start_ghz": 1.2,
+  "f_stop_ghz": 5.0,
+  "max_samples": 60,
+  "farfield_freqs_ghz": []
+}

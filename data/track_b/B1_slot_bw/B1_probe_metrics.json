@@ -1,0 +1,814 @@
+{
+  "locked_params_mm": {
+    "ra_margin": 1.0,
+    "w_ra": 0.8,
+    "l1": 8.95,
+    "l2": 36.5,
+    "y_top": 18.5,
+    "l3": 9.0,
+    "l4": 10.0,
+    "w_in": 6.0,
+    "l5": 16.0,
+    "w_u": 1.0,
+    "y_p": -8.0
+  },
+  "winner_tag": "r_l1_8p95_ypm8p0",
+  "b0_probe_bw_mhz": 34.545,
+  "dual_mode_summary": {
+    "minima": [
+      {
+        "f_ghz": 2.371021,
+        "s11_db": -12.59
+      },
+      {
+        "f_ghz": 2.401652,
+        "s11_db": -10.842
+      }
+    ],
+    "all_minima": [
+      {
+        "f_ghz": 2.371021,
+        "s11_db": -12.59
+      },
+      {
+        "f_ghz": 2.401652,
+        "s11_db": -10.842
+      }
+    ],
+    "sep_mhz": 30.63,
+    "saddle_db": -10.652,
+    "f_saddle_ghz": 2.394444,
+    "best_band": {
+      "f_low_ghz": 2.353863,
+      "f_high_ghz": 2.405955,
+      "f_c_ghz": 2.379909,
+      "bw_mhz": 52.092,
+      "bw_pct": 2.189,
+      "s11_min_db": -12.59
+    },
+    "n_bands_10db": 1,
+    "bands": [
+      {
+        "f_low_ghz": 2.353863,
+        "f_high_ghz": 2.405955,
+        "f_c_ghz": 2.379909,
+        "bw_mhz": 52.092,
+        "bw_pct": 2.189,
+        "s11_min_db": -12.59
+      }
+    ]
+  },
+  "bw_enhancement_factor": 1.508,
+  "peak_realized_gain_dBi": 7.312,
+  "gain_variation_dB": 0.687,
+  "ff_results": {
+    "f_low": {
+      "freq_ghz": 2.3539,
+      "omega_check_sr": 12.5584,
+      "radiated_power_W": 0.0017925764973384796,
+      "net_input_power_W": 0.0020567976393446926,
+      "net_available_power_W": 0.0025,
+      "rad_efficiency_pct": 87.154,
+      "tot_efficiency_pct": 71.703,
+      "api_rad_efficiency_pct": 87.154,
+      "api_sys_efficiency_pct": 71.703,
+      "directivity_max_dBi": 8.0698,
+      "directivity_broadside_dBi": 8.07,
+      "realized_gain_broadside_dBi": 6.6252,
+      "ieee_gain_broadside_dBi": 7.4727,
+      "fb_ratio_dB": 23.682,
+      "E_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B1_slot_bw\\B1_slot_bw_probe_ff_2354MHz_Eplane.csv",
+      "H_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B1_slot_bw\\B1_slot_bw_probe_ff_2354MHz_Hplane.csv",
+      "gain_broadside_dBi": 6.625,
+      "gain_peak_E_dBi": 6.625,
+      "gain_peak_H_dBi": 6.625,
+      "xpol_E_rel_dB": -46.556,
+      "xpol_H_rel_dB": -27.672,
+      "xpol_E_abs_dBi": -39.931,
+      "xpol_H_abs_dBi": -21.047
+    },
+    "f_TM01": {
+      "freq_ghz": 2.371,
+      "omega_check_sr": 12.5584,
+      "radiated_power_W": 0.002012916436775023,
+      "net_input_power_W": 0.002283627928566806,
+      "net_available_power_W": 0.0025,
+      "rad_efficiency_pct": 88.146,
+      "tot_efficiency_pct": 80.517,
+      "api_rad_efficiency_pct": 88.146,
+      "api_sys_efficiency_pct": 80.517,
+      "directivity_max_dBi": 8.1028,
+      "directivity_broadside_dBi": 8.103,
+      "realized_gain_broadside_dBi": 7.1617,
+      "ieee_gain_broadside_dBi": 7.5548,
+      "fb_ratio_dB": 23.901,
+      "E_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B1_slot_bw\\B1_slot_bw_probe_ff_2371MHz_Eplane.csv",
+      "H_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B1_slot_bw\\B1_slot_bw_probe_ff_2371MHz_Hplane.csv",
+      "gain_broadside_dBi": 7.162,
+      "gain_peak_E_dBi": 7.162,
+      "gain_peak_H_dBi": 7.162,
+      "xpol_E_rel_dB": -44.939,
+      "xpol_H_rel_dB": -29.259,
+      "xpol_E_abs_dBi": -37.778,
+      "xpol_H_abs_dBi": -22.097
+    },
+    "f_c": {
+      "freq_ghz": 2.3799,
+      "omega_check_sr": 12.5584,
+      "radiated_power_W": 0.0020775690365146694,
+      "net_input_power_W": 0.002352970487895342,
+      "net_available_power_W": 0.0025,
+      "rad_efficiency_pct": 88.296,
+      "tot_efficiency_pct": 83.103,
+      "api_rad_efficiency_pct": 88.296,
+      "api_sys_efficiency_pct": 83.103,
+      "directivity_max_dBi": 8.1159,
+      "directivity_broadside_dBi": 8.116,
+      "realized_gain_broadside_dBi": 7.312,
+      "ieee_gain_broadside_dBi": 7.5753,
+      "fb_ratio_dB": 24.021,
+      "E_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B1_slot_bw\\B1_slot_bw_probe_ff_2380MHz_Eplane.csv",
+      "H_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B1_slot_bw\\B1_slot_bw_probe_ff_2380MHz_Hplane.csv",
+      "gain_broadside_dBi": 7.312,
+      "gain_peak_E_dBi": 7.312,
+      "gain_peak_H_dBi": 7.312,
+      "xpol_E_rel_dB": -48.558,
+      "xpol_H_rel_dB": -28.399,
+      "xpol_E_abs_dBi": -41.246,
+      "xpol_H_abs_dBi": -21.087
+    },
+    "f_TM0delta": {
+      "freq_ghz": 2.4017,
+      "omega_check_sr": 12.5584,
+      "radiated_power_W": 0.0019056115124469802,
+      "net_input_power_W": 0.002399872374647018,
+      "net_available_power_W": 0.0025,
+      "rad_efficiency_pct": 79.405,
+      "tot_efficiency_pct": 76.224,
+      "api_rad_efficiency_pct": 79.405,
+      "api_sys_efficiency_pct": 76.224,
+      "directivity_max_dBi": 8.1245,
+      "directivity_broadside_dBi": 8.124,
+      "realized_gain_broadside_dBi": 6.9455,
+      "ieee_gain_broadside_dBi": 7.123,
+      "fb_ratio_dB": 24.151,
+      "E_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B1_slot_bw\\B1_slot_bw_probe_ff_2402MHz_Eplane.csv",
+      "H_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B1_slot_bw\\B1_slot_bw_probe_ff_2402MHz_Hplane.csv",
+      "gain_broadside_dBi": 6.946,
+      "gain_peak_E_dBi": 6.946,
+      "gain_peak_H_dBi": 6.946,
+      "xpol_E_rel_dB": -47.056,
+      "xpol_H_rel_dB": -20.841,
+      "xpol_E_abs_dBi": -40.111,
+      "xpol_H_abs_dBi": -13.896
+    },
+    "f_high": {
+      "freq_ghz": 2.406,
+      "omega_check_sr": 12.5584,
+      "radiated_power_W": 0.0017763662962783885,
+      "net_input_power_W": 0.0024070334214688826,
+      "net_available_power_W": 0.0025,
+      "rad_efficiency_pct": 73.799,
+      "tot_efficiency_pct": 71.055,
+      "api_rad_efficiency_pct": 73.799,
+      "api_sys_efficiency_pct": 71.055,
+      "directivity_max_dBi": 8.1103,
+      "directivity_broadside_dBi": 8.11,
+      "realized_gain_broadside_dBi": 6.6263,
+      "ieee_gain_broadside_dBi": 6.7908,
+      "fb_ratio_dB": 24.475,
+      "E_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B1_slot_bw\\B1_slot_bw_probe_ff_2406MHz_Eplane.csv",
+      "H_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B1_slot_bw\\B1_slot_bw_probe_ff_2406MHz_Hplane.csv",
+      "gain_broadside_dBi": 6.626,
+      "gain_peak_E_dBi": 6.626,
+      "gain_peak_H_dBi": 6.626,
+      "xpol_E_rel_dB": -45.64,
+      "xpol_H_rel_dB": -18.593,
+      "xpol_E_abs_dBi": -39.013,
+      "xpol_H_abs_dBi": -11.966
+    }
+  },
+  "surface_currents": {
+    "f_TM01": {
+      "n_cells_plotted": 461,
+      "j_max_A_per_m": 181720.8928,
+      "j_p98_A_per_m": 138633.1769,
+      "j_mean_A_per_m": 15949.5033,
+      "clim_vmax_A_per_m": 15144.9257,
+      "png": "g:\\uni\\MicroWave and antena\\project\\figures\\currents\\B1_slot_bw_probe_Jsurf_TM01.png",
+      "actual_freq_ghz": 2.371
+    },
+    "f_TM0delta": {
+      "n_cells_plotted": 457,
+      "j_max_A_per_m": 580672.8905,
+      "j_p98_A_per_m": 457817.1526,
+      "j_mean_A_per_m": 42377.6583,
+      "clim_vmax_A_per_m": 24017.9833,
+      "png": "g:\\uni\\MicroWave and antena\\project\\figures\\currents\\B1_slot_bw_probe_Jsurf_TM0delta.png",
+      "actual_freq_ghz": 2.4017
+    }
+  },
+  "trials": [
+    {
+      "tag": "s1_B_l1_8p0_ypm3",
+      "params": {
+        "ra_margin": 1.0,
+        "w_ra": 0.8,
+        "l1": 8.0,
+        "l2": 36.5,
+        "y_top": 18.5,
+        "l3": 9.0,
+        "l4": 10.0,
+        "w_in": 6.0,
+        "l5": 16.0,
+        "w_u": 1.0,
+        "y_p": -3.0
+      },
+      "minima": [
+        {
+          "f_ghz": 2.358158,
+          "s11_db": -10.732
+        },
+        {
+          "f_ghz": 2.456757,
+          "s11_db": -7.615
+        }
+      ],
+      "saddle_db": -1.663,
+      "bw_mhz": 9.506
+    },
+    {
+      "tag": "s1_B_l1_8p8_ypm5",
+      "params": {
+        "ra_margin": 1.0,
+        "w_ra": 0.8,
+        "l1": 8.8,
+        "l2": 36.5,
+        "y_top": 18.5,
+        "l3": 9.0,
+        "l4": 10.0,
+        "w_in": 6.0,
+        "l5": 16.0,
+        "w_u": 1.0,
+        "y_p": -5.0
+      },
+      "minima": [
+        {
+          "f_ghz": 2.361161,
+          "s11_db": -25.06
+        },
+        {
+          "f_ghz": 2.414214,
+          "s11_db": -5.686
+        }
+      ],
+      "saddle_db": -5.11,
+      "bw_mhz": 31.408
+    },
+    {
+      "tag": "s1_B_l1_9p5_ypm5",
+      "params": {
+        "ra_margin": 1.0,
+        "w_ra": 1.0,
+        "l1": 9.5,
+        "l2": 36.5,
+        "y_top": 18.5,
+        "l3": 8.5,
+        "l4": 11.0,
+        "w_in": 7.0,
+        "l5": 18.0,
+        "w_u": 1.0,
+        "y_p": -5.0
+      },
+      "minima": [
+        {
+          "f_ghz": 2.344645,
+          "s11_db": -34.991
+        }
+      ],
+      "saddle_db": null,
+      "bw_mhz": 38.445
+    },
+    {
+      "tag": "s1_B_l1_8p8_ypm7",
+      "params": {
+        "ra_margin": 1.0,
+        "w_ra": 0.8,
+        "l1": 8.8,
+        "l2": 36.5,
+        "y_top": 18.5,
+        "l3": 9.0,
+        "l4": 10.0,
+        "w_in": 6.0,
+        "l5": 16.0,
+        "w_u": 1.0,
+        "y_p": -7.0
+      },
+      "minima": [
+        {
+          "f_ghz": 2.364665,
+          "s11_db": -15.291
+        },
+        {
+          "f_ghz": 2.413213,
+          "s11_db": -7.821
+        }
+      ],
+      "saddle_db": -7.344,
+      "bw_mhz": 36.479
+    },
+    {
+      "tag": "s1_B_l1_9p5_w0p6_ypm3",
+      "params": {
+        "ra_margin": 1.0,
+        "w_ra": 0.6,
+        "l1": 9.5,
+        "l2": 36.5,
+        "y_top": 18.5,
+        "l3": 8.5,
+        "l4": 10.5,
+        "w_in": 6.0,
+        "l5": 16.0,
+        "w_u": 0.8,
+        "y_p": -3.0
+      },
+      "minima": [
+        {
+          "f_ghz": 2.354655,
+          "s11_db": -7.952
+        },
+        {
+          "f_ghz": 2.404204,
+          "s11_db": -6.244
+        }
+      ],
+      "saddle_db": -3.145,
+      "bw_mhz": 0.0
+    },
+    {
+      "tag": "s1_B_l1_8p0_l5_18_ypm5",
+      "params": {
+        "ra_margin": 1.0,
+        "w_ra": 0.8,
+        "l1": 8.0,
+        "l2": 36.5,
+        "y_top": 19.0,
+        "l3": 8.0,
+        "l4": 11.5,
+        "w_in": 7.0,
+        "l5": 18.0,
+        "w_u": 1.0,
+        "y_p": -5.0
+      },
+      "minima": [
+        {
+          "f_ghz": 2.346146,
+          "s11_db": -27.435
+        },
+        {
+          "f_ghz": 2.463764,
+          "s11_db": -10.11
+        }
+      ],
+      "saddle_db": -1.996,
+      "bw_mhz": 31.325
+    },
+    {
+      "tag": "s1_A_l1_19p5_l2_26p5_ypm3",
+      "params": {
+        "ra_margin": 1.0,
+        "w_ra": 1.0,
+        "l1": 19.5,
+        "l2": 26.5,
+        "y_top": 18.5,
+        "l3": 9.0,
+        "l4": 10.0,
+        "w_in": 6.0,
+        "l5": 16.0,
+        "w_u": 1.0,
+        "y_p": -3.0
+      },
+      "minima": [
+        {
+          "f_ghz": 2.513814,
+          "s11_db": -9.242
+        }
+      ],
+      "saddle_db": null,
+      "bw_mhz": 0.0
+    },
+    {
+      "tag": "s1_A_l1_20p5_l2_25p5_ypm5",
+      "params": {
+        "ra_margin": 1.0,
+        "w_ra": 1.0,
+        "l1": 20.5,
+        "l2": 25.5,
+        "y_top": 18.5,
+        "l3": 9.0,
+        "l4": 10.0,
+        "w_in": 6.0,
+        "l5": 16.0,
+        "w_u": 1.0,
+        "y_p": -5.0
+      },
+      "minima": [
+        {
+          "f_ghz": 2.244044,
+          "s11_db": -3.187
+        },
+        {
+          "f_ghz": 2.530831,
+          "s11_db": -6.156
+        }
+      ],
+      "saddle_db": -0.099,
+      "bw_mhz": 0.0
+    },
+    {
+      "tag": "s2_l1_m0p8",
+      "params": {
+        "ra_margin": 1.0,
+        "w_ra": 1.0,
+        "l1": 8.7,
+        "l2": 36.5,
+        "y_top": 18.5,
+        "l3": 8.5,
+        "l4": 11.0,
+        "w_in": 7.0,
+        "l5": 18.0,
+        "w_u": 1.0,
+        "y_p": -5.0
+      },
+      "minima": [
+        {
+          "f_ghz": 2.341642,
+          "s11_db": -29.928
+        },
+        {
+          "f_ghz": 2.417217,
+          "s11_db": -8.245
+        }
+      ],
+      "saddle_db": -3.728,
+      "bw_mhz": 31.431
+    },
+    {
+      "tag": "s2_l1_p0p8",
+      "params": {
+        "ra_margin": 1.0,
+        "w_ra": 1.0,
+        "l1": 10.3,
+        "l2": 36.5,
+        "y_top": 18.5,
+        "l3": 8.5,
+        "l4": 11.0,
+        "w_in": 7.0,
+        "l5": 18.0,
+        "w_u": 1.0,
+        "y_p": -5.0
+      },
+      "minima": [
+        {
+          "f_ghz": 2.333634,
+          "s11_db": -8.204
+        },
+        {
+          "f_ghz": 2.358659,
+          "s11_db": -4.608
+        }
+      ],
+      "saddle_db": -4.034,
+      "bw_mhz": 0.0
+    },
+    {
+      "tag": "s2_yp_p1p5",
+      "params": {
+        "ra_margin": 1.0,
+        "w_ra": 1.0,
+        "l1": 9.5,
+        "l2": 36.5,
+        "y_top": 18.5,
+        "l3": 8.5,
+        "l4": 11.0,
+        "w_in": 7.0,
+        "l5": 18.0,
+        "w_u": 1.0,
+        "y_p": -3.5
+      },
+      "minima": [
+        {
+          "f_ghz": 2.340641,
+          "s11_db": -13.55
+        },
+        {
+          "f_ghz": 2.379179,
+          "s11_db": -7.786
+        }
+      ],
+      "saddle_db": -6.156,
+      "bw_mhz": 19.657
+    },
+    {
+      "tag": "s2_yp_m1p5",
+      "params": {
+        "ra_margin": 1.0,
+        "w_ra": 1.0,
+        "l1": 9.5,
+        "l2": 36.5,
+        "y_top": 18.5,
+        "l3": 8.5,
+        "l4": 11.0,
+        "w_in": 7.0,
+        "l5": 18.0,
+        "w_u": 1.0,
+        "y_p": -6.5
+      },
+      "minima": [
+        {
+          "f_ghz": 2.348148,
+          "s11_db": -17.083
+        }
+      ],
+      "saddle_db": null,
+      "bw_mhz": 46.991
+    },
+    {
+      "tag": "s2_l4_p1p5",
+      "params": {
+        "ra_margin": 1.0,
+        "w_ra": 1.0,
+        "l1": 9.5,
+        "l2": 36.5,
+        "y_top": 18.5,
+        "l3": 7.5,
+        "l4": 12.5,
+        "w_in": 7.0,
+        "l5": 18.0,
+        "w_u": 1.0,
+        "y_p": -5.0
+      },
+      "minima": [
+        {
+          "f_ghz": 2.32963,
+          "s11_db": -37.537
+        },
+        {
+          "f_ghz": 2.38018,
+          "s11_db": -6.416
+        }
+      ],
+      "saddle_db": -5.306,
+      "bw_mhz": 30.465
+    },
+    {
+      "tag": "s2_l4_m1p5",
+      "params": {
+        "ra_margin": 1.0,
+        "w_ra": 1.0,
+        "l1": 9.5,
+        "l2": 36.5,
+        "y_top": 18.5,
+        "l3": 9.5,
+        "l4": 9.5,
+        "w_in": 7.0,
+        "l5": 18.0,
+        "w_u": 1.0,
+        "y_p": -5.0
+      },
+      "minima": [
+        {
+          "f_ghz": 2.356156,
+          "s11_db": -22.356
+        }
+      ],
+      "saddle_db": null,
+      "bw_mhz": 33.483
+    },
+    {
+      "tag": "s2_wra_0p5_ypm2",
+      "params": {
+        "ra_margin": 1.0,
+        "w_ra": 0.5,
+        "l1": 9.5,
+        "l2": 36.5,
+        "y_top": 18.5,
+        "l3": 7.25,
+        "l4": 11.0,
+        "w_in": 7.0,
+        "l5": 18.0,
+        "w_u": 1.0,
+        "y_p": -2.0
+      },
+      "minima": [
+        {
+          "f_ghz": 2.333634,
+          "s11_db": -5.835
+        },
+        {
+          "f_ghz": 2.418719,
+          "s11_db": -10.553
+        }
+      ],
+      "saddle_db": -1.148,
+      "bw_mhz": 1.977
+    },
+    {
+      "tag": "s2_l2_m1p5_ypm3",
+      "params": {
+        "ra_margin": 1.0,
+        "w_ra": 1.0,
+        "l1": 9.5,
+        "l2": 35.0,
+        "y_top": 18.5,
+        "l3": 8.25,
+        "l4": 11.0,
+        "w_in": 7.0,
+        "l5": 18.0,
+        "w_u": 1.0,
+        "y_p": -3.0
+      },
+      "minima": [
+        {
+          "f_ghz": 2.342643,
+          "s11_db": -9.87
+        },
+        {
+          "f_ghz": 2.461261,
+          "s11_db": -6.003
+        }
+      ],
+      "saddle_db": -0.948,
+      "bw_mhz": 0.0
+    },
+    {
+      "tag": "r_l1_8p95_ypm8p0",
+      "params": {
+        "ra_margin": 1.0,
+        "w_ra": 0.8,
+        "l1": 8.95,
+        "l2": 36.5,
+        "y_top": 18.5,
+        "l3": 9.0,
+        "l4": 10.0,
+        "w_in": 6.0,
+        "l5": 16.0,
+        "w_u": 1.0,
+        "y_p": -8.0
+      },
+      "minima": [
+        {
+          "f_ghz": 2.372172,
+          "s11_db": -12.506
+        },
+        {
+          "f_ghz": 2.402202,
+          "s11_db": -11.063
+        }
+      ],
+      "saddle_db": -10.83,
+      "bw_mhz": 51.601
+    },
+    {
+      "tag": "r_l1_8p95_ypm8p5",
+      "params": {
+        "ra_margin": 1.0,
+        "w_ra": 0.8,
+        "l1": 8.95,
+        "l2": 36.5,
+        "y_top": 18.5,
+        "l3": 9.0,
+        "l4": 10.0,
+        "w_in": 6.0,
+        "l5": 16.0,
+        "w_u": 1.0,
+        "y_p": -8.5
+      },
+      "minima": [
+        {
+          "f_ghz": 2.376176,
+          "s11_db": -11.486
+        },
+        {
+          "f_ghz": 2.403704,
+          "s11_db": -12.304
+        }
+      ],
+      "saddle_db": -11.116,
+      "bw_mhz": 48.5
+    },
+    {
+      "tag": "r_l1_9p2_w1_ypm7p0",
+      "params": {
+        "ra_margin": 1.0,
+        "w_ra": 1.0,
+        "l1": 9.2,
+        "l2": 36.5,
+        "y_top": 18.5,
+        "l3": 8.5,
+        "l4": 11.0,
+        "w_in": 7.0,
+        "l5": 18.0,
+        "w_u": 1.0,
+        "y_p": -7.0
+      },
+      "minima": [
+        {
+          "f_ghz": 2.347147,
+          "s11_db": -13.442
+        },
+        {
+          "f_ghz": 2.386186,
+          "s11_db": -11.037
+        }
+      ],
+      "saddle_db": -9.555,
+      "bw_mhz": 37.094
+    },
+    {
+      "tag": "r_l1_9p3_w1_ypm6p8",
+      "params": {
+        "ra_margin": 1.0,
+        "w_ra": 1.0,
+        "l1": 9.3,
+        "l2": 36.5,
+        "y_top": 18.5,
+        "l3": 8.5,
+        "l4": 11.0,
+        "w_in": 7.0,
+        "l5": 18.0,
+        "w_u": 1.0,
+        "y_p": -6.8
+      },
+      "minima": [
+        {
+          "f_ghz": 2.347147,
+          "s11_db": -14.147
+        },
+        {
+          "f_ghz": 2.381181,
+          "s11_db": -11.481
+        }
+      ],
+      "saddle_db": -10.5,
+      "bw_mhz": 55.108
+    },
+    {
+      "tag": "r_l1_9p5_w1_ypm5p8",
+      "params": {
+        "ra_margin": 1.0,
+        "w_ra": 1.0,
+        "l1": 9.5,
+        "l2": 36.5,
+        "y_top": 18.5,
+        "l3": 8.5,
+        "l4": 11.0,
+        "w_in": 7.0,
+        "l5": 18.0,
+        "w_u": 1.0,
+        "y_p": -5.8
+      },
+      "minima": [
+        {
+          "f_ghz": 2.346647,
+          "s11_db": -21.364
+        }
+      ],
+      "saddle_db": null,
+      "bw_mhz": 47.828
+    },
+    {
+      "tag": "r_l1_8p95_ypm8p0",
+      "params": {
+        "ra_margin": 1.0,
+        "w_ra": 0.8,
+        "l1": 8.95,
+        "l2": 36.5,
+        "y_top": 18.5,
+        "l3": 9.0,
+        "l4": 10.0,
+        "w_in": 6.0,
+        "l5": 16.0,
+        "w_u": 1.0,
+        "y_p": -8.0
+      },
+      "minima": [
+        {
+          "f_ghz": 2.372172,
+          "s11_db": -12.506
+        },
+        {
+          "f_ghz": 2.402202,
+          "s11_db": -11.063
+        }
+      ],
+      "saddle_db": -10.83,
+      "bw_mhz": 51.601
+    }
+  ],
+  "gate_b1_probe": {
+    "continuous_merge_saddle_lt_m10dB": true,
+    "bw_ge_2x_B0_probe": false,
+    "omega_ok": true
+  }
+}

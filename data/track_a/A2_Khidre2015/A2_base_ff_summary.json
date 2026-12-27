@@ -1,0 +1,38 @@
+{
+  "cell": "A2_base",
+  "library": "A2_Khidre2015_lib",
+  "preset": "Momentum Microwave",
+  "feed_type": "Direct",
+  "cells_per_wavelength": 20,
+  "edge_mesh": "Automatic",
+  "f_start_ghz": 1.5,
+  "f_stop_ghz": 6.5,
+  "num_freq_pts": 1,
+  "s_file": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A2_Khidre2015\\A2_base_ffpts.s1p",
+  "sim_runtime_s": 2.04,
+  "total_runtime_s": 3.0,
+  "sim_path": "g:/uni/MicroWave and antena/project/ads_workspaces/TrackA_Validation_wrk/simulation/A2_Khidre2015_lib/%A2_base/rfpro/000002/000003",
+  "sim_work_dir": "g:\\uni\\MicroWave and antena\\project\\ads_workspaces\\TrackA_Validation_wrk\\simulation\\A2_Khidre2015_lib\\%A2_base\\rfpro\\000002\\000003\\work",
+  "farfield_results": {
+    "2470MHz": {
+      "freq_ghz": 2.47,
+      "omega_check_sr": 12.5584,
+      "radiated_power_W": 0.0014492059522735806,
+      "net_input_power_W": 0.0015917466391273463,
+      "net_available_power_W": 0.0025,
+      "rad_efficiency_pct": 91.045,
+      "tot_efficiency_pct": 57.968,
+      "api_rad_efficiency_pct": 91.045,
+      "api_sys_efficiency_pct": 57.968,
+      "directivity_max_dBi": 8.2675,
+      "directivity_broadside_dBi": 8.1612,
+      "realized_gain_broadside_dBi": 5.7931,
+      "ieee_gain_broadside_dBi": 7.7538,
+      "fb_ratio_dB": 20.0802,
+      "E_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A2_Khidre2015\\A2_base_ff_2470MHz_Eplane.csv",
+      "H_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_a\\A2_Khidre2015\\A2_base_ff_2470MHz_Hplane.csv"
+    }
+  },
+  "farfield_excitations": {},
+  "superposition_check": {}
+}

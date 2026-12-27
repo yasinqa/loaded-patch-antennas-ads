@@ -1,0 +1,960 @@
+{
+  "locked_top_cu_geom_mm": {
+    "W": 48.4,
+    "L": 40.97,
+    "W_f": 4.8,
+    "g_i": 1.0,
+    "L_I": 13.44,
+    "feed_cut_total_width": 6.8,
+    "inset_clearance_to_center_y0": 7.045,
+    "fits_B2_center_strip_9p2mm": true
+  },
+  "locked_w_s_mm": 19.0,
+  "locked_L_I_mm": 15.5,
+  "representative_C_pF": 0.6,
+  "exact_b0_inset_baseline": {
+    "C_pF": 0.5,
+    "f1": {
+      "f0_ghz": 2.16997,
+      "s11_min_db": -3.602,
+      "f_low_ghz": null,
+      "f_high_ghz": null,
+      "bw_10db_mhz": 0.0,
+      "bw_10db_pct": 0.0
+    },
+    "f2": {
+      "f0_ghz": 3.858859,
+      "s11_min_db": -18.835,
+      "f_low_ghz": 3.830624,
+      "f_high_ghz": 3.887731,
+      "bw_10db_mhz": 57.107,
+      "bw_10db_pct": 1.48
+    },
+    "ratio": 1.7783,
+    "zin_f1_ohm": [
+      25.88,
+      58.52
+    ],
+    "zin_f2_ohm": [
+      39.84,
+      -1.56
+    ]
+  },
+  "ws_trials": {
+    "ws25": {
+      "max_sv": 0.99889,
+      "reciprocity_err": 0.0,
+      "z22_low_ohm": [
+        0.657,
+        21.998
+      ],
+      "ratio_min": 1.6798,
+      "ratio_max": 1.8103,
+      "c050_summary": {
+        "C_pF": 0.5,
+        "f1": {
+          "f0_ghz": 2.074875,
+          "s11_min_db": -2.483,
+          "f_low_ghz": null,
+          "f_high_ghz": null,
+          "bw_10db_mhz": 0.0,
+          "bw_10db_pct": 0.0
+        },
+        "f2": {
+          "f0_ghz": 3.756156,
+          "s11_min_db": -32.699,
+          "f_low_ghz": 3.723608,
+          "f_high_ghz": 3.785653,
+          "bw_10db_mhz": 62.044,
+          "bw_10db_pct": 1.652
+        },
+        "ratio": 1.8103,
+        "zin_f1_ohm": [
+          13.99,
+          48.27
+        ],
+        "zin_f2_ohm": [
+          47.74,
+          -0.03
+        ]
+      },
+      "best_c_pair": {
+        "C_pF": 0.5,
+        "f1": {
+          "f0_ghz": 2.074875,
+          "s11_min_db": -2.483,
+          "f_low_ghz": null,
+          "f_high_ghz": null,
+          "bw_10db_mhz": 0.0,
+          "bw_10db_pct": 0.0
+        },
+        "f2": {
+          "f0_ghz": 3.756156,
+          "s11_min_db": -32.699,
+          "f_low_ghz": 3.723608,
+          "f_high_ghz": 3.785653,
+          "bw_10db_mhz": 62.044,
+          "bw_10db_pct": 1.652
+        },
+        "ratio": 1.8103,
+        "zin_f1_ohm": [
+          13.99,
+          48.27
+        ],
+        "zin_f2_ohm": [
+          47.74,
+          -0.03
+        ],
+        "score": [
+          0,
+          1,
+          0,
+          2.483,
+          1.8103
+        ]
+      },
+      "w_s_mm": 25.0,
+      "L_I_mm": 13.44,
+      "runtime_s": 206.23,
+      "s2p": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B4_varactor\\B4_varactor_em_ws25.s2p"
+    },
+    "ws22": {
+      "max_sv": 0.99887,
+      "reciprocity_err": 0.0,
+      "z22_low_ohm": [
+        0.463,
+        19.868
+      ],
+      "ratio_min": 1.6294,
+      "ratio_max": 1.7783,
+      "c050_summary": {
+        "C_pF": 0.5,
+        "f1": {
+          "f0_ghz": 2.16997,
+          "s11_min_db": -3.602,
+          "f_low_ghz": null,
+          "f_high_ghz": null,
+          "bw_10db_mhz": 0.0,
+          "bw_10db_pct": 0.0
+        },
+        "f2": {
+          "f0_ghz": 3.858859,
+          "s11_min_db": -18.835,
+          "f_low_ghz": 3.830624,
+          "f_high_ghz": 3.887731,
+          "bw_10db_mhz": 57.107,
+          "bw_10db_pct": 1.48
+        },
+        "ratio": 1.7783,
+        "zin_f1_ohm": [
+          25.88,
+          58.52
+        ],
+        "zin_f2_ohm": [
+          39.84,
+          -1.56
+        ]
+      },
+      "best_c_pair": {
+        "C_pF": 0.5,
+        "f1": {
+          "f0_ghz": 2.16997,
+          "s11_min_db": -3.602,
+          "f_low_ghz": null,
+          "f_high_ghz": null,
+          "bw_10db_mhz": 0.0,
+          "bw_10db_pct": 0.0
+        },
+        "f2": {
+          "f0_ghz": 3.858859,
+          "s11_min_db": -18.835,
+          "f_low_ghz": 3.830624,
+          "f_high_ghz": 3.887731,
+          "bw_10db_mhz": 57.107,
+          "bw_10db_pct": 1.48
+        },
+        "ratio": 1.7783,
+        "zin_f1_ohm": [
+          25.88,
+          58.52
+        ],
+        "zin_f2_ohm": [
+          39.84,
+          -1.56
+        ],
+        "score": [
+          0,
+          1,
+          0,
+          3.602,
+          1.7783
+        ]
+      },
+      "w_s_mm": 22.0,
+      "L_I_mm": 13.44,
+      "runtime_s": 203.87,
+      "s2p": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B4_varactor\\B4_varactor_em_ws22.s2p"
+    },
+    "ws28": {
+      "max_sv": 0.99803,
+      "reciprocity_err": 0.0,
+      "z22_low_ohm": [
+        0.897,
+        24.1
+      ],
+      "ratio_min": 1.741,
+      "ratio_max": 1.8629,
+      "c050_summary": {
+        "C_pF": 0.5,
+        "f1": {
+          "f0_ghz": 1.983584,
+          "s11_min_db": -1.835,
+          "f_low_ghz": null,
+          "f_high_ghz": null,
+          "bw_10db_mhz": 0.0,
+          "bw_10db_pct": 0.0
+        },
+        "f2": {
+          "f0_ghz": 3.695295,
+          "s11_min_db": -23.537,
+          "f_low_ghz": 3.663226,
+          "f_high_ghz": 3.724789,
+          "bw_10db_mhz": 61.563,
+          "bw_10db_pct": 1.666
+        },
+        "ratio": 1.8629,
+        "zin_f1_ohm": [
+          8.64,
+          39.68
+        ],
+        "zin_f2_ohm": [
+          53.97,
+          5.68
+        ]
+      },
+      "best_c_pair": {
+        "C_pF": 0.5,
+        "f1": {
+          "f0_ghz": 1.983584,
+          "s11_min_db": -1.835,
+          "f_low_ghz": null,
+          "f_high_ghz": null,
+          "bw_10db_mhz": 0.0,
+          "bw_10db_pct": 0.0
+        },
+        "f2": {
+          "f0_ghz": 3.695295,
+          "s11_min_db": -23.537,
+          "f_low_ghz": 3.663226,
+          "f_high_ghz": 3.724789,
+          "bw_10db_mhz": 61.563,
+          "bw_10db_pct": 1.666
+        },
+        "ratio": 1.8629,
+        "zin_f1_ohm": [
+          8.64,
+          39.68
+        ],
+        "zin_f2_ohm": [
+          53.97,
+          5.68
+        ],
+        "score": [
+          0,
+          1,
+          0,
+          1.835,
+          1.8629
+        ]
+      },
+      "w_s_mm": 28.0,
+      "L_I_mm": 13.44,
+      "runtime_s": 71.76,
+      "s2p": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B4_varactor\\B4_varactor_em_ws28.s2p"
+    }
+  },
+  "li_trials": {
+    "li13p44": {
+      "max_sv": 0.99887,
+      "reciprocity_err": 0.0,
+      "z22_low_ohm": [
+        0.463,
+        19.868
+      ],
+      "ratio_min": 1.6294,
+      "ratio_max": 1.7783,
+      "c050_summary": {
+        "C_pF": 0.5,
+        "f1": {
+          "f0_ghz": 2.16997,
+          "s11_min_db": -3.602,
+          "f_low_ghz": null,
+          "f_high_ghz": null,
+          "bw_10db_mhz": 0.0,
+          "bw_10db_pct": 0.0
+        },
+        "f2": {
+          "f0_ghz": 3.858859,
+          "s11_min_db": -18.835,
+          "f_low_ghz": 3.830624,
+          "f_high_ghz": 3.887731,
+          "bw_10db_mhz": 57.107,
+          "bw_10db_pct": 1.48
+        },
+        "ratio": 1.7783,
+        "zin_f1_ohm": [
+          25.88,
+          58.52
+        ],
+        "zin_f2_ohm": [
+          39.84,
+          -1.56
+        ]
+      },
+      "best_c_pair": {
+        "C_pF": 0.5,
+        "f1": {
+          "f0_ghz": 2.16997,
+          "s11_min_db": -3.602,
+          "f_low_ghz": null,
+          "f_high_ghz": null,
+          "bw_10db_mhz": 0.0,
+          "bw_10db_pct": 0.0
+        },
+        "f2": {
+          "f0_ghz": 3.858859,
+          "s11_min_db": -18.835,
+          "f_low_ghz": 3.830624,
+          "f_high_ghz": 3.887731,
+          "bw_10db_mhz": 57.107,
+          "bw_10db_pct": 1.48
+        },
+        "ratio": 1.7783,
+        "zin_f1_ohm": [
+          25.88,
+          58.52
+        ],
+        "zin_f2_ohm": [
+          39.84,
+          -1.56
+        ],
+        "score": [
+          0,
+          1,
+          0,
+          3.602,
+          1.7783
+        ]
+      },
+      "w_s_mm": 22.0,
+      "L_I_mm": 13.44,
+      "runtime_s": 203.87,
+      "s2p": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B4_varactor\\B4_varactor_em_ws22.s2p"
+    },
+    "li9p5": {
+      "max_sv": 0.999,
+      "reciprocity_err": 0.0,
+      "z22_low_ohm": [
+        0.363,
+        19.912
+      ],
+      "ratio_min": 1.7944,
+      "ratio_max": 1.7944,
+      "c050_summary": {
+        "C_pF": 0.5,
+        "f1": {
+          "f0_ghz": 2.154755,
+          "s11_min_db": -2.63,
+          "f_low_ghz": null,
+          "f_high_ghz": null,
+          "bw_10db_mhz": 0.0,
+          "bw_10db_pct": 0.0
+        },
+        "f2": {
+          "f0_ghz": 3.866466,
+          "s11_min_db": -6.614,
+          "f_low_ghz": null,
+          "f_high_ghz": null,
+          "bw_10db_mhz": 0.0,
+          "bw_10db_pct": 0.0
+        },
+        "ratio": 1.7944,
+        "zin_f1_ohm": [
+          11.07,
+          33.84
+        ],
+        "zin_f2_ohm": [
+          48.37,
+          51.92
+        ]
+      },
+      "best_c_pair": {
+        "C_pF": 0.5,
+        "f1": {
+          "f0_ghz": 2.154755,
+          "s11_min_db": -2.63,
+          "f_low_ghz": null,
+          "f_high_ghz": null,
+          "bw_10db_mhz": 0.0,
+          "bw_10db_pct": 0.0
+        },
+        "f2": {
+          "f0_ghz": 3.866466,
+          "s11_min_db": -6.614,
+          "f_low_ghz": null,
+          "f_high_ghz": null,
+          "bw_10db_mhz": 0.0,
+          "bw_10db_pct": 0.0
+        },
+        "ratio": 1.7944,
+        "zin_f1_ohm": [
+          11.07,
+          33.84
+        ],
+        "zin_f2_ohm": [
+          48.37,
+          51.92
+        ],
+        "score": [
+          0,
+          1,
+          0,
+          2.63,
+          1.7944
+        ]
+      },
+      "w_s_mm": 22.0,
+      "L_I_mm": 9.5,
+      "runtime_s": 119.01,
+      "s2p": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B4_varactor\\B4_varactor_em_ws22_li9p5.s2p"
+    },
+    "li7p5": {
+      "max_sv": 1.0001,
+      "reciprocity_err": 0.0,
+      "z22_low_ohm": [
+        0.338,
+        19.919
+      ],
+      "ratio_min": null,
+      "ratio_max": null,
+      "c050_summary": null,
+      "best_c_pair": null,
+      "w_s_mm": 22.0,
+      "L_I_mm": 7.5,
+      "runtime_s": 42.93,
+      "s2p": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B4_varactor\\B4_varactor_em_ws22_li7p5.s2p"
+    },
+    "li5p5": {
+      "max_sv": 0.99838,
+      "reciprocity_err": 0.0,
+      "z22_low_ohm": [
+        0.323,
+        19.935
+      ],
+      "ratio_min": null,
+      "ratio_max": null,
+      "c050_summary": null,
+      "best_c_pair": null,
+      "w_s_mm": 22.0,
+      "L_I_mm": 5.5,
+      "runtime_s": 147.76,
+      "s2p": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B4_varactor\\B4_varactor_em_ws22_li5p5.s2p"
+    },
+    "li15p5": {
+      "max_sv": 0.99891,
+      "reciprocity_err": 0.0,
+      "z22_low_ohm": [
+        0.59,
+        19.898
+      ],
+      "ratio_min": 1.6183,
+      "ratio_max": 1.7787,
+      "c050_summary": {
+        "C_pF": 0.5,
+        "f1": {
+          "f0_ghz": 2.173774,
+          "s11_min_db": -4.385,
+          "f_low_ghz": null,
+          "f_high_ghz": null,
+          "bw_10db_mhz": 0.0,
+          "bw_10db_pct": 0.0
+        },
+        "f2": {
+          "f0_ghz": 3.866466,
+          "s11_min_db": -9.299,
+          "f_low_ghz": null,
+          "f_high_ghz": null,
+          "bw_10db_mhz": 0.0,
+          "bw_10db_pct": 0.0
+        },
+        "ratio": 1.7787,
+        "zin_f1_ohm": [
+          42.36,
+          69.26
+        ],
+        "zin_f2_ohm": [
+          25.76,
+          9.91
+        ]
+      },
+      "best_c_pair": {
+        "C_pF": 0.5,
+        "f1": {
+          "f0_ghz": 2.173774,
+          "s11_min_db": -4.385,
+          "f_low_ghz": null,
+          "f_high_ghz": null,
+          "bw_10db_mhz": 0.0,
+          "bw_10db_pct": 0.0
+        },
+        "f2": {
+          "f0_ghz": 3.866466,
+          "s11_min_db": -9.299,
+          "f_low_ghz": null,
+          "f_high_ghz": null,
+          "bw_10db_mhz": 0.0,
+          "bw_10db_pct": 0.0
+        },
+        "ratio": 1.7787,
+        "zin_f1_ohm": [
+          42.36,
+          69.26
+        ],
+        "zin_f2_ohm": [
+          25.76,
+          9.91
+        ],
+        "score": [
+          0,
+          1,
+          0,
+          4.385,
+          1.7787
+        ]
+      },
+      "w_s_mm": 22.0,
+      "L_I_mm": 15.5,
+      "runtime_s": 97.33,
+      "s2p": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B4_varactor\\B4_varactor_em_ws22_li15p5.s2p"
+    },
+    "li17p0": {
+      "max_sv": 0.99864,
+      "reciprocity_err": 0.0,
+      "z22_low_ohm": [
+        0.763,
+        20.003
+      ],
+      "ratio_min": 1.6083,
+      "ratio_max": 1.7861,
+      "c050_summary": {
+        "C_pF": 0.5,
+        "f1": {
+          "f0_ghz": 2.177578,
+          "s11_min_db": -5.067,
+          "f_low_ghz": null,
+          "f_high_ghz": null,
+          "bw_10db_mhz": 0.0,
+          "bw_10db_pct": 0.0
+        },
+        "f2": {
+          "f0_ghz": 3.889289,
+          "s11_min_db": -6.617,
+          "f_low_ghz": null,
+          "f_high_ghz": null,
+          "bw_10db_mhz": 0.0,
+          "bw_10db_pct": 0.0
+        },
+        "ratio": 1.7861,
+        "zin_f1_ohm": [
+          58.77,
+          72.37
+        ],
+        "zin_f2_ohm": [
+          25.79,
+          29.17
+        ]
+      },
+      "best_c_pair": {
+        "C_pF": 0.74,
+        "f1": {
+          "f0_ghz": 2.150951,
+          "s11_min_db": -4.021,
+          "f_low_ghz": null,
+          "f_high_ghz": null,
+          "bw_10db_mhz": 0.0,
+          "bw_10db_pct": 0.0
+        },
+        "f2": {
+          "f0_ghz": 3.459459,
+          "s11_min_db": -6.417,
+          "f_low_ghz": null,
+          "f_high_ghz": null,
+          "bw_10db_mhz": 0.0,
+          "bw_10db_pct": 0.0
+        },
+        "ratio": 1.6083,
+        "zin_f1_ohm": [
+          45.55,
+          77.19
+        ],
+        "zin_f2_ohm": [
+          20.51,
+          -18.53
+        ],
+        "score": [
+          0,
+          1,
+          0,
+          4.021,
+          1.6083
+        ]
+      },
+      "w_s_mm": 22.0,
+      "L_I_mm": 17.0,
+      "runtime_s": 199.3,
+      "s2p": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B4_varactor\\B4_varactor_em_ws22_li17p0.s2p"
+    },
+    "li18p0": {
+      "max_sv": 0.99855,
+      "reciprocity_err": 0.0,
+      "z22_low_ohm": [
+        0.947,
+        20.216
+      ],
+      "ratio_min": null,
+      "ratio_max": null,
+      "c050_summary": null,
+      "best_c_pair": null,
+      "w_s_mm": 22.0,
+      "L_I_mm": 18.0,
+      "runtime_s": 153.17,
+      "s2p": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B4_varactor\\B4_varactor_em_ws22_li18p0.s2p"
+    },
+    "ws19_li15p5": {
+      "max_sv": 0.99826,
+      "reciprocity_err": 0.0,
+      "z22_low_ohm": [
+        0.432,
+        18.032
+      ],
+      "ratio_min": 1.6063,
+      "ratio_max": 1.7926,
+      "c050_summary": {
+        "C_pF": 0.5,
+        "f1": {
+          "f0_ghz": 2.246046,
+          "s11_min_db": -6.65,
+          "f_low_ghz": null,
+          "f_high_ghz": null,
+          "bw_10db_mhz": 0.0,
+          "bw_10db_pct": 0.0
+        },
+        "f2": {
+          "f0_ghz": 4.026226,
+          "s11_min_db": -18.287,
+          "f_low_ghz": 3.99071,
+          "f_high_ghz": 4.113556,
+          "bw_10db_mhz": 122.846,
+          "bw_10db_pct": 3.051
+        },
+        "ratio": 1.7926,
+        "zin_f1_ohm": [
+          58.73,
+          56.26
+        ],
+        "zin_f2_ohm": [
+          58.23,
+          10.37
+        ]
+      },
+      "best_c_pair": {
+        "C_pF": 0.6,
+        "f1": {
+          "f0_ghz": 2.238438,
+          "s11_min_db": -6.229,
+          "f_low_ghz": null,
+          "f_high_ghz": null,
+          "bw_10db_mhz": 0.0,
+          "bw_10db_pct": 0.0
+        },
+        "f2": {
+          "f0_ghz": 3.817017,
+          "s11_min_db": -7.916,
+          "f_low_ghz": null,
+          "f_high_ghz": null,
+          "bw_10db_mhz": 0.0,
+          "bw_10db_pct": 0.0
+        },
+        "ratio": 1.7052,
+        "zin_f1_ohm": [
+          57.87,
+          59.66
+        ],
+        "zin_f2_ohm": [
+          21.74,
+          6.27
+        ],
+        "score": [
+          0,
+          1,
+          0,
+          6.229,
+          1.7052
+        ]
+      },
+      "w_s_mm": 19.0,
+      "L_I_mm": 15.5,
+      "runtime_s": 77.63,
+      "s2p": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B4_varactor\\B4_varactor_em_ws19_li15p5.s2p"
+    }
+  },
+  "em_2port_check": {
+    "max_sv": 0.99826,
+    "reciprocity_err": 0.0,
+    "z22_low_ohm": [
+      0.432,
+      18.032
+    ],
+    "ratio_min": 1.6063,
+    "ratio_max": 1.7926,
+    "c050_summary": {
+      "C_pF": 0.5,
+      "f1": {
+        "f0_ghz": 2.246046,
+        "s11_min_db": -6.65,
+        "f_low_ghz": null,
+        "f_high_ghz": null,
+        "bw_10db_mhz": 0.0,
+        "bw_10db_pct": 0.0
+      },
+      "f2": {
+        "f0_ghz": 4.026226,
+        "s11_min_db": -18.287,
+        "f_low_ghz": 3.99071,
+        "f_high_ghz": 4.113556,
+        "bw_10db_mhz": 122.846,
+        "bw_10db_pct": 3.051
+      },
+      "ratio": 1.7926,
+      "zin_f1_ohm": [
+        58.73,
+        56.26
+      ],
+      "zin_f2_ohm": [
+        58.23,
+        10.37
+      ]
+    },
+    "best_c_pair": {
+      "C_pF": 0.6,
+      "f1": {
+        "f0_ghz": 2.238438,
+        "s11_min_db": -6.229,
+        "f_low_ghz": null,
+        "f_high_ghz": null,
+        "bw_10db_mhz": 0.0,
+        "bw_10db_pct": 0.0
+      },
+      "f2": {
+        "f0_ghz": 3.817017,
+        "s11_min_db": -7.916,
+        "f_low_ghz": null,
+        "f_high_ghz": null,
+        "bw_10db_mhz": 0.0,
+        "bw_10db_pct": 0.0
+      },
+      "ratio": 1.7052,
+      "zin_f1_ohm": [
+        57.87,
+        59.66
+      ],
+      "zin_f2_ohm": [
+        21.74,
+        6.27
+      ],
+      "score": [
+        0,
+        1,
+        0,
+        6.229,
+        1.7052
+      ]
+    }
+  },
+  "cosim_max_hpeesofsim_vs_schur_db": 0.0,
+  "region1_C_range_pF": [
+    0.5,
+    1.5
+  ],
+  "region1_f2_monotonic": true,
+  "region1_ratio_f2_f1": {
+    "min": 1.3447,
+    "max": 1.79
+  },
+  "ff_loaded_s11_check_db": {
+    "t1_f1_db": -4.74,
+    "t2_f1_db": -4.87,
+    "t1_f2_db": -7.88,
+    "t2_f2_db": -18.95
+  },
+  "tier1_ideal_at_Cmid": {
+    "f1_ghz": 2.24,
+    "s11_f1_db": -6.242,
+    "bw1_mhz": 0.0,
+    "f2_ghz": 3.816,
+    "s11_f2_db": -7.918,
+    "bw2_mhz": 0.0,
+    "ratio": 1.7036,
+    "ff_f1": {
+      "freq_ghz": 2.24,
+      "omega_check_sr": 12.5584,
+      "radiated_power_W": 0.0015026629866312009,
+      "net_input_power_W": 0.0016610307940683041,
+      "net_available_power_W": 0.0025,
+      "rad_efficiency_pct": 90.466,
+      "tot_efficiency_pct": 60.107,
+      "api_rad_efficiency_pct": 90.466,
+      "api_sys_efficiency_pct": 60.107,
+      "directivity_max_dBi": 7.7859,
+      "directivity_broadside_dBi": 7.786,
+      "realized_gain_broadside_dBi": 5.5751,
+      "ieee_gain_broadside_dBi": 7.3507,
+      "fb_ratio_dB": 22.956,
+      "E_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B4_varactor\\B4_varactor_em_C0p60pF_T1_ff_2240MHz_Eplane.csv",
+      "H_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B4_varactor\\B4_varactor_em_C0p60pF_T1_ff_2240MHz_Hplane.csv",
+      "gain_broadside_dBi": 5.575,
+      "gain_peak_E_dBi": 5.575,
+      "gain_peak_H_dBi": 5.575,
+      "xpol_E_rel_dB": -48.037,
+      "xpol_H_rel_dB": -43.131,
+      "xpol_E_abs_dBi": -42.462,
+      "xpol_H_abs_dBi": -37.556
+    },
+    "ff_f2": {
+      "freq_ghz": 3.816,
+      "omega_check_sr": 12.5584,
+      "radiated_power_W": 0.0019081073739589728,
+      "net_input_power_W": 0.002092949478324076,
+      "net_available_power_W": 0.0025,
+      "rad_efficiency_pct": 91.168,
+      "tot_efficiency_pct": 76.324,
+      "api_rad_efficiency_pct": 91.168,
+      "api_sys_efficiency_pct": 76.324,
+      "directivity_max_dBi": 8.9154,
+      "directivity_broadside_dBi": 8.887,
+      "realized_gain_broadside_dBi": 7.7132,
+      "ieee_gain_broadside_dBi": 8.485,
+      "fb_ratio_dB": 17.896,
+      "E_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B4_varactor\\B4_varactor_em_C0p60pF_T1_ff_3816MHz_Eplane.csv",
+      "H_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B4_varactor\\B4_varactor_em_C0p60pF_T1_ff_3816MHz_Hplane.csv",
+      "gain_broadside_dBi": 7.713,
+      "gain_peak_E_dBi": 7.742,
+      "gain_peak_H_dBi": 7.713,
+      "xpol_E_rel_dB": -42.662,
+      "xpol_H_rel_dB": -16.539,
+      "xpol_E_abs_dBi": -34.949,
+      "xpol_H_abs_dBi": -8.826
+    }
+  },
+  "tier2_parasitic_at_Cmid": {
+    "R_s_ohm": 1.2,
+    "L_p_nH": 0.45,
+    "f1_ghz": 2.236,
+    "s11_f1_db": -6.378,
+    "bw1_mhz": 0.0,
+    "f2_ghz": 3.644,
+    "s11_f2_db": -18.553,
+    "bw2_mhz": 65.039,
+    "ratio": 1.6297,
+    "ff_f1": {
+      "freq_ghz": 2.236,
+      "omega_check_sr": 12.5584,
+      "radiated_power_W": 0.0014402611351381177,
+      "net_input_power_W": 0.0016850447698539292,
+      "net_available_power_W": 0.0025,
+      "rad_efficiency_pct": 85.473,
+      "tot_efficiency_pct": 57.61,
+      "api_rad_efficiency_pct": 85.473,
+      "api_sys_efficiency_pct": 57.61,
+      "directivity_max_dBi": 7.7812,
+      "directivity_broadside_dBi": 7.781,
+      "realized_gain_broadside_dBi": 5.3862,
+      "ieee_gain_broadside_dBi": 7.0995,
+      "fb_ratio_dB": 22.945,
+      "E_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B4_varactor\\B4_varactor_em_C0p60pF_T2_ff_2236MHz_Eplane.csv",
+      "H_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B4_varactor\\B4_varactor_em_C0p60pF_T2_ff_2236MHz_Hplane.csv",
+      "gain_broadside_dBi": 5.386,
+      "gain_peak_E_dBi": 5.386,
+      "gain_peak_H_dBi": 5.386,
+      "xpol_E_rel_dB": -48.196,
+      "xpol_H_rel_dB": -42.498,
+      "xpol_E_abs_dBi": -42.81,
+      "xpol_H_abs_dBi": -37.111
+    },
+    "ff_f2": {
+      "freq_ghz": 3.644,
+      "omega_check_sr": 12.5584,
+      "radiated_power_W": 0.0012368599116348287,
+      "net_input_power_W": 0.0024681385745546716,
+      "net_available_power_W": 0.0025,
+      "rad_efficiency_pct": 50.113,
+      "tot_efficiency_pct": 49.474,
+      "api_rad_efficiency_pct": 50.113,
+      "api_sys_efficiency_pct": 49.474,
+      "directivity_max_dBi": 8.672,
+      "directivity_broadside_dBi": 8.672,
+      "realized_gain_broadside_dBi": 5.6158,
+      "ieee_gain_broadside_dBi": 5.6715,
+      "fb_ratio_dB": 18.418,
+      "E_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B4_varactor\\B4_varactor_em_C0p60pF_T2_ff_3644MHz_Eplane.csv",
+      "H_csv": "g:\\uni\\MicroWave and antena\\project\\data\\track_b\\B4_varactor\\B4_varactor_em_C0p60pF_T2_ff_3644MHz_Hplane.csv",
+      "gain_broadside_dBi": 5.616,
+      "gain_peak_E_dBi": 5.616,
+      "gain_peak_H_dBi": 5.616,
+      "xpol_E_rel_dB": -42.263,
+      "xpol_H_rel_dB": -20.297,
+      "xpol_E_abs_dBi": -36.647,
+      "xpol_H_abs_dBi": -14.681
+    }
+  },
+  "surface_currents": {
+    "f1": {
+      "n_cells_plotted": 231,
+      "j_max_A_per_m": 1306874.869,
+      "j_p98_A_per_m": 771471.7191,
+      "j_mean_A_per_m": 42914.3387,
+      "clim_vmax_A_per_m": 7018.7233,
+      "png": "g:\\uni\\MicroWave and antena\\project\\figures\\currents\\B4_varactor_Jsurf_f1.png",
+      "actual_freq_ghz": 2.24,
+      "a2_weight": [
+        1.393,
+        0.561
+      ]
+    },
+    "f2": {
+      "n_cells_plotted": 418,
+      "j_max_A_per_m": 6053328.4925,
+      "j_p98_A_per_m": 2486814.2485,
+      "j_mean_A_per_m": 104625.2787,
+      "clim_vmax_A_per_m": 10298.2532,
+      "png": "g:\\uni\\MicroWave and antena\\project\\figures\\currents\\B4_varactor_Jsurf_f2.png",
+      "actual_freq_ghz": 3.816,
+      "a2_weight": [
+        -2.8553,
+        -2.9359
+      ]
+    }
+  },
+  "ff_runtime_s": {
+    "f1": 3.07,
+    "f2": 5.39
+  },
+  "gate_6a_b4": {
+    "em_passive": true,
+    "hpeesofsim_matches_schur": true,
+    "ratio_max_ge_1p45": true,
+    "t1_dual_band_matched_lt_m10dB": false,
+    "t1_xpol_H_f2_lt_m12dB": true,
+    "t1_omega_ok": true
+  }
+}
